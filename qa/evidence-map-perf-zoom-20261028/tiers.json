@@ -1,0 +1,109 @@
+{
+  "login": 200,
+  "fit": {
+    "baseline": {
+      "zoomOut": {
+        "frames": 117,
+        "p50": 16.7,
+        "p95": 66.6,
+        "max": 283.2,
+        "over33": 18,
+        "over50": 9
+      },
+      "pan": {
+        "frames": 6,
+        "p50": 283.4,
+        "p95": 333.2,
+        "max": 333.2,
+        "over33": 6,
+        "over50": 5
+      }
+    },
+    "silhouetteOnly": {
+      "zoomOut": {
+        "frames": 173,
+        "p50": 16.7,
+        "p95": 16.9,
+        "max": 83.1,
+        "over33": 7,
+        "over50": 2
+      },
+      "pan": {
+        "frames": 34,
+        "p50": 16.8,
+        "p95": 83.4,
+        "max": 99.9,
+        "over33": 15,
+        "over50": 13
+      }
+    },
+    "silhouetteBlank": {
+      "zoomOut": {
+        "frames": 181,
+        "p50": 16.7,
+        "p95": 16.8,
+        "max": 33.4,
+        "over33": 3,
+        "over50": 0
+      },
+      "pan": {
+        "frames": 88,
+        "p50": 16.7,
+        "p95": 16.8,
+        "max": 16.8,
+        "over33": 0,
+        "over50": 0
+      }
+    }
+  },
+  "close": {
+    "mediumSilhouetteBlank": {
+      "frames": 88,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 16.9,
+      "over33": 0,
+      "over50": 0
+    },
+    "maxSilhouetteBlank": {
+      "frames": 90,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 33.3,
+      "over33": 1,
+      "over50": 0
+    },
+    "mediumExact": {
+      "frames": 44,
+      "p50": 16.8,
+      "p95": 50.1,
+      "max": 66.7,
+      "over33": 20,
+      "over50": 5
+    },
+    "maxExact": {
+      "frames": 56,
+      "p50": 16.7,
+      "p95": 49.9,
+      "max": 50,
+      "over33": 21,
+      "over50": 0
+    }
+  },
+  "selection": {
+    "hiddenPoint": {
+      "x": 620,
+      "y": 116,
+      "id": "region-7395",
+      "tag": "path"
+    },
+    "hiddenSelected": "region-7395",
+    "hiddenUnit": null,
+    "discoveredPoint": {
+      "x": 520.5465087890625,
+      "y": 675.7319641113281,
+      "id": "region-4662"
+    },
+    "discoveredSelected": null
+  }
+}

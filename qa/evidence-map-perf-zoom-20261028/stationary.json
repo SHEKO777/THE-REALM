@@ -1,0 +1,534 @@
+{
+  "setup": {
+    "armies": 1,
+    "marches": 0,
+    "scoutStatus": "IDLE",
+    "fogDetail": false
+  },
+  "modes": {
+    "fit": {
+      "zoom": 1.0567,
+      "fit": 1.0567,
+      "ratio": 1,
+      "fogDetail": false,
+      "fogPathChars": 24937,
+      "fogRegions": 7466,
+      "discovered": 16,
+      "domFogChars": 24937,
+      "domFogSubpaths": 34,
+      "blankedBase": 7466,
+      "blankedStroke": 7466,
+      "stationary": {
+        "x": 611.9,
+        "y": 682.1,
+        "w": 24.4,
+        "h": 33.9
+      },
+      "stationaryInfo": {
+        "status": null,
+        "moving": null,
+        "region": "region-4662"
+      },
+      "scout": null,
+      "scoutInfo": null,
+      "crown": {
+        "x": 583.3,
+        "y": 688,
+        "w": 17.7,
+        "h": 17.7
+      },
+      "armies": 1,
+      "marches": 0,
+      "scoutStatus": "IDLE",
+      "medians": {
+        "stationary": {
+          "w": 24.4,
+          "h": 33.9
+        },
+        "scout": {
+          "w": null,
+          "h": null
+        },
+        "crown": {
+          "w": 17.7,
+          "h": 17.7
+        }
+      }
+    },
+    "zoom3": {
+      "zoom": 3.59,
+      "fit": 1.0567,
+      "ratio": 3.397,
+      "fogDetail": false,
+      "fogPathChars": 24937,
+      "fogRegions": 7466,
+      "discovered": 16,
+      "domFogChars": 24937,
+      "domFogSubpaths": 34,
+      "blankedBase": 7466,
+      "blankedStroke": 7466,
+      "stationary": {
+        "x": 305.4,
+        "y": 1374.5,
+        "w": 24.4,
+        "h": 33.9
+      },
+      "stationaryInfo": {
+        "status": null,
+        "moving": null,
+        "region": "region-4662"
+      },
+      "scout": null,
+      "scoutInfo": null,
+      "crown": {
+        "x": 271.4,
+        "y": 1375.1,
+        "w": 28.3,
+        "h": 28.3
+      },
+      "armies": 1,
+      "marches": 0,
+      "scoutStatus": "IDLE",
+      "medians": {
+        "stationary": {
+          "w": 24.4,
+          "h": 33.9
+        },
+        "scout": {
+          "w": null,
+          "h": null
+        },
+        "crown": {
+          "w": 28.3,
+          "h": 28.3
+        }
+      }
+    },
+    "zoom4": {
+      "zoom": 5.39,
+      "fit": 1.0567,
+      "ratio": 5.101,
+      "fogDetail": true,
+      "fogPathChars": 71632,
+      "fogRegions": 7466,
+      "discovered": 16,
+      "domFogChars": 71632,
+      "domFogSubpaths": 432,
+      "blankedBase": 7466,
+      "blankedStroke": 7466,
+      "stationary": {
+        "x": 87.6,
+        "y": 1866.5,
+        "w": 24.4,
+        "h": 33.9
+      },
+      "stationaryInfo": {
+        "status": null,
+        "moving": null,
+        "region": "region-4662"
+      },
+      "scout": null,
+      "scoutInfo": null,
+      "crown": {
+        "x": 53.6,
+        "y": 1867.1,
+        "w": 28.3,
+        "h": 28.3
+      },
+      "armies": 1,
+      "marches": 0,
+      "scoutStatus": "IDLE",
+      "medians": {
+        "stationary": {
+          "w": 24.4,
+          "h": 33.9
+        },
+        "scout": {
+          "w": null,
+          "h": null
+        },
+        "crown": {
+          "w": 28.3,
+          "h": 28.3
+        }
+      }
+    },
+    "max": {
+      "zoom": 40,
+      "fit": 1.0567,
+      "ratio": 37.855,
+      "fogDetail": true,
+      "fogPathChars": 0,
+      "fogRegions": 7466,
+      "discovered": 16,
+      "domFogChars": 0,
+      "domFogSubpaths": 0,
+      "blankedBase": 7466,
+      "blankedStroke": 7466,
+      "stationary": {
+        "x": -4100.5,
+        "y": 11326.5,
+        "w": 24.4,
+        "h": 33.9
+      },
+      "stationaryInfo": {
+        "status": null,
+        "moving": null,
+        "region": "region-4662"
+      },
+      "scout": null,
+      "scoutInfo": null,
+      "crown": {
+        "x": -4134.4,
+        "y": 11327.1,
+        "w": 28.3,
+        "h": 28.3
+      },
+      "armies": 1,
+      "marches": 0,
+      "scoutStatus": "IDLE",
+      "medians": {
+        "stationary": {
+          "w": 24.4,
+          "h": 33.9
+        },
+        "scout": {
+          "w": null,
+          "h": null
+        },
+        "crown": {
+          "w": 28.3,
+          "h": 28.3
+        }
+      }
+    },
+    "resized": {
+      "zoom": 1.0567,
+      "fit": 1.0567,
+      "ratio": 1,
+      "fogDetail": false,
+      "fogPathChars": 24937,
+      "fogRegions": 7466,
+      "discovered": 16,
+      "domFogChars": 24937,
+      "domFogSubpaths": 34,
+      "blankedBase": 7466,
+      "blankedStroke": 7466,
+      "stationary": {
+        "x": 547.8,
+        "y": 627.4,
+        "w": 24.4,
+        "h": 33.9
+      },
+      "stationaryInfo": {
+        "status": null,
+        "moving": null,
+        "region": "region-4662"
+      },
+      "scout": null,
+      "scoutInfo": null,
+      "crown": {
+        "x": 519.2,
+        "y": 633.4,
+        "w": 17.7,
+        "h": 17.7
+      },
+      "armies": 1,
+      "marches": 0,
+      "scoutStatus": "IDLE",
+      "medians": {
+        "stationary": {
+          "w": 24.4,
+          "h": 33.9
+        },
+        "scout": {
+          "w": null,
+          "h": null
+        },
+        "crown": {
+          "w": 17.7,
+          "h": 17.7
+        }
+      }
+    }
+  },
+  "probe": {
+    "fit": {
+      "checked": [
+        {
+          "id": "region-4003",
+          "discovered": true,
+          "onFog": false,
+          "regionHit": "region-4662",
+          "x": 594.8,
+          "y": 689.2,
+          "baseFill": "#2aa549"
+        },
+        {
+          "id": "region-4212",
+          "discovered": true,
+          "onFog": false,
+          "regionHit": "region-4662",
+          "x": 595.3,
+          "y": 698.2,
+          "baseFill": "#35c05d"
+        },
+        {
+          "id": "region-5872",
+          "discovered": true,
+          "onFog": false,
+          "regionHit": "region-4662",
+          "x": 585.6,
+          "y": 695.1,
+          "baseFill": "#2aa549"
+        },
+        {
+          "id": "region-5914",
+          "discovered": true,
+          "onFog": false,
+          "regionHit": "region-4662",
+          "x": 598.2,
+          "y": 692.6,
+          "baseFill": "#dda278"
+        },
+        {
+          "id": "region-7099",
+          "discovered": true,
+          "onFog": false,
+          "regionHit": "region-4662",
+          "x": 589.7,
+          "y": 701.3,
+          "baseFill": "#269c44"
+        },
+        {
+          "id": "region-4662",
+          "discovered": true,
+          "onFog": false,
+          "regionHit": "region-4662",
+          "x": 591.1,
+          "y": 693.1,
+          "baseFill": "#2aa549"
+        },
+        {
+          "id": "region-0",
+          "discovered": false,
+          "onFog": true,
+          "regionHit": "region-3524",
+          "x": 484.9,
+          "y": 424,
+          "baseFill": "none"
+        },
+        {
+          "id": "region-1",
+          "discovered": false,
+          "onFog": true,
+          "regionHit": "region-2267",
+          "x": 551.1,
+          "y": 356,
+          "baseFill": "none"
+        },
+        {
+          "id": "region-2",
+          "discovered": false,
+          "onFog": true,
+          "regionHit": "region-2273",
+          "x": 795.9,
+          "y": 406.2,
+          "baseFill": "none"
+        },
+        {
+          "id": "region-3",
+          "discovered": false,
+          "onFog": true,
+          "regionHit": "region-3588",
+          "x": 970.4,
+          "y": 382.6,
+          "baseFill": "none"
+        },
+        {
+          "id": "region-4",
+          "discovered": false,
+          "onFog": true,
+          "regionHit": null,
+          "x": 464.5,
+          "y": 345.2,
+          "baseFill": "none"
+        },
+        {
+          "id": "region-5",
+          "discovered": false,
+          "onFog": true,
+          "regionHit": "region-2026",
+          "x": 711.3,
+          "y": 465.4,
+          "baseFill": "none"
+        },
+        {
+          "id": "region-6",
+          "discovered": false,
+          "onFog": true,
+          "regionHit": "region-2417",
+          "x": 583.3,
+          "y": 344.5,
+          "baseFill": "none"
+        },
+        {
+          "id": "region-7",
+          "discovered": false,
+          "onFog": true,
+          "regionHit": "region-140",
+          "x": 673.5,
+          "y": 592.7,
+          "baseFill": "none"
+        }
+      ],
+      "missing": [],
+      "clickableDiscovered": null,
+      "clickableHidden": null
+    },
+    "selectionRun": {
+      "checked": [
+        {
+          "id": "region-4003",
+          "discovered": true,
+          "onFog": false,
+          "regionHit": "region-4662",
+          "x": 594.8,
+          "y": 689.2,
+          "baseFill": "#2aa549"
+        },
+        {
+          "id": "region-4212",
+          "discovered": true,
+          "onFog": false,
+          "regionHit": "region-4662",
+          "x": 595.3,
+          "y": 698.2,
+          "baseFill": "#35c05d"
+        },
+        {
+          "id": "region-5872",
+          "discovered": true,
+          "onFog": false,
+          "regionHit": "region-4662",
+          "x": 585.6,
+          "y": 695.1,
+          "baseFill": "#2aa549"
+        },
+        {
+          "id": "region-5914",
+          "discovered": true,
+          "onFog": false,
+          "regionHit": "region-4662",
+          "x": 598.2,
+          "y": 692.6,
+          "baseFill": "#dda278"
+        },
+        {
+          "id": "region-7099",
+          "discovered": true,
+          "onFog": false,
+          "regionHit": "region-4662",
+          "x": 589.7,
+          "y": 701.3,
+          "baseFill": "#269c44"
+        },
+        {
+          "id": "region-4662",
+          "discovered": true,
+          "onFog": false,
+          "regionHit": "region-4662",
+          "x": 591.1,
+          "y": 693.1,
+          "baseFill": "#2aa549"
+        },
+        {
+          "id": "region-0",
+          "discovered": false,
+          "onFog": true,
+          "regionHit": "region-3524",
+          "x": 484.9,
+          "y": 424,
+          "baseFill": "none"
+        },
+        {
+          "id": "region-1",
+          "discovered": false,
+          "onFog": true,
+          "regionHit": "region-2267",
+          "x": 551.1,
+          "y": 356,
+          "baseFill": "none"
+        },
+        {
+          "id": "region-2",
+          "discovered": false,
+          "onFog": true,
+          "regionHit": "region-2273",
+          "x": 795.9,
+          "y": 406.2,
+          "baseFill": "none"
+        },
+        {
+          "id": "region-3",
+          "discovered": false,
+          "onFog": true,
+          "regionHit": "region-3588",
+          "x": 970.4,
+          "y": 382.6,
+          "baseFill": "none"
+        },
+        {
+          "id": "region-4",
+          "discovered": false,
+          "onFog": true,
+          "regionHit": null,
+          "x": 464.5,
+          "y": 345.2,
+          "baseFill": "none"
+        },
+        {
+          "id": "region-5",
+          "discovered": false,
+          "onFog": true,
+          "regionHit": "region-2026",
+          "x": 711.3,
+          "y": 465.4,
+          "baseFill": "none"
+        },
+        {
+          "id": "region-6",
+          "discovered": false,
+          "onFog": true,
+          "regionHit": "region-2417",
+          "x": 583.3,
+          "y": 344.5,
+          "baseFill": "none"
+        },
+        {
+          "id": "region-7",
+          "discovered": false,
+          "onFog": true,
+          "regionHit": "region-140",
+          "x": 673.5,
+          "y": 592.7,
+          "baseFill": "none"
+        }
+      ],
+      "missing": [],
+      "clickableDiscovered": null,
+      "clickableHidden": null
+    }
+  },
+  "selection": {
+    "markerCenters": {
+      "army": {
+        "x": 624.1,
+        "y": 699
+      },
+      "scout": null
+    },
+    "armySelected": "stationary:03ecb862-7f6c-467a-a710-6145eb64d17d",
+    "armySelectedRegion": null
+  }
+}

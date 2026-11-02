@@ -1,0 +1,21 @@
+
+> the-realm@0.0.0 dev:server
+> npm run dev --workspace=@the-realm/server
+
+
+> @the-realm/server@0.0.0 dev
+> tsx watch src/server.ts
+
+{"level":30,"time":1793556983062,"pid":12264,"hostname":"SHEKO","msg":"Server listening at http://127.0.0.1:3001"}
+server listening on http://localhost:3001
+{"level":30,"time":1793556983062,"pid":12264,"hostname":"SHEKO","msg":"Server listening at http://25.14.128.248:3001"}
+{"level":30,"time":1793556983062,"pid":12264,"hostname":"SHEKO","msg":"Server listening at http://192.168.1.4:3001"}
+{"level":30,"time":1793556998028,"pid":12264,"hostname":"SHEKO","reqId":"req-1","req":{"method":"GET","url":"/api/auth/me","host":"localhost:3001","remoteAddress":"127.0.0.1","remotePort":53887},"msg":"incoming request"}
+{"level":30,"time":1793556998035,"pid":12264,"hostname":"SHEKO","reqId":"req-1","res":{"statusCode":401},"responseTime":6.393400000000838,"msg":"request completed"}
+{"level":30,"time":1793556998044,"pid":12264,"hostname":"SHEKO","reqId":"req-2","req":{"method":"GET","url":"/api/auth/me","host":"localhost:3001","remoteAddress":"127.0.0.1","remotePort":53889},"msg":"incoming request"}
+{"level":30,"time":1793556998045,"pid":12264,"hostname":"SHEKO","reqId":"req-2","res":{"statusCode":401},"responseTime":0.7890000000006694,"msg":"request completed"}
+{"level":30,"time":1793557078653,"pid":12264,"hostname":"SHEKO","reqId":"req-3","req":{"method":"GET","url":"/api/auth/me","host":"localhost:3001","remoteAddress":"127.0.0.1","remotePort":53842},"msg":"incoming request"}
+{"level":30,"time":1793557078653,"pid":12264,"hostname":"SHEKO","reqId":"req-3","res":{"statusCode":401},"responseTime":0.4009000000078231,"msg":"request completed"}
+{"level":30,"time":1793557078734,"pid":12264,"hostname":"SHEKO","reqId":"req-4","req":{"method":"GET","url":"/api/auth/me","host":"localhost:3001","remoteAddress":"127.0.0.1","remotePort":53846},"msg":"incoming request"}
+{"level":30,"time":1793557078735,"pid":12264,"hostname":"SHEKO","reqId":"req-4","res":{"statusCode":401},"responseTime":0.38680000000749715,"msg":"request completed"}
+8:29:05 PM [tsx] change in ./..\..\packages\shared\dist\index.js Rerunning...

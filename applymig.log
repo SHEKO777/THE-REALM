@@ -1,0 +1,11 @@
+dev ledger columns: finished_at,rolled_back_at,started_at,applied_steps_count,logs,checksum,migration_name,id
+dev: 4 statements, checksum 933f60d01db3...
+dev: Hero table already present, DDL skipped
+dev: ledger recorded
+dev: hero="Hero" ledgerChecksumMatch=true
+test ledger columns: finished_at,rolled_back_at,started_at,applied_steps_count,logs,checksum,migration_name,id
+test: 4 statements, checksum 933f60d01db3...
+test: DDL applied
+test: ledger recorded
+test: hero="Hero" ledgerChecksumMatch=true
+HERO_MIGRATION_OK

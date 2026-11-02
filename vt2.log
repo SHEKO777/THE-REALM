@@ -1,0 +1,122 @@
+
+[1m[46m RUN [49m[22m [36mv3.2.7 [39m[90mE:/down/chrom/كنترول شفت ان/apps/server[39m
+
+{"level":30,"time":1791666522457,"pid":34248,"hostname":"SHEKO","reqId":"req-1","req":{"method":"GET","url":"/api/auth/csrf","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666522468,"pid":34248,"hostname":"SHEKO","reqId":"req-1","res":{"statusCode":200},"responseTime":9.361500000000206,"msg":"request completed"}
+{"level":30,"time":1791666522468,"pid":34248,"hostname":"SHEKO","reqId":"req-2","req":{"method":"POST","url":"/api/auth/register","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666522494,"pid":34248,"hostname":"SHEKO","reqId":"req-2","res":{"statusCode":201},"responseTime":25.380300000000034,"msg":"request completed"}
+{"level":30,"time":1791666522494,"pid":34248,"hostname":"SHEKO","reqId":"req-3","req":{"method":"POST","url":"/api/auth/login","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666522513,"pid":34248,"hostname":"SHEKO","reqId":"req-3","res":{"statusCode":200},"responseTime":18.727699999999913,"msg":"request completed"}
+{"level":30,"time":1791666522513,"pid":34248,"hostname":"SHEKO","reqId":"req-4","req":{"method":"POST","url":"/api/players","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666522527,"pid":34248,"hostname":"SHEKO","reqId":"req-4","res":{"statusCode":201},"responseTime":13.39610000000016,"msg":"request completed"}
+{"level":30,"time":1791666522567,"pid":34248,"hostname":"SHEKO","reqId":"req-5","req":{"method":"POST","url":"/api/world/tiles/1/1/buildings","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666522586,"pid":34248,"hostname":"SHEKO","reqId":"req-5","res":{"statusCode":201},"responseTime":18.996599999999944,"msg":"request completed"}
+{"level":30,"time":1791666522592,"pid":34248,"hostname":"SHEKO","reqId":"req-6","req":{"method":"GET","url":"/api/world/tiles?minX=0&maxX=3&minY=0&maxY=3","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666522631,"pid":34248,"hostname":"SHEKO","reqId":"req-6","res":{"statusCode":200},"responseTime":39.76710000000003,"msg":"request completed"}
+{"level":30,"time":1791666522633,"pid":34248,"hostname":"SHEKO","reqId":"req-7","req":{"method":"GET","url":"/api/world/landmarks","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666522641,"pid":34248,"hostname":"SHEKO","reqId":"req-7","res":{"statusCode":200},"responseTime":8.556400000000167,"msg":"request completed"}
+{"level":30,"time":1791666522933,"pid":34248,"hostname":"SHEKO","reqId":"req-1","req":{"method":"GET","url":"/api/auth/csrf","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666522934,"pid":34248,"hostname":"SHEKO","reqId":"req-1","res":{"statusCode":200},"responseTime":0.5390999999999622,"msg":"request completed"}
+{"level":30,"time":1791666522934,"pid":34248,"hostname":"SHEKO","reqId":"req-2","req":{"method":"POST","url":"/api/auth/register","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666522960,"pid":34248,"hostname":"SHEKO","reqId":"req-2","res":{"statusCode":201},"responseTime":25.286000000000058,"msg":"request completed"}
+{"level":30,"time":1791666522960,"pid":34248,"hostname":"SHEKO","reqId":"req-3","req":{"method":"POST","url":"/api/auth/login","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666523010,"pid":34248,"hostname":"SHEKO","reqId":"req-3","res":{"statusCode":200},"responseTime":49.683500000000095,"msg":"request completed"}
+{"level":30,"time":1791666523010,"pid":34248,"hostname":"SHEKO","reqId":"req-4","req":{"method":"POST","url":"/api/players","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666523043,"pid":34248,"hostname":"SHEKO","reqId":"req-4","res":{"statusCode":201},"responseTime":33.15390000000025,"msg":"request completed"}
+{"level":30,"time":1791666523345,"pid":34248,"hostname":"SHEKO","reqId":"req-5","req":{"method":"GET","url":"/api/world/tiles/2/1/stronghold","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666523375,"pid":34248,"hostname":"SHEKO","reqId":"req-5","res":{"statusCode":200},"responseTime":30.507500000000164,"msg":"request completed"}
+{"level":30,"time":1791666523543,"pid":34248,"hostname":"SHEKO","reqId":"req-1","req":{"method":"GET","url":"/api/auth/csrf","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666523543,"pid":34248,"hostname":"SHEKO","reqId":"req-1","res":{"statusCode":200},"responseTime":0.35150000000021464,"msg":"request completed"}
+{"level":30,"time":1791666523543,"pid":34248,"hostname":"SHEKO","reqId":"req-2","req":{"method":"POST","url":"/api/auth/register","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666523585,"pid":34248,"hostname":"SHEKO","reqId":"req-2","res":{"statusCode":201},"responseTime":41.372499999999945,"msg":"request completed"}
+{"level":30,"time":1791666523585,"pid":34248,"hostname":"SHEKO","reqId":"req-3","req":{"method":"POST","url":"/api/auth/login","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666523635,"pid":34248,"hostname":"SHEKO","reqId":"req-3","res":{"statusCode":200},"responseTime":49.603399999999965,"msg":"request completed"}
+{"level":30,"time":1791666523635,"pid":34248,"hostname":"SHEKO","reqId":"req-4","req":{"method":"POST","url":"/api/players","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666523697,"pid":34248,"hostname":"SHEKO","reqId":"req-4","res":{"statusCode":201},"responseTime":62.35180000000037,"msg":"request completed"}
+{"level":30,"time":1791666523698,"pid":34248,"hostname":"SHEKO","reqId":"req-5","req":{"method":"GET","url":"/api/auth/csrf","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666523698,"pid":34248,"hostname":"SHEKO","reqId":"req-5","res":{"statusCode":200},"responseTime":0.6276999999995496,"msg":"request completed"}
+{"level":30,"time":1791666523699,"pid":34248,"hostname":"SHEKO","reqId":"req-6","req":{"method":"POST","url":"/api/auth/register","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666523735,"pid":34248,"hostname":"SHEKO","reqId":"req-6","res":{"statusCode":201},"responseTime":35.91820000000007,"msg":"request completed"}
+{"level":30,"time":1791666523735,"pid":34248,"hostname":"SHEKO","reqId":"req-7","req":{"method":"POST","url":"/api/auth/login","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666523769,"pid":34248,"hostname":"SHEKO","reqId":"req-7","res":{"statusCode":200},"responseTime":34.326800000000276,"msg":"request completed"}
+{"level":30,"time":1791666523769,"pid":34248,"hostname":"SHEKO","reqId":"req-8","req":{"method":"POST","url":"/api/players","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666523883,"pid":34248,"hostname":"SHEKO","reqId":"req-8","res":{"statusCode":201},"responseTime":113.75829999999996,"msg":"request completed"}
+{"level":30,"time":1791666523884,"pid":34248,"hostname":"SHEKO","reqId":"req-9","req":{"method":"GET","url":"/api/auth/csrf","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666523885,"pid":34248,"hostname":"SHEKO","reqId":"req-9","res":{"statusCode":200},"responseTime":1.0738999999998668,"msg":"request completed"}
+{"level":30,"time":1791666523886,"pid":34248,"hostname":"SHEKO","reqId":"req-a","req":{"method":"POST","url":"/api/auth/register","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666523943,"pid":34248,"hostname":"SHEKO","reqId":"req-a","res":{"statusCode":201},"responseTime":57.04000000000042,"msg":"request completed"}
+{"level":30,"time":1791666523943,"pid":34248,"hostname":"SHEKO","reqId":"req-b","req":{"method":"POST","url":"/api/auth/login","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666523993,"pid":34248,"hostname":"SHEKO","reqId":"req-b","res":{"statusCode":200},"responseTime":49.57199999999966,"msg":"request completed"}
+{"level":30,"time":1791666523993,"pid":34248,"hostname":"SHEKO","reqId":"req-c","req":{"method":"POST","url":"/api/players","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666524029,"pid":34248,"hostname":"SHEKO","reqId":"req-c","res":{"statusCode":201},"responseTime":35.44959999999992,"msg":"request completed"}
+{"level":30,"time":1791666524763,"pid":34248,"hostname":"SHEKO","reqId":"req-d","req":{"method":"POST","url":"/api/army/recruit","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666524860,"pid":34248,"hostname":"SHEKO","reqId":"req-d","res":{"statusCode":201},"responseTime":96.7813000000001,"msg":"request completed"}
+{"level":30,"time":1791666524860,"pid":34248,"hostname":"SHEKO","reqId":"req-e","req":{"method":"POST","url":"/api/army/recruit","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666524962,"pid":34248,"hostname":"SHEKO","reqId":"req-e","res":{"statusCode":201},"responseTime":102.01829999999973,"msg":"request completed"}
+{"level":30,"time":1791666524964,"pid":34248,"hostname":"SHEKO","reqId":"req-f","req":{"method":"POST","url":"/api/attacks","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666525060,"pid":34248,"hostname":"SHEKO","reqId":"req-f","res":{"statusCode":201},"responseTime":95.99189999999999,"msg":"request completed"}
+{"level":30,"time":1791666525745,"pid":34248,"hostname":"SHEKO","reqId":"req-1","req":{"method":"GET","url":"/api/auth/csrf","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666525746,"pid":34248,"hostname":"SHEKO","reqId":"req-1","res":{"statusCode":200},"responseTime":0.6538000000000466,"msg":"request completed"}
+{"level":30,"time":1791666525746,"pid":34248,"hostname":"SHEKO","reqId":"req-2","req":{"method":"POST","url":"/api/auth/register","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666525768,"pid":34248,"hostname":"SHEKO","reqId":"req-2","res":{"statusCode":201},"responseTime":21.927299999999377,"msg":"request completed"}
+{"level":30,"time":1791666525768,"pid":34248,"hostname":"SHEKO","reqId":"req-3","req":{"method":"POST","url":"/api/auth/login","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666525796,"pid":34248,"hostname":"SHEKO","reqId":"req-3","res":{"statusCode":200},"responseTime":27.884900000000016,"msg":"request completed"}
+{"level":30,"time":1791666525796,"pid":34248,"hostname":"SHEKO","reqId":"req-4","req":{"method":"POST","url":"/api/players","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666525833,"pid":34248,"hostname":"SHEKO","reqId":"req-4","res":{"statusCode":201},"responseTime":36.43379999999979,"msg":"request completed"}
+{"level":30,"time":1791666526073,"pid":34248,"hostname":"SHEKO","reqId":"req-5","req":{"method":"POST","url":"/api/army/recruit","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666526185,"pid":34248,"hostname":"SHEKO","reqId":"req-5","res":{"statusCode":201},"responseTime":111.8132999999998,"msg":"request completed"}
+{"level":30,"time":1791666526186,"pid":34248,"hostname":"SHEKO","reqId":"req-6","req":{"method":"GET","url":"/api/army","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666526226,"pid":34248,"hostname":"SHEKO","reqId":"req-6","res":{"statusCode":200},"responseTime":40.38969999999972,"msg":"request completed"}
+{"level":30,"time":1791666526230,"pid":34248,"hostname":"SHEKO","reqId":"req-7","req":{"method":"POST","url":"/api/attacks","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666526297,"pid":34248,"hostname":"SHEKO","reqId":"req-7","res":{"statusCode":201},"responseTime":67.35800000000017,"msg":"request completed"}
+{"level":30,"time":1791666526429,"pid":34248,"hostname":"SHEKO","reqId":"req-8","req":{"method":"POST","url":"/api/attacks","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666526456,"pid":34248,"hostname":"SHEKO","reqId":"req-8","res":{"statusCode":201},"responseTime":26.228399999999965,"msg":"request completed"}
+{"level":30,"time":1791666527016,"pid":34248,"hostname":"SHEKO","reqId":"req-1","req":{"method":"GET","url":"/api/auth/csrf","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666527016,"pid":34248,"hostname":"SHEKO","reqId":"req-1","res":{"statusCode":200},"responseTime":0.32449999999971624,"msg":"request completed"}
+{"level":30,"time":1791666527016,"pid":34248,"hostname":"SHEKO","reqId":"req-2","req":{"method":"POST","url":"/api/auth/register","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666527035,"pid":34248,"hostname":"SHEKO","reqId":"req-2","res":{"statusCode":201},"responseTime":18.305500000000393,"msg":"request completed"}
+{"level":30,"time":1791666527035,"pid":34248,"hostname":"SHEKO","reqId":"req-3","req":{"method":"POST","url":"/api/auth/login","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666527073,"pid":34248,"hostname":"SHEKO","reqId":"req-3","res":{"statusCode":200},"responseTime":37.8722000000007,"msg":"request completed"}
+{"level":30,"time":1791666527073,"pid":34248,"hostname":"SHEKO","reqId":"req-4","req":{"method":"POST","url":"/api/players","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666527116,"pid":34248,"hostname":"SHEKO","reqId":"req-4","res":{"statusCode":201},"responseTime":42.72520000000077,"msg":"request completed"}
+{"level":30,"time":1791666527318,"pid":34248,"hostname":"SHEKO","reqId":"req-5","req":{"method":"POST","url":"/api/army/recruit","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666527413,"pid":34248,"hostname":"SHEKO","reqId":"req-5","res":{"statusCode":201},"responseTime":94.50619999999981,"msg":"request completed"}
+{"level":30,"time":1791666527415,"pid":34248,"hostname":"SHEKO","reqId":"req-6","req":{"method":"POST","url":"/api/attacks","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666527420,"pid":34248,"hostname":"SHEKO","reqId":"req-6","res":{"statusCode":409},"responseTime":4.866799999999785,"msg":"request completed"}
+{"level":30,"time":1791666527717,"pid":34248,"hostname":"SHEKO","reqId":"req-1","req":{"method":"GET","url":"/api/auth/csrf","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666527718,"pid":34248,"hostname":"SHEKO","reqId":"req-1","res":{"statusCode":200},"responseTime":0.4822999999996682,"msg":"request completed"}
+{"level":30,"time":1791666527718,"pid":34248,"hostname":"SHEKO","reqId":"req-2","req":{"method":"POST","url":"/api/auth/register","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666527743,"pid":34248,"hostname":"SHEKO","reqId":"req-2","res":{"statusCode":201},"responseTime":24.568199999999706,"msg":"request completed"}
+{"level":30,"time":1791666527743,"pid":34248,"hostname":"SHEKO","reqId":"req-3","req":{"method":"POST","url":"/api/auth/login","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666527772,"pid":34248,"hostname":"SHEKO","reqId":"req-3","res":{"statusCode":200},"responseTime":28.612100000000282,"msg":"request completed"}
+{"level":30,"time":1791666527772,"pid":34248,"hostname":"SHEKO","reqId":"req-4","req":{"method":"POST","url":"/api/players","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666527811,"pid":34248,"hostname":"SHEKO","reqId":"req-4","res":{"statusCode":201},"responseTime":39.14180000000033,"msg":"request completed"}
+{"level":30,"time":1791666527846,"pid":34248,"hostname":"SHEKO","reqId":"req-5","req":{"method":"POST","url":"/api/attacks","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666527857,"pid":34248,"hostname":"SHEKO","reqId":"req-5","res":{"statusCode":409},"responseTime":11.519199999999728,"msg":"request completed"}
+{"level":30,"time":1791666527974,"pid":34248,"hostname":"SHEKO","reqId":"req-1","req":{"method":"GET","url":"/api/auth/csrf","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666527974,"pid":34248,"hostname":"SHEKO","reqId":"req-1","res":{"statusCode":200},"responseTime":0.33590000000003783,"msg":"request completed"}
+{"level":30,"time":1791666527974,"pid":34248,"hostname":"SHEKO","reqId":"req-2","req":{"method":"POST","url":"/api/auth/register","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666527998,"pid":34248,"hostname":"SHEKO","reqId":"req-2","res":{"statusCode":201},"responseTime":23.536399999999958,"msg":"request completed"}
+{"level":30,"time":1791666527998,"pid":34248,"hostname":"SHEKO","reqId":"req-3","req":{"method":"POST","url":"/api/auth/login","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666528016,"pid":34248,"hostname":"SHEKO","reqId":"req-3","res":{"statusCode":200},"responseTime":18.25540000000001,"msg":"request completed"}
+{"level":30,"time":1791666528016,"pid":34248,"hostname":"SHEKO","reqId":"req-4","req":{"method":"POST","url":"/api/players","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666528025,"pid":34248,"hostname":"SHEKO","reqId":"req-4","res":{"statusCode":201},"responseTime":8.122199999999793,"msg":"request completed"}
+{"level":30,"time":1791666528065,"pid":34248,"hostname":"SHEKO","reqId":"req-5","req":{"method":"POST","url":"/api/army/recruit","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666528091,"pid":34248,"hostname":"SHEKO","reqId":"req-5","res":{"statusCode":201},"responseTime":25.17739999999958,"msg":"request completed"}
+{"level":30,"time":1791666528091,"pid":34248,"hostname":"SHEKO","reqId":"req-6","req":{"method":"POST","url":"/api/attacks","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791666528104,"pid":34248,"hostname":"SHEKO","reqId":"req-6","res":{"statusCode":201},"responseTime":12.692199999999502,"msg":"request completed"}
+ [32m✓[39m tests/landmarks.test.ts [2m([22m[2m11 tests[22m[2m)[22m[33m 6052[2mms[22m[39m
+   [33m[2m✓[22m[39m the map is served real strategic locations and real buildings[2m > [22mexposes landmarks, and tiles carry the buildings and site actually there [33m 565[2mms[22m[39m
+   [33m[2m✓[22m[39m the map is served real strategic locations and real buildings[2m > [22mdescribes a selected site: walls, domain, and a band of intelligence [33m 733[2mms[22m[39m
+   [33m[2m✓[22m[39m a fortress's domain changes hands with it[2m > [22mtakes the seat and its holdings, but never a third party's land or a capital [33m 1959[2mms[22m[39m
+   [33m[2m✓[22m[39m a garrison has a real position on the map[2m > [22mstands on its seat, musters where it marches from, and lands on ground it takes [33m 1121[2mms[22m[39m
+   [33m[2m✓[22m[39m MOVE marches reposition a garrison without fighting[2m > [22mrefuses to walk into land you do not hold [33m 964[2mms[22m[39m
+   [33m[2m✓[22m[39m MOVE marches reposition a garrison without fighting[2m > [22mrefuses to reposition a ruler who has no garrison [33m 437[2mms[22m[39m
+ [32m✓[39m tests/regions.test.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m tests/world-gen.test.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 60[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m3 passed[39m[22m[90m (3)[39m
+[2m      Tests [22m [1m[32m27 passed[39m[22m[90m (27)[39m
+[2m   Start at [22m 00:08:40
+[2m   Duration [22m 7.96s[2m (transform 505ms, setup 77ms, collect 965ms, tests 6.12s, environment 0ms, prepare 332ms)[22m
+

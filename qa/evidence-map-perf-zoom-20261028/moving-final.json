@@ -1,0 +1,981 @@
+{
+  "setup": {
+    "marches": 1,
+    "scoutStatus": "RETURNING",
+    "count": 7482
+  },
+  "modes": {
+    "zoom4": {
+      "zoom": 5.39,
+      "fit": 1.0567,
+      "ratio": 5.101,
+      "fogDetail": true,
+      "fogPathChars": 123452,
+      "moving": {
+        "x": 704.2,
+        "y": 494.7,
+        "w": 29.9,
+        "h": 36.5
+      },
+      "movingInfo": {
+        "status": null,
+        "region": "region-4662"
+      },
+      "scout": {
+        "x": 641,
+        "y": 362.7,
+        "w": 34.2,
+        "h": 40.9
+      },
+      "scoutInfo": {
+        "status": "RETURNING",
+        "region": "region-5911"
+      },
+      "start": {
+        "x": 716.2,
+        "y": 514.5,
+        "w": 10,
+        "h": 10
+      },
+      "end": {
+        "x": 699.8,
+        "y": 538.4,
+        "w": 14,
+        "h": 14
+      },
+      "crown": {
+        "x": 692.6,
+        "y": 531.2,
+        "w": 28.3,
+        "h": 28.3
+      },
+      "marches": 1,
+      "scoutStatus": "RETURNING",
+      "selectedUnit": null,
+      "selected": null,
+      "samples": [
+        {
+          "zoom": 5.39,
+          "fit": 1.0567,
+          "ratio": 5.101,
+          "fogDetail": true,
+          "fogPathChars": 123452,
+          "moving": {
+            "x": 704.2,
+            "y": 494.7,
+            "w": 29.9,
+            "h": 36.5
+          },
+          "movingInfo": {
+            "status": null,
+            "region": "region-4662"
+          },
+          "scout": {
+            "x": 641,
+            "y": 362.7,
+            "w": 34.2,
+            "h": 40.9
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "region": "region-5911"
+          },
+          "start": {
+            "x": 716.2,
+            "y": 514.5,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 699.8,
+            "y": 538.4,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 692.6,
+            "y": 531.2,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "marches": 1,
+          "scoutStatus": "RETURNING",
+          "selectedUnit": null,
+          "selected": null
+        },
+        {
+          "zoom": 5.39,
+          "fit": 1.0567,
+          "ratio": 5.101,
+          "fogDetail": true,
+          "fogPathChars": 123452,
+          "moving": {
+            "x": 705.5,
+            "y": 495.3,
+            "w": 28.2,
+            "h": 35.9
+          },
+          "movingInfo": {
+            "status": null,
+            "region": "region-4662"
+          },
+          "scout": {
+            "x": 641.1,
+            "y": 362.8,
+            "w": 34,
+            "h": 40.4
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "region": "region-5911"
+          },
+          "start": {
+            "x": 716.2,
+            "y": 514.5,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 699.8,
+            "y": 538.4,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 692.6,
+            "y": 531.2,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "marches": 1,
+          "scoutStatus": "RETURNING",
+          "selectedUnit": null,
+          "selected": null
+        },
+        {
+          "zoom": 5.39,
+          "fit": 1.0567,
+          "ratio": 5.101,
+          "fogDetail": true,
+          "fogPathChars": 123452,
+          "moving": {
+            "x": 705.5,
+            "y": 495.4,
+            "w": 28.6,
+            "h": 35.8
+          },
+          "movingInfo": {
+            "status": null,
+            "region": "region-4662"
+          },
+          "scout": {
+            "x": 640.4,
+            "y": 364.1,
+            "w": 30.4,
+            "h": 38.6
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "region": "region-5911"
+          },
+          "start": {
+            "x": 716.2,
+            "y": 514.5,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 699.8,
+            "y": 538.4,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 692.6,
+            "y": 531.2,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "marches": 1,
+          "scoutStatus": "RETURNING",
+          "selectedUnit": null,
+          "selected": null
+        },
+        {
+          "zoom": 5.39,
+          "fit": 1.0567,
+          "ratio": 5.101,
+          "fogDetail": true,
+          "fogPathChars": 123452,
+          "moving": {
+            "x": 705.5,
+            "y": 494.8,
+            "w": 30.7,
+            "h": 36.5
+          },
+          "movingInfo": {
+            "status": null,
+            "region": "region-4662"
+          },
+          "scout": {
+            "x": 639.1,
+            "y": 362.9,
+            "w": 30.9,
+            "h": 39.9
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "region": "region-5911"
+          },
+          "start": {
+            "x": 716.2,
+            "y": 514.5,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 699.8,
+            "y": 538.4,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 692.6,
+            "y": 531.2,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "marches": 1,
+          "scoutStatus": "RETURNING",
+          "selectedUnit": null,
+          "selected": null
+        },
+        {
+          "zoom": 5.39,
+          "fit": 1.0567,
+          "ratio": 5.101,
+          "fogDetail": true,
+          "fogPathChars": 123452,
+          "moving": {
+            "x": 705.5,
+            "y": 495.2,
+            "w": 33,
+            "h": 36
+          },
+          "movingInfo": {
+            "status": null,
+            "region": "region-4662"
+          },
+          "scout": {
+            "x": 639.9,
+            "y": 362.8,
+            "w": 30,
+            "h": 39.9
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "region": "region-5911"
+          },
+          "start": {
+            "x": 716.2,
+            "y": 514.5,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 699.8,
+            "y": 538.4,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 692.6,
+            "y": 531.2,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "marches": 1,
+          "scoutStatus": "RETURNING",
+          "selectedUnit": null,
+          "selected": null
+        }
+      ],
+      "medians": {
+        "moving": {
+          "w": 29.9,
+          "h": 36
+        },
+        "scout": {
+          "w": 30.9,
+          "h": 39.9
+        },
+        "start": {
+          "w": 10,
+          "h": 10
+        },
+        "end": {
+          "w": 14,
+          "h": 14
+        },
+        "crown": {
+          "w": 28.3,
+          "h": 28.3
+        }
+      }
+    },
+    "zoom4Panned": {
+      "zoom": 5.39,
+      "fit": 1.0567,
+      "ratio": 5.101,
+      "fogDetail": true,
+      "fogPathChars": 144940,
+      "moving": {
+        "x": 535.4,
+        "y": 495.6,
+        "w": 33.1,
+        "h": 35.6
+      },
+      "movingInfo": {
+        "status": null,
+        "region": "region-4662"
+      },
+      "scout": {
+        "x": 470.7,
+        "y": 363.3,
+        "w": 29.6,
+        "h": 39.6
+      },
+      "scoutInfo": {
+        "status": "RETURNING",
+        "region": "region-5911"
+      },
+      "start": {
+        "x": 546.2,
+        "y": 514.5,
+        "w": 10,
+        "h": 10
+      },
+      "end": {
+        "x": 529.8,
+        "y": 538.4,
+        "w": 14,
+        "h": 14
+      },
+      "crown": {
+        "x": 522.6,
+        "y": 531.2,
+        "w": 28.3,
+        "h": 28.3
+      },
+      "marches": 1,
+      "scoutStatus": "RETURNING",
+      "selectedUnit": null,
+      "selected": null,
+      "samples": [
+        {
+          "zoom": 5.39,
+          "fit": 1.0567,
+          "ratio": 5.101,
+          "fogDetail": true,
+          "fogPathChars": 144940,
+          "moving": {
+            "x": 535.4,
+            "y": 495.6,
+            "w": 33.1,
+            "h": 35.6
+          },
+          "movingInfo": {
+            "status": null,
+            "region": "region-4662"
+          },
+          "scout": {
+            "x": 470.7,
+            "y": 363.3,
+            "w": 29.6,
+            "h": 39.6
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "region": "region-5911"
+          },
+          "start": {
+            "x": 546.2,
+            "y": 514.5,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 529.8,
+            "y": 538.4,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 522.6,
+            "y": 531.2,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "marches": 1,
+          "scoutStatus": "RETURNING",
+          "selectedUnit": null,
+          "selected": null
+        },
+        {
+          "zoom": 5.39,
+          "fit": 1.0567,
+          "ratio": 5.101,
+          "fogDetail": true,
+          "fogPathChars": 144940,
+          "moving": {
+            "x": 533.9,
+            "y": 495.1,
+            "w": 31.9,
+            "h": 36.1
+          },
+          "movingInfo": {
+            "status": null,
+            "region": "region-4662"
+          },
+          "scout": {
+            "x": 471.3,
+            "y": 363.9,
+            "w": 31,
+            "h": 39.6
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "region": "region-5911"
+          },
+          "start": {
+            "x": 546.2,
+            "y": 514.5,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 529.8,
+            "y": 538.4,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 522.6,
+            "y": 531.2,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "marches": 1,
+          "scoutStatus": "RETURNING",
+          "selectedUnit": null,
+          "selected": null
+        },
+        {
+          "zoom": 5.39,
+          "fit": 1.0567,
+          "ratio": 5.101,
+          "fogDetail": true,
+          "fogPathChars": 144940,
+          "moving": {
+            "x": 534.5,
+            "y": 494.8,
+            "w": 29.5,
+            "h": 36.5
+          },
+          "movingInfo": {
+            "status": null,
+            "region": "region-4662"
+          },
+          "scout": {
+            "x": 471.2,
+            "y": 362.8,
+            "w": 34.5,
+            "h": 41
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "region": "region-5911"
+          },
+          "start": {
+            "x": 546.2,
+            "y": 514.5,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 529.8,
+            "y": 538.4,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 522.6,
+            "y": 531.2,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "marches": 1,
+          "scoutStatus": "RETURNING",
+          "selectedUnit": null,
+          "selected": null
+        },
+        {
+          "zoom": 5.39,
+          "fit": 1.0567,
+          "ratio": 5.101,
+          "fogDetail": true,
+          "fogPathChars": 144940,
+          "moving": {
+            "x": 535.5,
+            "y": 495.6,
+            "w": 28.2,
+            "h": 35.7
+          },
+          "movingInfo": {
+            "status": null,
+            "region": "region-4662"
+          },
+          "scout": {
+            "x": 471.4,
+            "y": 363.2,
+            "w": 33.5,
+            "h": 40.1
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "region": "region-5911"
+          },
+          "start": {
+            "x": 546.2,
+            "y": 514.5,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 529.8,
+            "y": 538.4,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 522.6,
+            "y": 531.2,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "marches": 1,
+          "scoutStatus": "RETURNING",
+          "selectedUnit": null,
+          "selected": null
+        },
+        {
+          "zoom": 5.39,
+          "fit": 1.0567,
+          "ratio": 5.101,
+          "fogDetail": true,
+          "fogPathChars": 144940,
+          "moving": {
+            "x": 535.5,
+            "y": 495.2,
+            "w": 28.7,
+            "h": 36
+          },
+          "movingInfo": {
+            "status": null,
+            "region": "region-4662"
+          },
+          "scout": {
+            "x": 470.1,
+            "y": 364.1,
+            "w": 30.6,
+            "h": 38.9
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "region": "region-5911"
+          },
+          "start": {
+            "x": 546.2,
+            "y": 514.5,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 529.8,
+            "y": 538.4,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 522.6,
+            "y": 531.2,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "marches": 1,
+          "scoutStatus": "RETURNING",
+          "selectedUnit": null,
+          "selected": null
+        }
+      ],
+      "medians": {
+        "moving": {
+          "w": 29.5,
+          "h": 36
+        },
+        "scout": {
+          "w": 31,
+          "h": 39.6
+        },
+        "start": {
+          "w": 10,
+          "h": 10
+        },
+        "end": {
+          "w": 14,
+          "h": 14
+        },
+        "crown": {
+          "w": 28.3,
+          "h": 28.3
+        }
+      }
+    },
+    "zoom4Resized": {
+      "zoom": 5.39,
+      "fit": 1.0567,
+      "ratio": 5.101,
+      "fogDetail": true,
+      "fogPathChars": 134462,
+      "moving": {
+        "x": 473.3,
+        "y": 455.2,
+        "w": 31,
+        "h": 36.3
+      },
+      "movingInfo": {
+        "status": null,
+        "region": "region-4662"
+      },
+      "scout": {
+        "x": 416.2,
+        "y": 334.6,
+        "w": 32.1,
+        "h": 40
+      },
+      "scoutInfo": {
+        "status": "RETURNING",
+        "region": "region-5911"
+      },
+      "start": {
+        "x": 485.6,
+        "y": 475,
+        "w": 10,
+        "h": 10
+      },
+      "end": {
+        "x": 470.4,
+        "y": 496.7,
+        "w": 14,
+        "h": 14
+      },
+      "crown": {
+        "x": 463.2,
+        "y": 489.5,
+        "w": 28.3,
+        "h": 28.3
+      },
+      "marches": 1,
+      "scoutStatus": "RETURNING",
+      "selectedUnit": null,
+      "selected": null,
+      "samples": [
+        {
+          "zoom": 5.39,
+          "fit": 1.0567,
+          "ratio": 5.101,
+          "fogDetail": true,
+          "fogPathChars": 134462,
+          "moving": {
+            "x": 473.3,
+            "y": 455.2,
+            "w": 31,
+            "h": 36.3
+          },
+          "movingInfo": {
+            "status": null,
+            "region": "region-4662"
+          },
+          "scout": {
+            "x": 416.2,
+            "y": 334.6,
+            "w": 32.1,
+            "h": 40
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "region": "region-5911"
+          },
+          "start": {
+            "x": 485.6,
+            "y": 475,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 470.4,
+            "y": 496.7,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 463.2,
+            "y": 489.5,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "marches": 1,
+          "scoutStatus": "RETURNING",
+          "selectedUnit": null,
+          "selected": null
+        },
+        {
+          "zoom": 5.39,
+          "fit": 1.0567,
+          "ratio": 5.101,
+          "fogDetail": true,
+          "fogPathChars": 134462,
+          "moving": {
+            "x": 474.4,
+            "y": 455.1,
+            "w": 29,
+            "h": 36.4
+          },
+          "movingInfo": {
+            "status": null,
+            "region": "region-4662"
+          },
+          "scout": {
+            "x": 416.2,
+            "y": 333.8,
+            "w": 34.6,
+            "h": 41
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "region": "region-5911"
+          },
+          "start": {
+            "x": 485.6,
+            "y": 475,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 470.4,
+            "y": 496.7,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 463.2,
+            "y": 489.5,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "marches": 1,
+          "scoutStatus": "RETURNING",
+          "selectedUnit": null,
+          "selected": null
+        },
+        {
+          "zoom": 5.39,
+          "fit": 1.0567,
+          "ratio": 5.101,
+          "fogDetail": true,
+          "fogPathChars": 134462,
+          "moving": {
+            "x": 475,
+            "y": 456,
+            "w": 28.2,
+            "h": 35.5
+          },
+          "movingInfo": {
+            "status": null,
+            "region": "region-4662"
+          },
+          "scout": {
+            "x": 416.5,
+            "y": 334.4,
+            "w": 32.7,
+            "h": 39.6
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "region": "region-5911"
+          },
+          "start": {
+            "x": 485.6,
+            "y": 475,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 470.4,
+            "y": 496.7,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 463.2,
+            "y": 489.5,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "marches": 1,
+          "scoutStatus": "RETURNING",
+          "selectedUnit": null,
+          "selected": null
+        },
+        {
+          "zoom": 5.39,
+          "fit": 1.0567,
+          "ratio": 5.101,
+          "fogDetail": true,
+          "fogPathChars": 134462,
+          "moving": {
+            "x": 475,
+            "y": 455.3,
+            "w": 28.7,
+            "h": 36.2
+          },
+          "movingInfo": {
+            "status": null,
+            "region": "region-4662"
+          },
+          "scout": {
+            "x": 414.8,
+            "y": 334.8,
+            "w": 30.9,
+            "h": 39.2
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "region": "region-5911"
+          },
+          "start": {
+            "x": 485.6,
+            "y": 475,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 470.4,
+            "y": 496.7,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 463.2,
+            "y": 489.5,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "marches": 1,
+          "scoutStatus": "RETURNING",
+          "selectedUnit": null,
+          "selected": null
+        },
+        {
+          "zoom": 5.39,
+          "fit": 1.0567,
+          "ratio": 5.101,
+          "fogDetail": true,
+          "fogPathChars": 134462,
+          "moving": {
+            "x": 475,
+            "y": 455.1,
+            "w": 32.1,
+            "h": 36.4
+          },
+          "movingInfo": {
+            "status": null,
+            "region": "region-4662"
+          },
+          "scout": {
+            "x": 414.3,
+            "y": 333.9,
+            "w": 30.6,
+            "h": 40.1
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "region": "region-5911"
+          },
+          "start": {
+            "x": 485.6,
+            "y": 475,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 470.4,
+            "y": 496.7,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 463.2,
+            "y": 489.5,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "marches": 1,
+          "scoutStatus": "RETURNING",
+          "selectedUnit": null,
+          "selected": null
+        }
+      ],
+      "medians": {
+        "moving": {
+          "w": 29,
+          "h": 36.3
+        },
+        "scout": {
+          "w": 32.1,
+          "h": 40
+        },
+        "start": {
+          "w": 10,
+          "h": 10
+        },
+        "end": {
+          "w": 14,
+          "h": 14
+        },
+        "crown": {
+          "w": 28.3,
+          "h": 28.3
+        }
+      }
+    }
+  },
+  "clicks": {
+    "armyCenter": {
+      "x": 719.1,
+      "y": 513.3
+    },
+    "army": {
+      "selectedUnit": "marching:22637f85-c678-4a2f-9f16-fe479cee932d",
+      "selected": null
+    },
+    "scoutCenter": {
+      "x": 718.5,
+      "y": 407
+    },
+    "scout": {
+      "selectedUnit": "scout",
+      "selected": null
+    }
+  }
+}

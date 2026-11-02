@@ -1,0 +1,58 @@
+
+[1m[46m RUN [49m[22m [36mv3.2.7 [39m[90mE:/down/chrom/كنترول شفت ان/apps/server[39m
+
+{"level":30,"time":1791732041705,"pid":17168,"hostname":"SHEKO","reqId":"req-1","req":{"method":"GET","url":"/api/auth/csrf","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791732041717,"pid":17168,"hostname":"SHEKO","reqId":"req-1","res":{"statusCode":200},"responseTime":11.146700000000237,"msg":"request completed"}
+{"level":30,"time":1791732041718,"pid":17168,"hostname":"SHEKO","reqId":"req-2","req":{"method":"POST","url":"/api/auth/register","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791732041751,"pid":17168,"hostname":"SHEKO","reqId":"req-2","res":{"statusCode":201},"responseTime":32.57860000000028,"msg":"request completed"}
+{"level":30,"time":1791732041752,"pid":17168,"hostname":"SHEKO","reqId":"req-3","req":{"method":"POST","url":"/api/auth/login","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791732041780,"pid":17168,"hostname":"SHEKO","reqId":"req-3","res":{"statusCode":200},"responseTime":28.063500000000204,"msg":"request completed"}
+{"level":30,"time":1791732041780,"pid":17168,"hostname":"SHEKO","reqId":"req-4","req":{"method":"POST","url":"/api/players","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791732041812,"pid":17168,"hostname":"SHEKO","reqId":"req-4","res":{"statusCode":201},"responseTime":31.80719999999974,"msg":"request completed"}
+{"level":30,"time":1791732041816,"pid":17168,"hostname":"SHEKO","reqId":"req-5","req":{"method":"POST","url":"/api/items/craft","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791732041821,"pid":17168,"hostname":"SHEKO","reqId":"req-5","res":{"statusCode":409},"responseTime":5.236999999999625,"msg":"request completed"}
+{"level":30,"time":1791732041827,"pid":17168,"hostname":"SHEKO","reqId":"req-6","req":{"method":"POST","url":"/api/army/recruit","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791732041871,"pid":17168,"hostname":"SHEKO","reqId":"req-6","res":{"statusCode":201},"responseTime":43.461399999999685,"msg":"request completed"}
+{"level":30,"time":1791732041871,"pid":17168,"hostname":"SHEKO","reqId":"req-7","req":{"method":"POST","url":"/api/boss/0c8508db-6c32-4420-ae04-f7348216f551/hit","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791732041887,"pid":17168,"hostname":"SHEKO","reqId":"req-7","res":{"statusCode":200},"responseTime":16.226400000000012,"msg":"request completed"}
+{"level":30,"time":1791732041889,"pid":17168,"hostname":"SHEKO","reqId":"req-8","req":{"method":"POST","url":"/api/boss/0c8508db-6c32-4420-ae04-f7348216f551/hit","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791732041904,"pid":17168,"hostname":"SHEKO","reqId":"req-8","res":{"statusCode":200},"responseTime":14.310699999999997,"msg":"request completed"}
+{"level":30,"time":1791732041905,"pid":17168,"hostname":"SHEKO","reqId":"req-9","req":{"method":"POST","url":"/api/boss/0c8508db-6c32-4420-ae04-f7348216f551/hit","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791732041927,"pid":17168,"hostname":"SHEKO","reqId":"req-9","res":{"statusCode":200},"responseTime":21.31919999999991,"msg":"request completed"}
+{"level":30,"time":1791732041931,"pid":17168,"hostname":"SHEKO","reqId":"req-a","req":{"method":"POST","url":"/api/items/craft","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791732041936,"pid":17168,"hostname":"SHEKO","reqId":"req-a","res":{"statusCode":400},"responseTime":5.670600000000377,"msg":"request completed"}
+ [31m❯[39m tests/bosses.test.ts [2m([22m[2m5 tests[22m[2m | [22m[31m1 failed[39m[2m | [22m[33m4 skipped[39m[2m)[22m[33m 950[2mms[22m[39m
+   [2m[90m↓[39m[22m lair placement[2m > [22mscatters six deterministic lairs on holdable ground
+   [2m[90m↓[39m[22m lair placement[2m > [22mrecipes resolve to real craftable gear
+[31m   [31m×[31m blacksmith kills and recipe unlocks[2m > [22mlocked recipes fail, the kill unlocks contributors, then crafting works[39m[33m 948[2mms[22m[39m
+[31m     → expected 400 to be 201 // Object.is equality[39m
+   [2m[90m↓[39m[22m blacksmith kills and recipe unlocks[2m > [22munexplored lairs stay hidden from detail, hit, and marker feeds
+   [2m[90m↓[39m[22m blacksmith kills and recipe unlocks[2m > [22ma commanding hero hits harder for the same army
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m tests/bosses.test.ts[2m > [22mblacksmith kills and recipe unlocks[2m > [22mlocked recipes fail, the kill unlocks contributors, then crafting works
+[31m[1mAssertionError[22m: expected 400 to be 201 // Object.is equality[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[32m- 201[39m
+[31m+ 400[39m
+
+[36m [2m❯[22m tests/bosses.test.ts:[2m142:32[22m[39m
+    [90m140| [39m      payload[33m:[39m { itemId[33m:[39m [32m"runeblade"[39m }[33m,[39m
+    [90m141| [39m    })[33m;[39m
+    [90m142| [39m    [34mexpect[39m(crafted[33m.[39mstatusCode)[33m.[39m[34mtoBe[39m([34m201[39m)[33m;[39m
+    [90m   | [39m                               [31m^[39m
+    [90m143| [39m    const goldAfter = Number((await prisma.playerResource.findFirstOrT…
+    [90m144| [39m    [34mexpect[39m(goldAfter)[33m.[39m[34mtoBeLessThan[39m(goldBefore)[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[33m4 skipped[39m[90m (5)[39m
+[2m   Start at [22m 18:20:39
+[2m   Duration [22m 2.63s[2m (transform 663ms, setup 47ms, collect 1.28s, tests 950ms, environment 0ms, prepare 141ms)[22m
+

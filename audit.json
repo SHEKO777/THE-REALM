@@ -1,0 +1,100 @@
+{
+ "world": {
+  "id": "7b223a4d-9070-426c-82f4-bfb95a9eccfc",
+  "name": "main",
+  "size": 256,
+  "seed": "the-realm-test-world-v1",
+  "createdAt": "2026-10-08T11:00:03.342Z"
+ },
+ "oob": {
+  "tiles": 49152
+ },
+ "ownedOOB": [
+  {
+   "x": 210,
+   "y": 101,
+   "terrain": "plains",
+   "isCapital": true,
+   "owner": {
+    "id": "9e07b426-2cb3-4bd2-89a1-30bf60b6756a",
+    "displayName": "TEST_0"
+   }
+  }
+ ],
+ "buildingsOnOOB": [],
+ "ringConflicts": [],
+ "armies": [
+  {
+   "id": "94af6823-c5e0-47af-a78a-581871b65c98",
+   "locationX": 20,
+   "locationY": 19,
+   "player": {
+    "id": "17228ee6-89fc-45c6-9e3c-047d2cabf2fe",
+    "displayName": "SHEKO"
+   }
+  },
+  {
+   "id": "dd2830bd-1c04-4376-8684-202ec13c6909",
+   "locationX": 210,
+   "locationY": 101,
+   "player": {
+    "id": "9e07b426-2cb3-4bd2-89a1-30bf60b6756a",
+    "displayName": "TEST_0"
+   }
+  }
+ ],
+ "attacks": [
+  {
+   "id": "21a57e2f-5646-4731-b9b1-a3af623dc1fd",
+   "status": "RESOLVED",
+   "kind": "ATTACK",
+   "fromX": 20,
+   "fromY": 19,
+   "toX": 21,
+   "toY": 18,
+   "arrivesAt": "2026-10-09T18:38:24.243Z",
+   "attackerPlayerId": "17228ee6-89fc-45c6-9e3c-047d2cabf2fe",
+   "defenderPlayerId": null
+  }
+ ],
+ "landmarkOOB": 20,
+ "landmarksTotal": 29,
+ "players": [
+  {
+   "id": "17228ee6-89fc-45c6-9e3c-047d2cabf2fe",
+   "displayName": "SHEKO",
+   "level": 1,
+   "startRegionIndex": 0,
+   "_count": {
+    "ownedTiles": 6
+   }
+  },
+  {
+   "id": "9e07b426-2cb3-4bd2-89a1-30bf60b6756a",
+   "displayName": "TEST_0",
+   "level": 1,
+   "startRegionIndex": 1,
+   "_count": {
+    "ownedTiles": 1
+   }
+  }
+ ],
+ "migrations": [
+  {
+   "name": "phase16-realm-overhaul:expand",
+   "appliedAt": "2026-10-10T13:59:28.329Z"
+  },
+  {
+   "name": "phase16-realm-overhaul:terrain",
+   "appliedAt": "2026-10-10T13:59:28.908Z"
+  },
+  {
+   "name": "phase16-realm-overhaul:stats",
+   "appliedAt": "2026-10-10T15:43:36.674Z"
+  },
+  {
+   "name": "phase17-strategic-map:landmarks",
+   "appliedAt": "2026-10-10T17:27:56.571Z"
+  }
+ ]
+}

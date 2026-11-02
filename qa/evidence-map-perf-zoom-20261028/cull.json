@@ -1,0 +1,106 @@
+{
+  "login": 200,
+  "rows": {
+    "far-2": {
+      "blankInfo": "{\"blanked\":7476}",
+      "cullInfo": {
+        "hidden": 7476,
+        "visible": 3095,
+        "chars": 482181,
+        "zoom": 2.39
+      },
+      "pan": {
+        "frames": 22,
+        "p50": 83.3,
+        "p95": 116.7,
+        "max": 116.7,
+        "over33": 14,
+        "over50": 13
+      }
+    },
+    "far-3": {
+      "blankInfo": "{\"blanked\":7476}",
+      "cullInfo": {
+        "hidden": 7476,
+        "visible": 1300,
+        "chars": 177909,
+        "zoom": 3.59
+      },
+      "pan": {
+        "frames": 56,
+        "p50": 16.8,
+        "p95": 50.1,
+        "max": 66.6,
+        "over33": 22,
+        "over50": 5
+      }
+    },
+    "medium-4": {
+      "blankInfo": "{\"blanked\":7476}",
+      "cullInfo": {
+        "hidden": 7476,
+        "visible": 431,
+        "chars": 71632,
+        "zoom": 5.39
+      },
+      "pan": {
+        "frames": 88,
+        "p50": 16.7,
+        "p95": 16.9,
+        "max": 33.5,
+        "over33": 4,
+        "over50": 0
+      }
+    },
+    "medium-6": {
+      "blankInfo": "{\"blanked\":7476}",
+      "cullInfo": {
+        "hidden": 7476,
+        "visible": 0,
+        "chars": 0,
+        "zoom": 12.12
+      },
+      "pan": {
+        "frames": 93,
+        "p50": 16.7,
+        "p95": 16.8,
+        "max": 33.4,
+        "over33": 2,
+        "over50": 0
+      }
+    },
+    "max-9": {
+      "blankInfo": "{\"blanked\":7476}",
+      "cullInfo": {
+        "hidden": 7476,
+        "visible": 0,
+        "chars": 0,
+        "zoom": 40
+      },
+      "pan": {
+        "frames": 87,
+        "p50": 16.7,
+        "p95": 16.8,
+        "max": 33.5,
+        "over33": 2,
+        "over50": 0
+      }
+    },
+    "fit-culled": {
+      "cullInfo": {
+        "hidden": 7476,
+        "visible": 7476,
+        "chars": 1691791,
+        "zoom": 1.057
+      },
+      "pan": {
+        "frames": 5,
+        "p50": 266.6,
+        "p95": 283.5,
+        "max": 283.5,
+        "over33": 5,
+        "over50": 5
+      }
+    }
+  }
+}

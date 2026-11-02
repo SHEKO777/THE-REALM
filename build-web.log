@@ -1,0 +1,14 @@
+[36mvite v6.4.4 [32mbuilding for production...[36m[39m
+transforming...
+[32m✓[39m 2079 modules transformed.
+rendering chunks...
+computing gzip size...
+[2mdist/[22m[32mindex.html                 [39m[1m[2m  0.57 kB[22m[1m[22m[2m │ gzip:   0.34 kB[22m
+[2mdist/[22m[35massets/index-CNGJ3nkP.css  [39m[1m[2m 22.43 kB[22m[1m[22m[2m │ gzip:   5.24 kB[22m
+[2mdist/[22m[36massets/index-Dkl19klO.js   [39m[1m[33m624.40 kB[39m[22m[2m │ gzip: 187.16 kB[22m
+[33m
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.[39m
+[32m✓ built in 5.54s[39m

@@ -1,0 +1,320 @@
+{
+  "fit": {
+    "discCount": 6,
+    "units": [
+      {
+        "x": 594.0854187011719,
+        "y": 676.5487365722656
+      },
+      {
+        "x": 624.135009765625,
+        "y": 698.9912719726562
+      }
+    ],
+    "click": {
+      "hidden": {
+        "id": "region-6393",
+        "x": 520,
+        "y": 150
+      },
+      "discovered": null
+    },
+    "hidden": {
+      "n": 8,
+      "onFogTrue": 8,
+      "onFogFalse": 0,
+      "rows": [
+        {
+          "id": "region-6393",
+          "x": 520,
+          "y": 150,
+          "hitId": "region-6393",
+          "hitTag": "path",
+          "basePath": true,
+          "onFog": true
+        },
+        {
+          "id": "region-6186",
+          "x": 530,
+          "y": 150,
+          "hitId": "region-6186",
+          "hitTag": "path",
+          "basePath": true,
+          "onFog": true
+        },
+        {
+          "id": "region-6048",
+          "x": 540,
+          "y": 150,
+          "hitId": "region-6048",
+          "hitTag": "path",
+          "basePath": true,
+          "onFog": true
+        },
+        {
+          "id": "region-6878",
+          "x": 550,
+          "y": 150,
+          "hitId": "region-6878",
+          "hitTag": "path",
+          "basePath": true,
+          "onFog": true
+        },
+        {
+          "id": "region-6289",
+          "x": 560,
+          "y": 150,
+          "hitId": "region-6289",
+          "hitTag": "path",
+          "basePath": true,
+          "onFog": true
+        },
+        {
+          "id": "region-4668",
+          "x": 570,
+          "y": 150,
+          "hitId": "region-4668",
+          "hitTag": "path",
+          "basePath": true,
+          "onFog": true
+        },
+        {
+          "id": "region-7081",
+          "x": 580,
+          "y": 150,
+          "hitId": "region-7081",
+          "hitTag": "path",
+          "basePath": true,
+          "onFog": true
+        },
+        {
+          "id": "region-4501",
+          "x": 590,
+          "y": 150,
+          "hitId": "region-4501",
+          "hitTag": "path",
+          "basePath": true,
+          "onFog": true
+        }
+      ]
+    },
+    "discovered": {
+      "n": 1,
+      "onFogTrue": 0,
+      "onFogFalse": 1,
+      "rows": [
+        {
+          "id": "region-4662",
+          "x": 590,
+          "y": 700,
+          "hitId": null,
+          "hitTag": "rect",
+          "basePath": false,
+          "onFog": false
+        }
+      ]
+    }
+  },
+  "zoom4": {
+    "discCount": 6,
+    "units": [
+      {
+        "x": 678.3283996582031,
+        "y": 504.2957000732422
+      },
+      {
+        "x": 696.773193359375,
+        "y": 547.5354309082031
+      }
+    ],
+    "click": {
+      "hidden": {
+        "id": "region-5718",
+        "x": 500,
+        "y": 150
+      },
+      "discovered": {
+        "id": "region-5872",
+        "x": 630,
+        "y": 540,
+        "unitDistance": 60.1
+      }
+    },
+    "hidden": {
+      "n": 8,
+      "onFogTrue": 8,
+      "onFogFalse": 0,
+      "rows": [
+        {
+          "id": "region-5718",
+          "x": 500,
+          "y": 150,
+          "hitId": "region-5718",
+          "hitTag": "path",
+          "basePath": true,
+          "onFog": true
+        },
+        {
+          "id": "region-6425",
+          "x": 530,
+          "y": 150,
+          "hitId": "region-6425",
+          "hitTag": "path",
+          "basePath": true,
+          "onFog": true
+        },
+        {
+          "id": "region-7382",
+          "x": 570,
+          "y": 150,
+          "hitId": "region-7382",
+          "hitTag": "path",
+          "basePath": true,
+          "onFog": true
+        },
+        {
+          "id": "region-5736",
+          "x": 590,
+          "y": 150,
+          "hitId": "region-5736",
+          "hitTag": "path",
+          "basePath": true,
+          "onFog": true
+        },
+        {
+          "id": "region-5390",
+          "x": 630,
+          "y": 150,
+          "hitId": "region-5390",
+          "hitTag": "path",
+          "basePath": true,
+          "onFog": true
+        },
+        {
+          "id": "region-4147",
+          "x": 650,
+          "y": 150,
+          "hitId": "region-4147",
+          "hitTag": "path",
+          "basePath": true,
+          "onFog": true
+        },
+        {
+          "id": "region-6892",
+          "x": 680,
+          "y": 150,
+          "hitId": "region-6892",
+          "hitTag": "path",
+          "basePath": true,
+          "onFog": true
+        },
+        {
+          "id": "region-4533",
+          "x": 700,
+          "y": 150,
+          "hitId": "region-4533",
+          "hitTag": "path",
+          "basePath": true,
+          "onFog": true
+        }
+      ]
+    },
+    "discovered": {
+      "n": 6,
+      "onFogTrue": 0,
+      "onFogFalse": 6,
+      "rows": [
+        {
+          "id": "region-4003",
+          "x": 680,
+          "y": 510,
+          "hitId": "region-4003",
+          "hitTag": "path",
+          "basePath": true,
+          "onFog": false
+        },
+        {
+          "id": "region-4662",
+          "x": 660,
+          "y": 530,
+          "hitId": "region-4662",
+          "hitTag": "path",
+          "basePath": true,
+          "onFog": false
+        },
+        {
+          "id": "region-5914",
+          "x": 690,
+          "y": 530,
+          "hitId": "region-5914",
+          "hitTag": "path",
+          "basePath": true,
+          "onFog": false
+        },
+        {
+          "id": "region-5872",
+          "x": 630,
+          "y": 540,
+          "hitId": "region-5872",
+          "hitTag": "path",
+          "basePath": true,
+          "onFog": false
+        },
+        {
+          "id": "region-4212",
+          "x": 680,
+          "y": 560,
+          "hitId": "region-4212",
+          "hitTag": "path",
+          "basePath": true,
+          "onFog": false
+        },
+        {
+          "id": "region-7099",
+          "x": 650,
+          "y": 570,
+          "hitId": "region-7099",
+          "hitTag": "path",
+          "basePath": true,
+          "onFog": false
+        }
+      ]
+    }
+  },
+  "clicks": {
+    "discovered": {
+      "target": {
+        "id": "region-5872",
+        "x": 630,
+        "y": 540,
+        "unitDistance": 60.1
+      },
+      "selected": "region-5872",
+      "selectedUnit": null,
+      "matches": true
+    },
+    "hiddenProbe": {
+      "hidden": {
+        "id": "region-5718",
+        "x": 500,
+        "y": 150
+      },
+      "discovered": {
+        "id": "region-5872",
+        "x": 630,
+        "y": 540,
+        "unitDistance": 60.1
+      }
+    },
+    "hidden": {
+      "target": {
+        "id": "region-5718",
+        "x": 500,
+        "y": 150
+      },
+      "selected": "region-5718",
+      "selectedUnit": null,
+      "matches": true
+    }
+  }
+}

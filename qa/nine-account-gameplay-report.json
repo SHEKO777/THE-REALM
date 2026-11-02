@@ -1,0 +1,965 @@
+{
+  "createdAt": "2026-11-01T19:05:11.580Z",
+  "api": "http://localhost:3001",
+  "elapsedMs": 348517,
+  "accounts": [
+    {
+      "email": "realmqa9.01@example.com",
+      "displayName": "RealmQA01",
+      "login": true,
+      "playerId": "e63d1753-2ca7-4054-91d7-fbeb78cd1fd3",
+      "spawnIndex": 8,
+      "capitalRegion": "region-6416",
+      "army": {
+        "initialComposition": {},
+        "initialLocation": {
+          "x": 106416,
+          "y": 0
+        },
+        "move": {
+          "status": "MARCHING",
+          "from": "region-6416",
+          "to": "region-4040",
+          "pathLength": 2,
+          "plannedMs": 30000,
+          "actualMs": 60114
+        },
+        "arrivedAtTarget": {
+          "x": 104040,
+          "y": 0
+        },
+        "teleportedOnLaunch": false,
+        "returnTrip": {
+          "status": "LAUNCHED",
+          "toRegion": "region-6416",
+          "pathLength": 2,
+          "plannedMs": 30000,
+          "actualMs": 60227
+        },
+        "teleportedOnReturn": false,
+        "returnedToCapital": true,
+        "compositionPreserved": true
+      },
+      "scout": {
+        "hqRegion": "region-6416",
+        "hqBuilt": true,
+        "missions": 2,
+        "mission1": {
+          "from": "region-6416",
+          "to": "region-6738",
+          "status": "COMPLETE",
+          "edges": 1,
+          "plannedMs": 10000,
+          "actualMs": 15796
+        },
+        "discoveryGain": 1,
+        "recallPrevious": {
+          "requested": true,
+          "target": "region-6738",
+          "status": "RETURNING",
+          "plannedMs": 10000,
+          "actualMs": 10988,
+          "teleported": false,
+          "immediateRegion": "region-4859",
+          "scoutRegionBeforeRecall": "region-4859",
+          "discoveryGained": 0,
+          "endedAt": "region-6738"
+        },
+        "recallHq": {
+          "target": "region-6416",
+          "status": "RETURNING",
+          "plannedMs": 10000,
+          "actualMs": 32550,
+          "teleported": false,
+          "immediateRegion": "region-6738",
+          "scoutRegionBeforeRecall": "region-6738",
+          "endedAt": "region-6416"
+        }
+      },
+      "errors": []
+    },
+    {
+      "email": "realmqa9.02@example.com",
+      "displayName": "RealmQA02",
+      "login": true,
+      "playerId": "60b78d91-0c19-480d-9f1b-6e5d135fb74e",
+      "spawnIndex": 10,
+      "capitalRegion": "region-5781",
+      "army": {
+        "initialComposition": {},
+        "initialLocation": {
+          "x": 105781,
+          "y": 0
+        },
+        "move": {
+          "status": "MARCHING",
+          "from": "region-5781",
+          "to": "region-5474",
+          "pathLength": 2,
+          "plannedMs": 30000,
+          "actualMs": 38110
+        },
+        "arrivedAtTarget": {
+          "x": 105474,
+          "y": 0
+        },
+        "teleportedOnLaunch": false,
+        "returnTrip": {
+          "status": "LAUNCHED",
+          "toRegion": "region-5781",
+          "pathLength": 2,
+          "plannedMs": 30000,
+          "actualMs": 50395
+        },
+        "teleportedOnReturn": false,
+        "returnedToCapital": true,
+        "compositionPreserved": true
+      },
+      "scout": {
+        "hqRegion": "region-5781",
+        "hqBuilt": true,
+        "missions": 2,
+        "mission1": {
+          "from": "region-5781",
+          "to": "region-5693",
+          "status": "COMPLETE",
+          "edges": 2,
+          "plannedMs": 20000,
+          "actualMs": 25586
+        },
+        "discoveryGain": 1,
+        "recallPrevious": {
+          "requested": true,
+          "target": "region-5693",
+          "status": "RETURNING",
+          "plannedMs": 10000,
+          "actualMs": 10972,
+          "teleported": false,
+          "immediateRegion": "region-5452",
+          "scoutRegionBeforeRecall": "region-5452",
+          "discoveryGained": 0,
+          "endedAt": "region-5693"
+        },
+        "recallHq": {
+          "target": "region-5781",
+          "status": "RETURNING",
+          "plannedMs": 20000,
+          "actualMs": 20643,
+          "teleported": false,
+          "immediateRegion": "region-5693",
+          "scoutRegionBeforeRecall": "region-5693",
+          "endedAt": "region-5781"
+        }
+      },
+      "errors": []
+    },
+    {
+      "email": "realmqa9.03@example.com",
+      "displayName": "RealmQA03",
+      "login": true,
+      "playerId": "7fe61c4f-6985-43a5-844a-58c5266126a2",
+      "spawnIndex": 4,
+      "capitalRegion": "region-4980",
+      "army": {
+        "initialComposition": {},
+        "initialLocation": {
+          "x": 104980,
+          "y": 0
+        },
+        "move": {
+          "status": "MARCHING",
+          "from": "region-4980",
+          "to": "region-4182",
+          "pathLength": 2,
+          "plannedMs": 30000,
+          "actualMs": 38086
+        },
+        "arrivedAtTarget": {
+          "x": 104182,
+          "y": 0
+        },
+        "teleportedOnLaunch": false,
+        "returnTrip": {
+          "status": "LAUNCHED",
+          "toRegion": "region-4980",
+          "pathLength": 2,
+          "plannedMs": 30000,
+          "actualMs": 50602
+        },
+        "teleportedOnReturn": false,
+        "returnedToCapital": true,
+        "compositionPreserved": true
+      },
+      "scout": {
+        "hqRegion": "region-4980",
+        "hqBuilt": true,
+        "missions": 2,
+        "mission1": {
+          "from": "region-4980",
+          "to": "region-5566",
+          "status": "COMPLETE",
+          "edges": 2,
+          "plannedMs": 20000,
+          "actualMs": 25563
+        },
+        "discoveryGain": 1,
+        "recallPrevious": {
+          "requested": true,
+          "target": "region-5566",
+          "status": "RETURNING",
+          "plannedMs": 10000,
+          "actualMs": 10972,
+          "teleported": false,
+          "immediateRegion": "region-5972",
+          "scoutRegionBeforeRecall": "region-5972",
+          "discoveryGained": 0,
+          "endedAt": "region-5566"
+        },
+        "recallHq": {
+          "target": "region-4980",
+          "status": "RETURNING",
+          "plannedMs": 20000,
+          "actualMs": 20701,
+          "teleported": false,
+          "immediateRegion": "region-5566",
+          "scoutRegionBeforeRecall": "region-5566",
+          "endedAt": "region-4980"
+        }
+      },
+      "errors": []
+    },
+    {
+      "email": "realmqa9.04@example.com",
+      "displayName": "RealmQA04",
+      "login": true,
+      "playerId": "94974b1c-8ca4-4426-8909-cf26aede5dac",
+      "spawnIndex": 9,
+      "capitalRegion": "region-6683",
+      "army": {
+        "initialComposition": {},
+        "initialLocation": {
+          "x": 106683,
+          "y": 0
+        },
+        "move": {
+          "status": "MARCHING",
+          "from": "region-6683",
+          "to": "region-4087",
+          "pathLength": 2,
+          "plannedMs": 30000,
+          "actualMs": 60113
+        },
+        "arrivedAtTarget": {
+          "x": 104087,
+          "y": 0
+        },
+        "teleportedOnLaunch": false,
+        "returnTrip": {
+          "status": "LAUNCHED",
+          "toRegion": "region-6683",
+          "pathLength": 2,
+          "plannedMs": 30000,
+          "actualMs": 60250
+        },
+        "teleportedOnReturn": false,
+        "returnedToCapital": true,
+        "compositionPreserved": true
+      },
+      "scout": {
+        "hqRegion": "region-6683",
+        "hqBuilt": true,
+        "missions": 2,
+        "mission1": {
+          "from": "region-6683",
+          "to": "region-5770",
+          "status": "COMPLETE",
+          "edges": 1,
+          "plannedMs": 10000,
+          "actualMs": 15769
+        },
+        "discoveryGain": 1,
+        "recallPrevious": {
+          "requested": true,
+          "target": "region-5770",
+          "status": "RETURNING",
+          "plannedMs": 10000,
+          "actualMs": 10989,
+          "teleported": false,
+          "immediateRegion": "region-4045",
+          "scoutRegionBeforeRecall": "region-4045",
+          "discoveryGained": 0,
+          "endedAt": "region-5770"
+        },
+        "recallHq": {
+          "target": "region-6683",
+          "status": "RETURNING",
+          "plannedMs": 10000,
+          "actualMs": 32550,
+          "teleported": false,
+          "immediateRegion": "region-5770",
+          "scoutRegionBeforeRecall": "region-5770",
+          "endedAt": "region-6683"
+        }
+      },
+      "errors": []
+    },
+    {
+      "email": "realmqa9.05@example.com",
+      "displayName": "RealmQA05",
+      "login": true,
+      "playerId": "82d4c843-1eeb-4417-a8d3-b2b9d9c950e7",
+      "spawnIndex": 5,
+      "capitalRegion": "region-5158",
+      "army": {
+        "initialComposition": {},
+        "initialLocation": {
+          "x": 105158,
+          "y": 0
+        },
+        "move": {
+          "status": "MARCHING",
+          "from": "region-5158",
+          "to": "region-4963",
+          "pathLength": 2,
+          "plannedMs": 30000,
+          "actualMs": 39343
+        },
+        "arrivedAtTarget": {
+          "x": 104963,
+          "y": 0
+        },
+        "teleportedOnLaunch": false,
+        "returnTrip": {
+          "status": "LAUNCHED",
+          "toRegion": "region-5158",
+          "pathLength": 2,
+          "plannedMs": 30000,
+          "actualMs": 60078
+        },
+        "teleportedOnReturn": false,
+        "returnedToCapital": true,
+        "compositionPreserved": true
+      },
+      "scout": {
+        "hqRegion": "region-5158",
+        "hqBuilt": true,
+        "missions": 2,
+        "mission1": {
+          "from": "region-5158",
+          "to": "region-6510",
+          "status": "COMPLETE",
+          "edges": 1,
+          "plannedMs": 10000,
+          "actualMs": 15859
+        },
+        "discoveryGain": 1,
+        "recallPrevious": {
+          "requested": true,
+          "target": "region-6510",
+          "status": "RETURNING",
+          "plannedMs": 10000,
+          "actualMs": 28672,
+          "teleported": false,
+          "immediateRegion": "region-5975",
+          "scoutRegionBeforeRecall": "region-5975",
+          "discoveryGained": 0,
+          "endedAt": "region-6510"
+        },
+        "recallHq": {
+          "target": "region-5158",
+          "status": "RETURNING",
+          "plannedMs": 10000,
+          "actualMs": 10937,
+          "teleported": false,
+          "immediateRegion": "region-6510",
+          "scoutRegionBeforeRecall": "region-6510",
+          "endedAt": "region-5158"
+        }
+      },
+      "errors": []
+    },
+    {
+      "email": "realmqa9.06@example.com",
+      "displayName": "RealmQA06",
+      "login": true,
+      "playerId": "b3a5dcea-73b6-4e84-a390-53e72a448a82",
+      "spawnIndex": 3,
+      "capitalRegion": "region-282",
+      "army": {
+        "initialComposition": {},
+        "initialLocation": {
+          "x": 100282,
+          "y": 0
+        },
+        "move": {
+          "status": "MARCHING",
+          "from": "region-282",
+          "to": "region-2605",
+          "pathLength": 2,
+          "plannedMs": 30000,
+          "actualMs": 39326
+        },
+        "arrivedAtTarget": {
+          "x": 102605,
+          "y": 0
+        },
+        "teleportedOnLaunch": false,
+        "returnTrip": {
+          "status": "LAUNCHED",
+          "toRegion": "region-282",
+          "pathLength": 2,
+          "plannedMs": 30000,
+          "actualMs": 60129
+        },
+        "teleportedOnReturn": false,
+        "returnedToCapital": true,
+        "compositionPreserved": true
+      },
+      "scout": {
+        "hqRegion": "region-282",
+        "hqBuilt": true,
+        "missions": 2,
+        "mission1": {
+          "from": "region-282",
+          "to": "region-3585",
+          "status": "COMPLETE",
+          "edges": 1,
+          "plannedMs": 10000,
+          "actualMs": 15861
+        },
+        "discoveryGain": 1,
+        "recallPrevious": {
+          "requested": true,
+          "target": "region-3585",
+          "status": "RETURNING",
+          "plannedMs": 10000,
+          "actualMs": 28671,
+          "teleported": false,
+          "immediateRegion": "region-1275",
+          "scoutRegionBeforeRecall": "region-1275",
+          "discoveryGained": 0,
+          "endedAt": "region-3585"
+        },
+        "recallHq": {
+          "target": "region-282",
+          "status": "RETURNING",
+          "plannedMs": 10000,
+          "actualMs": 10937,
+          "teleported": false,
+          "immediateRegion": "region-3585",
+          "scoutRegionBeforeRecall": "region-3585",
+          "endedAt": "region-282"
+        }
+      },
+      "errors": []
+    },
+    {
+      "email": "realmqa9.07@example.com",
+      "displayName": "RealmQA07",
+      "login": true,
+      "playerId": "1126891f-d7f4-44dc-95c8-1252dcead31a",
+      "spawnIndex": 6,
+      "capitalRegion": "region-4662",
+      "army": {
+        "initialComposition": {},
+        "initialLocation": {
+          "x": 104662,
+          "y": 0
+        },
+        "move": {
+          "status": "MARCHING",
+          "from": "region-4662",
+          "to": "region-4003",
+          "pathLength": 2,
+          "plannedMs": 30000,
+          "actualMs": 39342
+        },
+        "arrivedAtTarget": {
+          "x": 104003,
+          "y": 0
+        },
+        "teleportedOnLaunch": false,
+        "returnTrip": {
+          "status": "LAUNCHED",
+          "toRegion": "region-4662",
+          "pathLength": 2,
+          "plannedMs": 30000,
+          "actualMs": 60126
+        },
+        "teleportedOnReturn": false,
+        "returnedToCapital": true,
+        "compositionPreserved": true
+      },
+      "scout": {
+        "hqRegion": "region-4662",
+        "hqBuilt": true,
+        "missions": 2,
+        "mission1": {
+          "from": "region-4662",
+          "to": "region-7177",
+          "status": "COMPLETE",
+          "edges": 1,
+          "plannedMs": 10000,
+          "actualMs": 15822
+        },
+        "discoveryGain": 1,
+        "recallPrevious": {
+          "requested": true,
+          "target": "region-7177",
+          "status": "RETURNING",
+          "plannedMs": 10000,
+          "actualMs": 28671,
+          "teleported": false,
+          "immediateRegion": "region-5569",
+          "scoutRegionBeforeRecall": "region-5569",
+          "discoveryGained": 0,
+          "endedAt": "region-7177"
+        },
+        "recallHq": {
+          "target": "region-4662",
+          "status": "RETURNING",
+          "plannedMs": 10000,
+          "actualMs": 10937,
+          "teleported": false,
+          "immediateRegion": "region-7177",
+          "scoutRegionBeforeRecall": "region-7177",
+          "endedAt": "region-4662"
+        }
+      },
+      "errors": []
+    },
+    {
+      "email": "realmqa9.08@example.com",
+      "displayName": "RealmQA08",
+      "login": true,
+      "playerId": "c15d17c9-10bf-4eb5-b4a1-f188a0d28362",
+      "spawnIndex": 2,
+      "capitalRegion": "region-4258",
+      "army": {
+        "initialComposition": {},
+        "initialLocation": {
+          "x": 104258,
+          "y": 0
+        },
+        "move": {
+          "status": "MARCHING",
+          "from": "region-4258",
+          "to": "region-4208",
+          "pathLength": 2,
+          "plannedMs": 30000,
+          "actualMs": 38310
+        },
+        "arrivedAtTarget": {
+          "x": 104208,
+          "y": 0
+        },
+        "teleportedOnLaunch": false,
+        "returnTrip": {
+          "status": "LAUNCHED",
+          "toRegion": "region-4258",
+          "pathLength": 2,
+          "plannedMs": 30000,
+          "actualMs": 50340
+        },
+        "teleportedOnReturn": false,
+        "returnedToCapital": true,
+        "compositionPreserved": true
+      },
+      "scout": {
+        "hqRegion": "region-4258",
+        "hqBuilt": true,
+        "missions": 2,
+        "mission1": {
+          "from": "region-4258",
+          "to": "region-4281",
+          "status": "COMPLETE",
+          "edges": 2,
+          "plannedMs": 20000,
+          "actualMs": 25593
+        },
+        "discoveryGain": 1,
+        "recallPrevious": {
+          "requested": true,
+          "target": "region-4281",
+          "status": "RETURNING",
+          "plannedMs": 10000,
+          "actualMs": 10973,
+          "teleported": false,
+          "immediateRegion": "region-6463",
+          "scoutRegionBeforeRecall": "region-6463",
+          "discoveryGained": 0,
+          "endedAt": "region-4281"
+        },
+        "recallHq": {
+          "target": "region-4258",
+          "status": "RETURNING",
+          "plannedMs": 20000,
+          "actualMs": 20641,
+          "teleported": false,
+          "immediateRegion": "region-4281",
+          "scoutRegionBeforeRecall": "region-4281",
+          "endedAt": "region-4258"
+        }
+      },
+      "errors": []
+    },
+    {
+      "email": "realmqa9.09@example.com",
+      "displayName": "RealmQA09",
+      "login": true,
+      "playerId": "6491c1c8-dd5e-4ae6-a44d-8058687e78b0",
+      "spawnIndex": 7,
+      "capitalRegion": "region-6842",
+      "army": {
+        "initialComposition": {},
+        "initialLocation": {
+          "x": 106842,
+          "y": 0
+        },
+        "move": {
+          "status": "MARCHING",
+          "from": "region-6842",
+          "to": "region-5480",
+          "pathLength": 2,
+          "plannedMs": 30000,
+          "actualMs": 38130
+        },
+        "arrivedAtTarget": {
+          "x": 105480,
+          "y": 0
+        },
+        "teleportedOnLaunch": false,
+        "returnTrip": {
+          "status": "LAUNCHED",
+          "toRegion": "region-6842",
+          "pathLength": 2,
+          "plannedMs": 30000,
+          "actualMs": 50411
+        },
+        "teleportedOnReturn": false,
+        "returnedToCapital": true,
+        "compositionPreserved": true
+      },
+      "scout": {
+        "hqRegion": "region-6842",
+        "hqBuilt": true,
+        "missions": 2,
+        "mission1": {
+          "from": "region-6842",
+          "to": "region-5299",
+          "status": "COMPLETE",
+          "edges": 2,
+          "plannedMs": 20000,
+          "actualMs": 25596
+        },
+        "discoveryGain": 1,
+        "recallPrevious": {
+          "requested": true,
+          "target": "region-5299",
+          "status": "RETURNING",
+          "plannedMs": 10000,
+          "actualMs": 10971,
+          "teleported": false,
+          "immediateRegion": "region-6599",
+          "scoutRegionBeforeRecall": "region-6599",
+          "discoveryGained": 0,
+          "endedAt": "region-5299"
+        },
+        "recallHq": {
+          "target": "region-6842",
+          "status": "RETURNING",
+          "plannedMs": 20000,
+          "actualMs": 20642,
+          "teleported": false,
+          "immediateRegion": "region-5299",
+          "scoutRegionBeforeRecall": "region-5299",
+          "endedAt": "region-6842"
+        }
+      },
+      "errors": []
+    }
+  ],
+  "isolation": {
+    "accounts": {
+      "a": "realmqa9.01@example.com",
+      "b": "realmqa9.02@example.com",
+      "bPlayerId": "60b78d91-0c19-480d-9f1b-6e5d135fb74e"
+    },
+    "aDiscoversNothingOfB": true,
+    "foreignScoutStatus": 409,
+    "foreignCancelStatus": 404,
+    "aArmyOwnerMatches": true,
+    "bGoldAfter": null,
+    "bFogUnaffectedByA": true
+  },
+  "failures": [],
+  "latency": [
+    {
+      "endpoint": "GET /api/world/scout",
+      "n": 522,
+      "p50": 12,
+      "p95": 28,
+      "max": 25027
+    },
+    {
+      "endpoint": "GET /api/attacks",
+      "n": 383,
+      "p50": 6,
+      "p95": 82,
+      "max": 26017
+    },
+    {
+      "endpoint": "GET /api/army",
+      "n": 55,
+      "p50": 13,
+      "p95": 34,
+      "max": 98
+    },
+    {
+      "endpoint": "GET /api/players/me",
+      "n": 20,
+      "p50": 6,
+      "p95": 75,
+      "max": 75
+    },
+    {
+      "endpoint": "POST /api/world/scout/missions",
+      "n": 18,
+      "p50": 152030,
+      "p95": 167064,
+      "max": 167064
+    },
+    {
+      "endpoint": "POST /api/world/scout/recall",
+      "n": 18,
+      "p50": 12,
+      "p95": 13,
+      "max": 13
+    },
+    {
+      "endpoint": "GET /api/world/regionmap",
+      "n": 12,
+      "p50": 25,
+      "p95": 184,
+      "max": 184
+    },
+    {
+      "endpoint": "GET /api/auth/csrf",
+      "n": 9,
+      "p50": 16,
+      "p95": 22,
+      "max": 22
+    },
+    {
+      "endpoint": "POST /api/auth/login",
+      "n": 9,
+      "p50": 75,
+      "p95": 87,
+      "max": 87
+    },
+    {
+      "endpoint": "POST /api/army/recruit",
+      "n": 9,
+      "p50": 31,
+      "p95": 46,
+      "max": 46
+    },
+    {
+      "endpoint": "POST /api/attacks",
+      "n": 9,
+      "p50": 22,
+      "p95": 10048,
+      "max": 10048
+    },
+    {
+      "endpoint": "POST /api/attacks/return",
+      "n": 9,
+      "p50": 26,
+      "p95": 33,
+      "max": 33
+    },
+    {
+      "endpoint": "POST /api/world/regions/region-6416/buildings",
+      "n": 1,
+      "p50": 37,
+      "p95": 37,
+      "max": 37
+    },
+    {
+      "endpoint": "POST /api/world/regions/region-6683/buildings",
+      "n": 1,
+      "p50": 50,
+      "p95": 50,
+      "max": 50
+    },
+    {
+      "endpoint": "POST /api/world/regions/region-4258/buildings",
+      "n": 1,
+      "p50": 48,
+      "p95": 48,
+      "max": 48
+    },
+    {
+      "endpoint": "POST /api/world/regions/region-282/buildings",
+      "n": 1,
+      "p50": 56,
+      "p95": 56,
+      "max": 56
+    },
+    {
+      "endpoint": "POST /api/world/regions/region-4662/buildings",
+      "n": 1,
+      "p50": 48,
+      "p95": 48,
+      "max": 48
+    },
+    {
+      "endpoint": "POST /api/world/regions/region-5158/buildings",
+      "n": 1,
+      "p50": 59,
+      "p95": 59,
+      "max": 59
+    },
+    {
+      "endpoint": "POST /api/world/regions/region-6842/buildings",
+      "n": 1,
+      "p50": 51,
+      "p95": 51,
+      "max": 51
+    },
+    {
+      "endpoint": "POST /api/world/regions/region-5781/buildings",
+      "n": 1,
+      "p50": 36,
+      "p95": 36,
+      "max": 36
+    },
+    {
+      "endpoint": "POST /api/world/regions/region-4980/buildings",
+      "n": 1,
+      "p50": 15,
+      "p95": 15,
+      "max": 15
+    },
+    {
+      "endpoint": "GET /api/economy",
+      "n": 1,
+      "p50": 4,
+      "p95": 4,
+      "max": 4
+    }
+  ],
+  "statusHistogram": [
+    {
+      "key": "GET /api/world/scout 200",
+      "n": 522
+    },
+    {
+      "key": "GET /api/attacks 200",
+      "n": 383
+    },
+    {
+      "key": "GET /api/army 200",
+      "n": 55
+    },
+    {
+      "key": "GET /api/players/me 200",
+      "n": 20
+    },
+    {
+      "key": "POST /api/world/scout/missions 200",
+      "n": 18
+    },
+    {
+      "key": "POST /api/world/scout/recall 200",
+      "n": 18
+    },
+    {
+      "key": "GET /api/world/regionmap 200",
+      "n": 12
+    },
+    {
+      "key": "POST /api/world/scout/missions 409",
+      "n": 10
+    },
+    {
+      "key": "GET /api/auth/csrf 200",
+      "n": 9
+    },
+    {
+      "key": "POST /api/auth/login 200",
+      "n": 9
+    },
+    {
+      "key": "POST /api/army/recruit 201",
+      "n": 9
+    },
+    {
+      "key": "POST /api/attacks 201",
+      "n": 9
+    },
+    {
+      "key": "POST /api/attacks/return 200",
+      "n": 9
+    },
+    {
+      "key": "POST /api/world/scout/recall 400",
+      "n": 9
+    },
+    {
+      "key": "POST /api/attacks 400",
+      "n": 9
+    },
+    {
+      "key": "POST /api/world/regions/region-6416/buildings 201",
+      "n": 1
+    },
+    {
+      "key": "POST /api/world/regions/region-6683/buildings 201",
+      "n": 1
+    },
+    {
+      "key": "POST /api/world/regions/region-4258/buildings 201",
+      "n": 1
+    },
+    {
+      "key": "POST /api/world/regions/region-282/buildings 201",
+      "n": 1
+    },
+    {
+      "key": "POST /api/world/regions/region-4662/buildings 201",
+      "n": 1
+    },
+    {
+      "key": "POST /api/world/regions/region-5158/buildings 201",
+      "n": 1
+    },
+    {
+      "key": "POST /api/world/regions/region-6842/buildings 201",
+      "n": 1
+    },
+    {
+      "key": "POST /api/world/regions/region-5781/buildings 201",
+      "n": 1
+    },
+    {
+      "key": "POST /api/world/regions/region-4980/buildings 201",
+      "n": 1
+    },
+    {
+      "key": "POST /api/attacks/4e3644a3-b9ba-4944-8777-2e8209bdfb18/cancel 404",
+      "n": 1
+    },
+    {
+      "key": "GET /api/economy 200",
+      "n": 1
+    }
+  ],
+  "totals": {
+    "requests": 1112,
+    "failedRequests": 29,
+    "accountsRun": 9,
+    "throttled429": 39,
+    "logins": 9
+  }
+}

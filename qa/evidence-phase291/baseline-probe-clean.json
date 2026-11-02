@@ -1,0 +1,988 @@
+﻿
+{
+  "fit": {
+    "window": {
+      "w": 1264,
+      "h": 805,
+      "dpr": 1
+    },
+    "container": {
+      "x": 240,
+      "y": 56,
+      "w": 1024,
+      "h": 749
+    },
+    "viewBox": "-569.7316421895862 -690 5017.463284379172 3670",
+    "svgScale": {
+      "a": 0.204087,
+      "d": 0.204087
+    },
+    "mapB": {
+      "zoom": 1.0567,
+      "fitZoom": 1.0567,
+      "size": {
+        "w": 1024,
+        "h": 749
+      },
+      "viewBox": "-569.7316421895862 -690 5017.463284379172 3670",
+      "pan": {
+        "x": 1939,
+        "y": 1145
+      },
+      "selectedUnit": null,
+      "armies": 1,
+      "marches": 0,
+      "scoutStatus": "IDLE",
+      "scoutRegion": "region-6254"
+    },
+    "worldRect": {
+      "tl": {
+        "x": 356.27,
+        "y": 78.45
+      },
+      "br": {
+        "x": 1147.73,
+        "y": 782.55
+      }
+    },
+    "coverage": {
+      "w": 77.3,
+      "h": 94,
+      "leftSeaPx": 116.3,
+      "rightSeaPx": 116.3,
+      "topSeaPx": 22.5,
+      "bottomSeaPx": 22.5
+    },
+    "boxes": {
+      "stationary-army": [
+        {
+          "rect": {
+            "x": 638.76,
+            "y": 717.63,
+            "w": 24.42,
+            "h": 33.86
+          },
+          "attrs": {
+            "data-testid": "stationary-army",
+            "data-army-id": "87fdf6cb-4ac3-4ddb-bddb-45c3711e105a",
+            "data-owner-id": "90c35ec0-552b-4a90-a2ad-52e7a3425624",
+            "data-region-key": "region-4003",
+            "data-mine": "1",
+            "data-strength": "5",
+            "data-tier": "1",
+            "data-tier-label": "Band",
+            "data-soldiers": "4",
+            "data-selected": "0",
+            "data-hit-radius-px": "24"
+          }
+        }
+      ],
+      "moving-army": [],
+      "scout-marker": [
+        {
+          "rect": {
+            "x": 587.33,
+            "y": 669.45,
+            "w": 29.29,
+            "h": 38.5
+          },
+          "attrs": {
+            "data-testid": "scout-marker",
+            "data-region-key": "region-6254",
+            "data-status": "IDLE",
+            "data-moving": "0",
+            "data-walking": "0",
+            "data-heading": "0.000",
+            "data-selected": "0",
+            "data-hit-radius-px": "24"
+          }
+        }
+      ]
+    }
+  },
+  "scoutPanel": [
+    "Scouting",
+    "Caravans",
+    "REALM",
+    "Army",
+    "Battles",
+    "Quests",
+    "Achievements",
+    "WORLD",
+    "Market",
+    "Events",
+    "Chat",
+    "Inventory",
+    "Trading",
+    "Alliances",
+    "Rankings",
+    "SYSTEM",
+    "Settings",
+    "World Map",
+    "Version B",
+    "Map layers",
+    "Starting areas",
+    "My territory",
+    "Other rulers",
+    "Capitals (crowns)",
+    "Buildings",
+    "Armies & garrisons",
+    "Frontier scouts",
+    "March routes",
+    "QaBrowser291 (you)",
+    "QaBrowser291 (you)",
+    "Your starting area: spawn 6 ΓÇö capital region-4662",
+    "Toggles hide drawings only ΓÇö selection, ownership and gameplay never change.",
+    "Frontier scout",
+    "Own unit ┬╖ server-authoritative",
+    "Γ£ò",
+    "IDLE",
+    "HQ ┬╖ region-4662",
+    "Stationed at region-6254",
+    "In the field and available for recall.",
+    "Recall scout"
+  ],
+  "afterSelectScout": {
+    "window": {
+      "w": 1264,
+      "h": 805,
+      "dpr": 1
+    },
+    "container": {
+      "x": 240,
+      "y": 56,
+      "w": 1024,
+      "h": 749
+    },
+    "viewBox": "-569.7316421895862 -690 5017.463284379172 3670",
+    "svgScale": {
+      "a": 0.204087,
+      "d": 0.204087
+    },
+    "mapB": {
+      "zoom": 1.0567,
+      "fitZoom": 1.0567,
+      "size": {
+        "w": 1024,
+        "h": 749
+      },
+      "viewBox": "-569.7316421895862 -690 5017.463284379172 3670",
+      "pan": {
+        "x": 1939,
+        "y": 1145
+      },
+      "selectedUnit": "scout",
+      "armies": 1,
+      "marches": 0,
+      "scoutStatus": "IDLE",
+      "scoutRegion": "region-6254"
+    },
+    "worldRect": {
+      "tl": {
+        "x": 356.27,
+        "y": 78.45
+      },
+      "br": {
+        "x": 1147.73,
+        "y": 782.55
+      }
+    },
+    "coverage": {
+      "w": 77.3,
+      "h": 94,
+      "leftSeaPx": 116.3,
+      "rightSeaPx": 116.3,
+      "topSeaPx": 22.5,
+      "bottomSeaPx": 22.5
+    },
+    "boxes": {
+      "stationary-army": [
+        {
+          "rect": {
+            "x": 638.76,
+            "y": 717.63,
+            "w": 24.42,
+            "h": 33.86
+          },
+          "attrs": {
+            "data-testid": "stationary-army",
+            "data-army-id": "87fdf6cb-4ac3-4ddb-bddb-45c3711e105a",
+            "data-owner-id": "90c35ec0-552b-4a90-a2ad-52e7a3425624",
+            "data-region-key": "region-4003",
+            "data-mine": "1",
+            "data-strength": "5",
+            "data-tier": "1",
+            "data-tier-label": "Band",
+            "data-soldiers": "4",
+            "data-selected": "0",
+            "data-hit-radius-px": "24"
+          }
+        }
+      ],
+      "moving-army": [],
+      "scout-marker": [
+        {
+          "rect": {
+            "x": 586.65,
+            "y": 669.45,
+            "w": 32.4,
+            "h": 50.65
+          },
+          "attrs": {
+            "data-testid": "scout-marker",
+            "data-region-key": "region-6254",
+            "data-status": "IDLE",
+            "data-moving": "0",
+            "data-walking": "0",
+            "data-heading": "0.000",
+            "data-selected": "1",
+            "data-hit-radius-px": "24"
+          }
+        }
+      ]
+    }
+  },
+  "armyPanel": [
+    "WORLD",
+    "Market",
+    "Events",
+    "Chat",
+    "Inventory",
+    "Trading",
+    "Alliances",
+    "Rankings",
+    "SYSTEM",
+    "Settings",
+    "World Map",
+    "Version B",
+    "Map layers",
+    "Starting areas",
+    "My territory",
+    "Other rulers",
+    "Capitals (crowns)",
+    "Buildings",
+    "Armies & garrisons",
+    "Frontier scouts",
+    "March routes",
+    "QaBrowser291 (you)",
+    "QaBrowser291 (you)",
+    "Your starting area: spawn 6 ΓÇö capital region-4662",
+    "Toggles hide drawings only ΓÇö selection, ownership and gameplay never change.",
+    "Your army",
+    "Own unit ┬╖ server-authoritative",
+    "Γ£ò",
+    "Stationed",
+    "Band ┬╖ tier 1",
+    "Your host",
+    "id 87fdf6cb-4ac3-4ddb-bddb-45c3711e105a",
+    "Position: region-4003",
+    "Destination: none (standing)",
+    "Status: OK",
+    "Troops: 5 ┬╖ band ┬╖ 10 atk / 15 def",
+    "Capital: region-4662",
+    "militia: 5",
+    "Return to Kingdom",
+    "Return uses a real MOVE march: the server derives your capital and the route, and the whole garrison rides home over time."
+  ],
+  "zoom_4_steps": {
+    "window": {
+      "w": 1264,
+      "h": 805,
+      "dpr": 1
+    },
+    "container": {
+      "x": 240,
+      "y": 56,
+      "w": 1024,
+      "h": 749
+    },
+    "viewBox": "1447.1788705286704 785.2597402597403 983.6422589426595 719.4805194805195",
+    "svgScale": {
+      "a": 1.041029,
+      "d": 1.041029
+    },
+    "mapB": {
+      "zoom": 5.39,
+      "fitZoom": 1.0567,
+      "size": {
+        "w": 1024,
+        "h": 749
+      },
+      "viewBox": "1447.1788705286704 785.2597402597403 983.6422589426595 719.4805194805195",
+      "pan": {
+        "x": 1939,
+        "y": 1145
+      },
+      "selectedUnit": null,
+      "armies": 1,
+      "marches": 0,
+      "scoutStatus": "IDLE",
+      "scoutRegion": "region-6254"
+    },
+    "worldRect": {
+      "tl": {
+        "x": -1266.55,
+        "y": -1365.27
+      },
+      "br": {
+        "x": 2770.56,
+        "y": 2226.27
+      }
+    },
+    "coverage": {
+      "w": 394.2,
+      "h": 479.5,
+      "leftSeaPx": -1506.5,
+      "rightSeaPx": -1506.6,
+      "topSeaPx": -1421.3,
+      "bottomSeaPx": -1421.3
+    },
+    "boxes": {
+      "stationary-army": [
+        {
+          "rect": {
+            "x": 93.23,
+            "y": 1955.64,
+            "w": 24.42,
+            "h": 33.86
+          },
+          "attrs": {
+            "data-testid": "stationary-army",
+            "data-army-id": "87fdf6cb-4ac3-4ddb-bddb-45c3711e105a",
+            "data-owner-id": "90c35ec0-552b-4a90-a2ad-52e7a3425624",
+            "data-region-key": "region-4003",
+            "data-mine": "1",
+            "data-strength": "5",
+            "data-tier": "1",
+            "data-tier-label": "Band",
+            "data-soldiers": "4",
+            "data-selected": "0",
+            "data-hit-radius-px": "24"
+          }
+        }
+      ],
+      "moving-army": [],
+      "scout-marker": [
+        {
+          "rect": {
+            "x": -24.31,
+            "y": 1790.66,
+            "w": 29.29,
+            "h": 38.5
+          },
+          "attrs": {
+            "data-testid": "scout-marker",
+            "data-region-key": "region-6254",
+            "data-status": "IDLE",
+            "data-moving": "0",
+            "data-walking": "0",
+            "data-heading": "0.000",
+            "data-selected": "0",
+            "data-hit-radius-px": "24"
+          }
+        }
+      ]
+    }
+  },
+  "zoom_max": {
+    "window": {
+      "w": 1264,
+      "h": 805,
+      "dpr": 1
+    },
+    "container": {
+      "x": 240,
+      "y": 56,
+      "w": 1024,
+      "h": 749
+    },
+    "viewBox": "1872.7271028037383 1096.525 132.54579439252336 96.95",
+    "svgScale": {
+      "a": 7.725632,
+      "d": 7.725632
+    },
+    "mapB": {
+      "zoom": 40,
+      "fitZoom": 1.0567,
+      "size": {
+        "w": 1024,
+        "h": 749
+      },
+      "viewBox": "1872.7271028037383 1096.525 132.54579439252336 96.95",
+      "pan": {
+        "x": 1939,
+        "y": 1145
+      },
+      "selectedUnit": null,
+      "armies": 1,
+      "marches": 0,
+      "scoutStatus": "IDLE",
+      "scoutRegion": "region-6254"
+    },
+    "worldRect": {
+      "tl": {
+        "x": -14228,
+        "y": -12896.22
+      },
+      "br": {
+        "x": 15732,
+        "y": 13757.22
+      }
+    },
+    "coverage": {
+      "w": 2925.8,
+      "h": 3558.5,
+      "leftSeaPx": -14468,
+      "rightSeaPx": -14468,
+      "topSeaPx": -12952.2,
+      "bottomSeaPx": -12952.2
+    },
+    "boxes": {
+      "stationary-army": [
+        {
+          "rect": {
+            "x": -4263.9,
+            "y": 11843.56,
+            "w": 24.42,
+            "h": 33.86
+          },
+          "attrs": {
+            "data-testid": "stationary-army",
+            "data-army-id": "87fdf6cb-4ac3-4ddb-bddb-45c3711e105a",
+            "data-owner-id": "90c35ec0-552b-4a90-a2ad-52e7a3425624",
+            "data-region-key": "region-4003",
+            "data-mine": "1",
+            "data-strength": "5",
+            "data-tier": "1",
+            "data-tier-label": "Band",
+            "data-soldiers": "4",
+            "data-selected": "0",
+            "data-hit-radius-px": "24"
+          }
+        }
+      ],
+      "moving-army": [],
+      "scout-marker": [
+        {
+          "rect": {
+            "x": -4909.41,
+            "y": 10745.64,
+            "w": 29.29,
+            "h": 38.5
+          },
+          "attrs": {
+            "data-testid": "scout-marker",
+            "data-region-key": "region-6254",
+            "data-status": "IDLE",
+            "data-moving": "0",
+            "data-walking": "0",
+            "data-heading": "0.000",
+            "data-selected": "0",
+            "data-hit-radius-px": "24"
+          }
+        }
+      ]
+    }
+  },
+  "wide_1600x900": {
+    "window": {
+      "w": 1600,
+      "h": 900,
+      "dpr": 1
+    },
+    "container": {
+      "x": 240,
+      "y": 56,
+      "w": 1360,
+      "h": 844
+    },
+    "viewBox": "-1017.8720379146921 -690 5913.744075829384 3670",
+    "svgScale": {
+      "a": 0.229973,
+      "d": 0.229973
+    },
+    "mapB": {
+      "zoom": 1.0567,
+      "fitZoom": 1.0567,
+      "size": {
+        "w": 1360,
+        "h": 844
+      },
+      "viewBox": "-1017.8720379146921 -690 5913.744075829384 3670",
+      "pan": {
+        "x": 1939,
+        "y": 1145
+      },
+      "selectedUnit": null,
+      "armies": 1,
+      "marches": 0,
+      "scoutStatus": "IDLE",
+      "scoutRegion": "region-6254"
+    },
+    "worldRect": {
+      "tl": {
+        "x": 474.08,
+        "y": 81.3
+      },
+      "br": {
+        "x": 1365.92,
+        "y": 874.7
+      }
+    },
+    "coverage": {
+      "w": 65.6,
+      "h": 94,
+      "leftSeaPx": 234.1,
+      "rightSeaPx": 234.1,
+      "topSeaPx": 25.3,
+      "bottomSeaPx": 25.3
+    },
+    "boxes": {
+      "stationary-army": [
+        {
+          "rect": {
+            "x": 789.89,
+            "y": 803.42,
+            "w": 24.42,
+            "h": 33.86
+          },
+          "attrs": {
+            "data-testid": "stationary-army",
+            "data-army-id": "87fdf6cb-4ac3-4ddb-bddb-45c3711e105a",
+            "data-owner-id": "90c35ec0-552b-4a90-a2ad-52e7a3425624",
+            "data-region-key": "region-4003",
+            "data-mine": "1",
+            "data-strength": "5",
+            "data-tier": "1",
+            "data-tier-label": "Band",
+            "data-soldiers": "4",
+            "data-selected": "0",
+            "data-hit-radius-px": "24"
+          }
+        }
+      ],
+      "moving-army": [],
+      "scout-marker": [
+        {
+          "rect": {
+            "x": 736.41,
+            "y": 751.63,
+            "w": 29.29,
+            "h": 38.5
+          },
+          "attrs": {
+            "data-testid": "scout-marker",
+            "data-region-key": "region-6254",
+            "data-status": "IDLE",
+            "data-moving": "0",
+            "data-walking": "0",
+            "data-heading": "0.000",
+            "data-selected": "0",
+            "data-hit-radius-px": "24"
+          }
+        }
+      ]
+    }
+  },
+  "tall_900x1000": {
+    "window": {
+      "w": 900,
+      "h": 1000,
+      "dpr": 1
+    },
+    "container": {
+      "x": 0,
+      "y": 56,
+      "w": 900,
+      "h": 886.5
+    },
+    "viewBox": "-110 -873.2650000000003 4098 4036.5300000000007",
+    "svgScale": {
+      "a": 0.219619,
+      "d": 0.219619
+    },
+    "mapB": {
+      "zoom": 0.9607,
+      "fitZoom": 0.9607,
+      "size": {
+        "w": 900,
+        "h": 886.5
+      },
+      "viewBox": "-110 -873.2650000000003 4098 4036.5300000000007",
+      "pan": {
+        "x": 1939,
+        "y": 1145
+      },
+      "selectedUnit": null,
+      "armies": 1,
+      "marches": 0,
+      "scoutStatus": "IDLE",
+      "scoutRegion": "region-6254"
+    },
+    "worldRect": {
+      "tl": {
+        "x": 24.16,
+        "y": 120.41
+      },
+      "br": {
+        "x": 875.84,
+        "y": 878.09
+      }
+    },
+    "coverage": {
+      "w": 94.6,
+      "h": 85.5,
+      "leftSeaPx": 24.2,
+      "rightSeaPx": 24.2,
+      "topSeaPx": 64.4,
+      "bottomSeaPx": 64.4
+    },
+    "boxes": {
+      "stationary-army": [
+        {
+          "rect": {
+            "x": 326.64,
+            "y": 809.35,
+            "w": 24.42,
+            "h": 33.86
+          },
+          "attrs": {
+            "data-testid": "stationary-army",
+            "data-army-id": "87fdf6cb-4ac3-4ddb-bddb-45c3711e105a",
+            "data-owner-id": "90c35ec0-552b-4a90-a2ad-52e7a3425624",
+            "data-region-key": "region-4003",
+            "data-mine": "1",
+            "data-strength": "5",
+            "data-tier": "1",
+            "data-tier-label": "Band",
+            "data-soldiers": "4",
+            "data-selected": "0",
+            "data-hit-radius-px": "24"
+          }
+        }
+      ],
+      "moving-army": [],
+      "scout-marker": [
+        {
+          "rect": {
+            "x": 273.98,
+            "y": 759.01,
+            "w": 29.29,
+            "h": 38.5
+          },
+          "attrs": {
+            "data-testid": "scout-marker",
+            "data-region-key": "region-6254",
+            "data-status": "IDLE",
+            "data-moving": "0",
+            "data-walking": "0",
+            "data-heading": "0.000",
+            "data-selected": "0",
+            "data-hit-radius-px": "24"
+          }
+        }
+      ]
+    }
+  },
+  "ultrawide_2200x900": {
+    "window": {
+      "w": 2200,
+      "h": 900,
+      "dpr": 1
+    },
+    "container": {
+      "x": 240,
+      "y": 56,
+      "w": 1960,
+      "h": 844
+    },
+    "viewBox": "-2322.374407582939 -690 8522.748815165878 3670",
+    "svgScale": {
+      "a": 0.229973,
+      "d": 0.229973
+    },
+    "mapB": {
+      "zoom": 1.0567,
+      "fitZoom": 1.0567,
+      "size": {
+        "w": 1960,
+        "h": 844
+      },
+      "viewBox": "-2322.374407582939 -690 8522.748815165878 3670",
+      "pan": {
+        "x": 1939,
+        "y": 1145
+      },
+      "selectedUnit": null,
+      "armies": 1,
+      "marches": 0,
+      "scoutStatus": "IDLE",
+      "scoutRegion": "region-6254"
+    },
+    "worldRect": {
+      "tl": {
+        "x": 774.08,
+        "y": 81.3
+      },
+      "br": {
+        "x": 1665.92,
+        "y": 874.7
+      }
+    },
+    "coverage": {
+      "w": 45.5,
+      "h": 94,
+      "leftSeaPx": 534.1,
+      "rightSeaPx": 534.1,
+      "topSeaPx": 25.3,
+      "bottomSeaPx": 25.3
+    },
+    "boxes": {
+      "stationary-army": [
+        {
+          "rect": {
+            "x": 1089.89,
+            "y": 803.42,
+            "w": 24.42,
+            "h": 33.86
+          },
+          "attrs": {
+            "data-testid": "stationary-army",
+            "data-army-id": "87fdf6cb-4ac3-4ddb-bddb-45c3711e105a",
+            "data-owner-id": "90c35ec0-552b-4a90-a2ad-52e7a3425624",
+            "data-region-key": "region-4003",
+            "data-mine": "1",
+            "data-strength": "5",
+            "data-tier": "1",
+            "data-tier-label": "Band",
+            "data-soldiers": "4",
+            "data-selected": "0",
+            "data-hit-radius-px": "24"
+          }
+        }
+      ],
+      "moving-army": [],
+      "scout-marker": [
+        {
+          "rect": {
+            "x": 1036.41,
+            "y": 751.63,
+            "w": 29.29,
+            "h": 38.5
+          },
+          "attrs": {
+            "data-testid": "scout-marker",
+            "data-region-key": "region-6254",
+            "data-status": "IDLE",
+            "data-moving": "0",
+            "data-walking": "0",
+            "data-heading": "0.000",
+            "data-selected": "0",
+            "data-hit-radius-px": "24"
+          }
+        }
+      ]
+    }
+  },
+  "square_1000x1000": {
+    "window": {
+      "w": 1000,
+      "h": 1000,
+      "dpr": 1
+    },
+    "container": {
+      "x": 0,
+      "y": 56,
+      "w": 1000,
+      "h": 886.5
+    },
+    "viewBox": "-130.93795826283122 -690 4139.875916525662 3670",
+    "svgScale": {
+      "a": 0.241553,
+      "d": 0.241553
+    },
+    "mapB": {
+      "zoom": 1.0567,
+      "fitZoom": 1.0567,
+      "size": {
+        "w": 1000,
+        "h": 886.5
+      },
+      "viewBox": "-130.93795826283122 -690 4139.875916525662 3670",
+      "pan": {
+        "x": 1939,
+        "y": 1145
+      },
+      "selectedUnit": null,
+      "armies": 1,
+      "marches": 0,
+      "scoutStatus": "IDLE",
+      "scoutRegion": "region-6254"
+    },
+    "worldRect": {
+      "tl": {
+        "x": 31.63,
+        "y": 82.57
+      },
+      "br": {
+        "x": 968.37,
+        "y": 915.93
+      }
+    },
+    "coverage": {
+      "w": 93.7,
+      "h": 94,
+      "leftSeaPx": 31.6,
+      "rightSeaPx": 31.6,
+      "topSeaPx": 26.6,
+      "bottomSeaPx": 26.6
+    },
+    "boxes": {
+      "stationary-army": [
+        {
+          "rect": {
+            "x": 362.34,
+            "y": 841.8,
+            "w": 24.42,
+            "h": 33.86
+          },
+          "attrs": {
+            "data-testid": "stationary-army",
+            "data-army-id": "87fdf6cb-4ac3-4ddb-bddb-45c3711e105a",
+            "data-owner-id": "90c35ec0-552b-4a90-a2ad-52e7a3425624",
+            "data-region-key": "region-4003",
+            "data-mine": "1",
+            "data-strength": "5",
+            "data-tier": "1",
+            "data-tier-label": "Band",
+            "data-soldiers": "4",
+            "data-selected": "0",
+            "data-hit-radius-px": "24"
+          }
+        }
+      ],
+      "moving-army": [],
+      "scout-marker": [
+        {
+          "rect": {
+            "x": 307.95,
+            "y": 788.39,
+            "w": 29.29,
+            "h": 38.5
+          },
+          "attrs": {
+            "data-testid": "scout-marker",
+            "data-region-key": "region-6254",
+            "data-status": "IDLE",
+            "data-moving": "0",
+            "data-walking": "0",
+            "data-heading": "0.000",
+            "data-selected": "0",
+            "data-hit-radius-px": "24"
+          }
+        }
+      ]
+    }
+  },
+  "back_to_1264x805": {
+    "window": {
+      "w": 1264,
+      "h": 805,
+      "dpr": 1
+    },
+    "container": {
+      "x": 240,
+      "y": 56,
+      "w": 1024,
+      "h": 749
+    },
+    "viewBox": "-569.7316421895862 -690 5017.463284379172 3670",
+    "svgScale": {
+      "a": 0.204087,
+      "d": 0.204087
+    },
+    "mapB": {
+      "zoom": 1.0567,
+      "fitZoom": 1.0567,
+      "size": {
+        "w": 1024,
+        "h": 749
+      },
+      "viewBox": "-569.7316421895862 -690 5017.463284379172 3670",
+      "pan": {
+        "x": 1939,
+        "y": 1145
+      },
+      "selectedUnit": null,
+      "armies": 1,
+      "marches": 0,
+      "scoutStatus": "IDLE",
+      "scoutRegion": "region-6254"
+    },
+    "worldRect": {
+      "tl": {
+        "x": 356.27,
+        "y": 78.45
+      },
+      "br": {
+        "x": 1147.73,
+        "y": 782.55
+      }
+    },
+    "coverage": {
+      "w": 77.3,
+      "h": 94,
+      "leftSeaPx": 116.3,
+      "rightSeaPx": 116.3,
+      "topSeaPx": 22.5,
+      "bottomSeaPx": 22.5
+    },
+    "boxes": {
+      "stationary-army": [
+        {
+          "rect": {
+            "x": 638.76,
+            "y": 717.63,
+            "w": 24.42,
+            "h": 33.86
+          },
+          "attrs": {
+            "data-testid": "stationary-army",
+            "data-army-id": "87fdf6cb-4ac3-4ddb-bddb-45c3711e105a",
+            "data-owner-id": "90c35ec0-552b-4a90-a2ad-52e7a3425624",
+            "data-region-key": "region-4003",
+            "data-mine": "1",
+            "data-strength": "5",
+            "data-tier": "1",
+            "data-tier-label": "Band",
+            "data-soldiers": "4",
+            "data-selected": "0",
+            "data-hit-radius-px": "24"
+          }
+        }
+      ],
+      "moving-army": [],
+      "scout-marker": [
+        {
+          "rect": {
+            "x": 587.33,
+            "y": 669.45,
+            "w": 29.29,
+            "h": 38.5
+          },
+          "attrs": {
+            "data-testid": "scout-marker",
+            "data-region-key": "region-6254",
+            "data-status": "IDLE",
+            "data-moving": "0",
+            "data-walking": "0",
+            "data-heading": "0.000",
+            "data-selected": "0",
+            "data-hit-radius-px": "24"
+          }
+        }
+      ]
+    }
+  }
+}
+

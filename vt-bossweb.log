@@ -1,0 +1,54 @@
+
+[1m[46m RUN [49m[22m [36mv3.2.7 [39m[90mE:/down/chrom/كنترول شفت ان/apps/web[39m
+
+ [31m❯[39m src/features/map/renderer.test.ts [2m([22m[2m25 tests[22m[2m | [22m[31m1 failed[39m[2m | [22m[33m24 skipped[39m[2m)[22m[32m 16[2mms[22m[39m
+   [2m[90m↓[39m[22m ownership keys[2m > [22mclassifies mine/other/wilderness by the stable owner id
+   [2m[90m↓[39m[22m ownership keys[2m > [22mfalls back to the display name when no owner id is present
+   [2m[90m↓[39m[22m territory loops (Phase 17: domains, not a grid)[2m > [22mwraps a lone realm in one closed loop of four corners
+   [2m[90m↓[39m[22m territory loops (Phase 17: domains, not a grid)[2m > [22mchains two adjacent tiles into one loop, not two squares
+   [2m[90m↓[39m[22m territory loops (Phase 17: domains, not a grid)[2m > [22mkeeps neighbouring realms in separate loops
+   [2m[90m↓[39m[22m territory loops (Phase 17: domains, not a grid)[2m > [22memits nothing for wilderness
+   [2m[90m↓[39m[22m territory loops (Phase 17: domains, not a grid)[2m > [22mkeeps an enclave as its own loop so the realm can subtract it
+   [2m[90m↓[39m[22m faction colours[2m > [22mare stable for the same owner id
+   [2m[90m↓[39m[22m faction colours[2m > [22mdiffer between owners
+   [2m[90m↓[39m[22m terrain lookup[2m > [22mreads by coordinate and reports unknown ground as null
+   [2m[90m↓[39m[22m terrain lookup[2m > [22mgives raised terrain relief and water none
+   [2m[90m↓[39m[22m drawMap redraw behavior (regression: blank-first-load, stale-border)[2m > [22malways paints a background even with no tiles
+   [2m[90m↓[39m[22m drawMap redraw behavior (regression: blank-first-load, stale-border)[2m > [22mpaints terrain through cached chunk layers, once per chunk
+   [2m[90m↓[39m[22m drawMap redraw behavior (regression: blank-first-load, stale-border)[2m > [22msurvives an empty world: no tiles, zero size, unknown terrain
+   [2m[90m↓[39m[22m drawMap redraw behavior (regression: blank-first-load, stale-border)[2m > [22mveils unexplored tiles and leaves explored ground alone
+   [2m[90m↓[39m[22m drawMap redraw behavior (regression: blank-first-load, stale-border)[2m > [22mnever caches a chunk painted before its tiles arrive
+   [2m[90m↓[39m[22m drawMap redraw behavior (regression: blank-first-load, stale-border)[2m > [22mjudges completeness on the chunk's own tiles, never the bleed ring
+   [2m[90m↓[39m[22m drawMap redraw behavior (regression: blank-first-load, stale-border)[2m > [22moutlines a realm as a territory loop rather than per-tile squares
+   [2m[90m↓[39m[22m drawMap redraw behavior (regression: blank-first-load, stale-border)[2m > [22mdraws a landmark's domain ring and its sprite
+   [2m[90m↓[39m[22m drawMap redraw behavior (regression: blank-first-load, stale-border)[2m > [22mdraws standing armies at their real tile
+   [2m[90m↓[39m[22m drawMap redraw behavior (regression: blank-first-load, stale-border)[2m > [22mdraws a march route dashed and walks its column
+   [2m[90m↓[39m[22m drawMap redraw behavior (regression: blank-first-load, stale-border)[2m > [22mclamps a march that has already been resolved out of the animated path
+   [2m[90m↓[39m[22m drawMap redraw behavior (regression: blank-first-load, stale-border)[2m > [22mdraws homeland rings
+   [2m[90m↓[39m[22m drawMap redraw behavior (regression: blank-first-load, stale-border)[2m > [22mmarks hover and selection with rings
+[31m   [31m×[31m drawMap redraw behavior (regression: blank-first-load, stale-border)[2m > [22mdraws boss lairs above landmarks with an HP arc[39m[32m 13[2mms[22m[39m
+[31m     → ctx.rect is not a function[39m
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m src/features/map/renderer.test.ts[2m > [22mdrawMap redraw behavior (regression: blank-first-load, stale-border)[2m > [22mdraws boss lairs above landmarks with an HP arc
+[31m[1mTypeError[22m: ctx.rect is not a function[39m
+[36m [2m❯[22m drawBosses src/features/map/renderer.ts:[2m505:11[22m[39m
+    [90m503| [39m    ctx[33m.[39m[34mbeginPath[39m()[33m;[39m
+    [90m504| [39m    [35mif[39m (smith) {
+    [90m505| [39m      ctx.rect(s.sx - size * 0.42, s.sy - size * 0.36, size * 0.84, si…
+    [90m   | [39m          [31m^[39m
+    [90m506| [39m    } [35melse[39m {
+    [90m507| [39m      ctx[33m.[39m[34mmoveTo[39m(s[33m.[39msx[33m,[39m s[33m.[39msy [33m-[39m size [33m*[39m [34m0.5[39m)[33m;[39m
+[90m [2m❯[22m drawMap src/features/map/renderer.ts:[2m229:3[22m[39m
+[90m [2m❯[22m draw src/features/map/renderer.test.ts:[2m225:3[22m[39m
+[90m [2m❯[22m src/features/map/renderer.test.ts:[2m440:5[22m[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[33m24 skipped[39m[90m (25)[39m
+[2m   Start at [22m 18:26:41
+[2m   Duration [22m 931ms[2m (transform 183ms, setup 0ms, collect 221ms, tests 16ms, environment 0ms, prepare 269ms)[22m
+

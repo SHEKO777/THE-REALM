@@ -1,0 +1,17 @@
+{
+  "phase": "after",
+  "container": "1041x664",
+  "ladder": [
+    { "zoom": 1.056675749318801, "markerScale": 0.22, "pxPerUnit": 0.18093, "regionPx": 5.79, "armyW": 5.37, "armyH": 7.45, "scoutW": 6.44, "scoutH": 8.47, "armyWorldH": 41.2, "scoutWorldH": 46.8 },
+    { "zoom": 1.59, "markerScale": 0.2343, "pxPerUnit": 0.27224, "regionPx": 8.71, "armyW": 5.72, "armyH": 7.93, "scoutW": 6.86, "scoutH": 9.02, "armyWorldH": 29.1, "scoutWorldH": 33.1 },
+    { "zoom": 2.39, "markerScale": 0.2814, "pxPerUnit": 0.40922, "regionPx": 13.1, "armyW": 6.87, "armyH": 9.53, "scoutW": 8.24, "scoutH": 10.84, "armyWorldH": 23.3, "scoutWorldH": 26.5 },
+    { "zoom": 3.59, "markerScale": 0.338, "pxPerUnit": 0.61469, "regionPx": 19.67, "armyW": 8.25, "armyH": 11.44, "scoutW": 9.9, "scoutH": 13.01, "armyWorldH": 18.6, "scoutWorldH": 21.2 },
+    { "zoom": 5.39, "markerScale": 0.4058, "pxPerUnit": 0.92289, "regionPx": 29.53, "armyW": 9.91, "armyH": 13.74, "scoutW": 11.89, "scoutH": 15.62, "armyWorldH": 14.9, "scoutWorldH": 16.9 },
+    { "zoom": 8.08, "markerScale": 0.4869, "pxPerUnit": 1.38348, "regionPx": 44.27, "armyW": 11.89, "armyH": 16.49, "scoutW": 14.26, "scoutH": 18.75, "armyWorldH": 11.9, "scoutWorldH": 13.6 },
+    { "zoom": 12.12, "markerScale": 0.5843, "pxPerUnit": 2.07521, "regionPx": 66.41, "armyW": 14.27, "armyH": 19.79, "scoutW": 17.12, "scoutH": 22.5, "armyWorldH": 9.5, "scoutWorldH": 10.8 },
+    { "zoom": 18.18, "markerScale": 0.7013, "pxPerUnit": 3.11282, "regionPx": 99.61, "armyW": 17.12, "armyH": 23.75, "scoutW": 20.54, "scoutH": 27.0, "armyWorldH": 7.6, "scoutWorldH": 8.7 },
+    { "zoom": 27.27, "markerScale": 0.8416, "pxPerUnit": 4.66923, "regionPx": 149.42, "armyW": 20.55, "armyH": 28.5, "scoutW": 24.65, "scoutH": 32.41, "armyWorldH": 6.1, "scoutWorldH": 6.9 },
+    { "zoom": 40, "markerScale": 1, "pxPerUnit": 6.84889, "regionPx": 219.16, "armyW": 24.42, "armyH": 33.86, "scoutW": 29.29, "scoutH": 38.5, "armyWorldH": 4.9, "scoutWorldH": 5.6 }
+  ],
+  "note": "Measured through the app's own Zoom in / Zoom out buttons in the integrated preview. Monotonic: every zoom-out step shrinks both markers. Maximum-zoom size is unchanged (24.42x33.86 / 29.29x38.50), so working-zoom readability is preserved."
+}

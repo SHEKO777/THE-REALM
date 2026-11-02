@@ -1,0 +1,39 @@
+
+[1m[46m RUN [49m[22m [36mv3.2.7 [39m[90mE:/down/chrom/كنترول شفت ان/apps/server[39m
+
+ [31m❯[39m tests/phase-a-world.test.ts [2m([22m[2m13 tests[22m[2m | [22m[31m1 failed[39m[2m)[22m[33m 807[2mms[22m[39m
+   [32m✓[39m Phase A: the world was actually reduced to 128x128[2m > [22mis 128 wide, a quarter of the previous 65536 tiles[32m 1[2mms[22m[39m
+   [33m[2m✓[22m[39m Phase A: the world was actually reduced to 128x128[2m > [22mkeeps the whole realm inside the new bounds [33m 651[2mms[22m[39m
+   [32m✓[39m Phase A: the world was actually reduced to 128x128[2m > [22mstill rings the outermost row and column with water[32m 5[2mms[22m[39m
+   [32m✓[39m Phase A: the world was actually reduced to 128x128[2m > [22mstays deterministic for a given seed[32m 8[2mms[22m[39m
+   [32m✓[39m Phase A: every terrain is walkable data, not just a colour[2m > [22mhas a movement cost[32m 0[2mms[22m[39m
+   [32m✓[39m Phase A: every terrain is walkable data, not just a colour[2m > [22mseparates holdable ground from barriers[32m 0[2mms[22m[39m
+   [32m✓[39m Phase A: every terrain is walkable data, not just a colour[2m > [22mtreats everything but water as land[32m 0[2mms[22m[39m
+[31m   [31m×[31m Phase A: desert appears only in the hot, dry belt[2m > [22mequatorial() is 1 at the middle row and 0 at either edge[39m[32m 4[2mms[22m[39m
+[31m     → expected 0.015748031496062964 to be less than or equal to 1e-12[39m
+   [32m✓[39m Phase A: desert appears only in the hot, dry belt[2m > [22mgenerates some desert on a dry seed[32m 3[2mms[22m[39m
+   [32m✓[39m Phase A: desert appears only in the hot, dry belt[2m > [22mnever grows desert at the cold margins[32m 131[2mms[22m[39m
+   [32m✓[39m Phase A: desert appears only in the hot, dry belt[2m > [22mkeeps the homelands off desert so new rulers start on workable ground[32m 0[2mms[22m[39m
+   [32m✓[39m Phase A: desert appears only in the hot, dry belt[2m > [22mis marchable ground, not an impassable barrier[32m 0[2mms[22m[39m
+   [32m✓[39m Phase A: desert appears only in the hot, dry belt[2m > [22mis held by the same rule as every other settleable terrain[32m 0[2mms[22m[39m
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m tests/phase-a-world.test.ts[2m > [22mPhase A: desert appears only in the hot, dry belt[2m > [22mequatorial() is 1 at the middle row and 0 at either edge
+[31m[1mAssertionError[22m: expected 0.015748031496062964 to be less than or equal to 1e-12[39m
+[36m [2m❯[22m tests/phase-a-world.test.ts:[2m96:17[22m[39m
+    [90m 94| [39m    [35mfor[39m ([35mlet[39m y [33m=[39m [34m0[39m[33m;[39m y [33m<=[39m [33mMath[39m[33m.[39m[34mfloor[39m(([33mSIZE[39m [33m-[39m [34m1[39m) [33m/[39m [34m2[39m)[33m;[39m y[33m++[39m) {
+    [90m 95| [39m      [35mconst[39m v [33m=[39m [34mequatorial[39m([33mSIZE[39m[33m,[39m y)[33m;[39m
+    [90m 96| [39m      [34mexpect[39m(v)[33m.[39m[34mtoBeLessThanOrEqual[39m(prev [33m+[39m [34m1e-12[39m)[33m;[39m
+    [90m   | [39m                [31m^[39m
+    [90m 97| [39m      prev [33m=[39m v[33m;[39m
+    [90m 98| [39m    }
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m12 passed[39m[22m[90m (13)[39m
+[2m   Start at [22m 00:09:41
+[2m   Duration [22m 1.19s[2m (transform 77ms, setup 39ms, collect 66ms, tests 807ms, environment 0ms, prepare 114ms)[22m
+

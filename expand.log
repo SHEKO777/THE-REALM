@@ -1,0 +1,7 @@
+before: {"users":2,"players":1,"worlds":1,"tiles":65536,"ownedTiles":6,"capitals":1,"buildings":1,"resourceRows":5,"resourceSum":"7519.210439","armies":1,"armyUnits":2,"attacks":1,"inventoryItems":0,"migrations":3}
+world already 256x256; nothing to expand
+terrain reconciliation already applied
+assigned 1 missing homelands and 0 capitals in starting regions
+recomputed stats for 0 rulers
+after: {"users":2,"players":1,"worlds":1,"tiles":65536,"ownedTiles":6,"capitals":1,"buildings":1,"resourceRows":5,"resourceSum":"7519.210439","armies":1,"armyUnits":2,"attacks":1,"inventoryItems":0,"migrations":3}
+EXPANSION_OK

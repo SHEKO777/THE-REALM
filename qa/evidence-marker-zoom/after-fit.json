@@ -1,0 +1,19 @@
+{
+  "phase": "after",
+  "source": "fixed apps/web/src/pages/map/unitArt.ts (MARKER_FIT_SCREEN_FACTOR 0.22, MARKER_ZOOM_EXPONENT 0.45); measured in the integrated preview at http://localhost:5173/map",
+  "container": "1041x664",
+  "fit": {
+    "zoom": 1.056675749318801,
+    "markerScale": 0.22,
+    "pxPerUnit": 0.18093,
+    "regionPxWidth": 5.79,
+    "scout": { "w": 6.44, "h": 8.47, "worldH": 46.8 },
+    "army": { "w": 5.37, "h": 7.45, "worldH": 41.2 }
+  },
+  "delta": {
+    "armyHeightPx": "-47.6%",
+    "scoutHeightPx": "-47.6%",
+    "armyWorldFootprint": "78.6 -> 41.2 world units",
+    "regionsTall": "2.46 -> 1.29"
+  }
+}

@@ -1,0 +1,321 @@
+{
+ "worlds": [
+  {
+   "id": "7b223a4d-9070-426c-82f4-bfb95a9eccfc",
+   "name": "main",
+   "size": 256,
+   "seed": "the-realm-test-world-v1"
+  }
+ ],
+ "tileCount": 65536,
+ "tilesOutOfBounds": 49152,
+ "ownedTiles": [
+  {
+   "x": 21,
+   "y": 19,
+   "terrain": "hill",
+   "isCapital": false,
+   "owner": {
+    "displayName": "SHEKO"
+   }
+  },
+  {
+   "x": 20,
+   "y": 20,
+   "terrain": "forest",
+   "isCapital": false,
+   "owner": {
+    "displayName": "SHEKO"
+   }
+  },
+  {
+   "x": 21,
+   "y": 20,
+   "terrain": "forest",
+   "isCapital": false,
+   "owner": {
+    "displayName": "SHEKO"
+   }
+  },
+  {
+   "x": 20,
+   "y": 19,
+   "terrain": "plains",
+   "isCapital": true,
+   "owner": {
+    "displayName": "SHEKO"
+   }
+  },
+  {
+   "x": 20,
+   "y": 18,
+   "terrain": "plains",
+   "isCapital": false,
+   "owner": {
+    "displayName": "SHEKO"
+   }
+  },
+  {
+   "x": 21,
+   "y": 18,
+   "terrain": "hill",
+   "isCapital": false,
+   "owner": {
+    "displayName": "SHEKO"
+   }
+  },
+  {
+   "x": 210,
+   "y": 101,
+   "terrain": "plains",
+   "isCapital": true,
+   "owner": {
+    "displayName": "TEST_0"
+   }
+  }
+ ],
+ "buildings": 1,
+ "landmarks": [
+  {
+   "x": 20,
+   "y": 19,
+   "kind": "CAPITAL",
+   "radius": 3
+  },
+  {
+   "x": 106,
+   "y": 55,
+   "kind": "FORTRESS",
+   "radius": 2
+  },
+  {
+   "x": 208,
+   "y": 113,
+   "kind": "OUTPOST",
+   "radius": 1
+  },
+  {
+   "x": 29,
+   "y": 141,
+   "kind": "OUTPOST",
+   "radius": 1
+  },
+  {
+   "x": 98,
+   "y": 208,
+   "kind": "MINE_SITE",
+   "radius": 1
+  },
+  {
+   "x": 42,
+   "y": 123,
+   "kind": "STRONGHOLD",
+   "radius": 2
+  },
+  {
+   "x": 131,
+   "y": 182,
+   "kind": "OUTPOST",
+   "radius": 1
+  },
+  {
+   "x": 200,
+   "y": 123,
+   "kind": "MINE_SITE",
+   "radius": 1
+  },
+  {
+   "x": 212,
+   "y": 189,
+   "kind": "OUTPOST",
+   "radius": 1
+  },
+  {
+   "x": 105,
+   "y": 237,
+   "kind": "STRONGHOLD",
+   "radius": 2
+  },
+  {
+   "x": 53,
+   "y": 129,
+   "kind": "FORTRESS",
+   "radius": 2
+  },
+  {
+   "x": 104,
+   "y": 23,
+   "kind": "OUTPOST",
+   "radius": 1
+  },
+  {
+   "x": 81,
+   "y": 58,
+   "kind": "OUTPOST",
+   "radius": 1
+  },
+  {
+   "x": 207,
+   "y": 209,
+   "kind": "STRONGHOLD",
+   "radius": 2
+  },
+  {
+   "x": 89,
+   "y": 176,
+   "kind": "OUTPOST",
+   "radius": 1
+  },
+  {
+   "x": 9,
+   "y": 169,
+   "kind": "OUTPOST",
+   "radius": 1
+  },
+  {
+   "x": 112,
+   "y": 65,
+   "kind": "MINE_SITE",
+   "radius": 1
+  },
+  {
+   "x": 234,
+   "y": 102,
+   "kind": "STRONGHOLD",
+   "radius": 2
+  },
+  {
+   "x": 243,
+   "y": 92,
+   "kind": "OUTPOST",
+   "radius": 1
+  },
+  {
+   "x": 62,
+   "y": 204,
+   "kind": "FORTRESS",
+   "radius": 2
+  },
+  {
+   "x": 49,
+   "y": 82,
+   "kind": "OUTPOST",
+   "radius": 1
+  },
+  {
+   "x": 97,
+   "y": 6,
+   "kind": "STRONGHOLD",
+   "radius": 2
+  },
+  {
+   "x": 182,
+   "y": 84,
+   "kind": "MINE_SITE",
+   "radius": 1
+  },
+  {
+   "x": 194,
+   "y": 208,
+   "kind": "OUTPOST",
+   "radius": 1
+  },
+  {
+   "x": 163,
+   "y": 218,
+   "kind": "OUTPOST",
+   "radius": 1
+  },
+  {
+   "x": 60,
+   "y": 73,
+   "kind": "STRONGHOLD",
+   "radius": 2
+  },
+  {
+   "x": 131,
+   "y": 26,
+   "kind": "OUTPOST",
+   "radius": 1
+  },
+  {
+   "x": 150,
+   "y": 193,
+   "kind": "FORTRESS",
+   "radius": 2
+  },
+  {
+   "x": 210,
+   "y": 101,
+   "kind": "CAPITAL",
+   "radius": 3
+  }
+ ],
+ "landmarksOOB": 20,
+ "attacks": 1,
+ "armies": [
+  {
+   "playerId": "17228ee6-89fc-45c6-9e3c-047d2cabf2fe",
+   "locationX": 20,
+   "locationY": 19
+  },
+  {
+   "playerId": "9e07b426-2cb3-4bd2-89a1-30bf60b6756a",
+   "locationX": 210,
+   "locationY": 101
+  }
+ ],
+ "players": [
+  {
+   "id": "17228ee6-89fc-45c6-9e3c-047d2cabf2fe",
+   "displayName": "SHEKO",
+   "classId": "ranger",
+   "level": 1,
+   "startRegionIndex": 0
+  },
+  {
+   "id": "9e07b426-2cb3-4bd2-89a1-30bf60b6756a",
+   "displayName": "TEST_0",
+   "classId": "warlord",
+   "level": 1,
+   "startRegionIndex": 1
+  }
+ ],
+ "users": 3,
+ "inventory": 0,
+ "dataMigrations": [
+  {
+   "name": "phase16-realm-overhaul:expand",
+   "appliedAt": "2026-10-10T13:59:28.329Z",
+   "details": {
+    "to": 256,
+    "from": 40,
+    "inserted": 63936
+   }
+  },
+  {
+   "name": "phase16-realm-overhaul:terrain",
+   "appliedAt": "2026-10-10T13:59:28.908Z",
+   "details": {
+    "reconciled": 74,
+    "skippedOwnedOrBuilt": 6
+   }
+  },
+  {
+   "name": "phase16-realm-overhaul:stats",
+   "appliedAt": "2026-10-10T15:43:36.674Z",
+   "details": {
+    "updated": 0
+   }
+  },
+  {
+   "name": "phase17-strategic-map:landmarks",
+   "appliedAt": "2026-10-10T17:27:56.571Z",
+   "details": {
+    "wanted": 27,
+    "created": 27,
+    "skipped": 0
+   }
+  }
+ ]
+}

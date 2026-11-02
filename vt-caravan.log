@@ -1,0 +1,136 @@
+
+[1m[46m RUN [49m[22m [36mv3.2.7 [39m[90mE:/down/chrom/كنترول شفت ان/apps/server[39m
+
+{"level":30,"time":1791733122523,"pid":23476,"hostname":"SHEKO","reqId":"req-1","req":{"method":"GET","url":"/api/auth/csrf","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733122536,"pid":23476,"hostname":"SHEKO","reqId":"req-1","res":{"statusCode":200},"responseTime":12.601100000000315,"msg":"request completed"}
+{"level":30,"time":1791733122537,"pid":23476,"hostname":"SHEKO","reqId":"req-2","req":{"method":"POST","url":"/api/auth/register","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733122569,"pid":23476,"hostname":"SHEKO","reqId":"req-2","res":{"statusCode":201},"responseTime":31.41339999999991,"msg":"request completed"}
+{"level":30,"time":1791733122569,"pid":23476,"hostname":"SHEKO","reqId":"req-3","req":{"method":"POST","url":"/api/auth/login","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733122589,"pid":23476,"hostname":"SHEKO","reqId":"req-3","res":{"statusCode":200},"responseTime":19.948499999999967,"msg":"request completed"}
+{"level":30,"time":1791733122589,"pid":23476,"hostname":"SHEKO","reqId":"req-4","req":{"method":"POST","url":"/api/players","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733122620,"pid":23476,"hostname":"SHEKO","reqId":"req-4","res":{"statusCode":201},"responseTime":30.50749999999971,"msg":"request completed"}
+{"level":30,"time":1791733122624,"pid":23476,"hostname":"SHEKO","reqId":"req-5","req":{"method":"POST","url":"/api/caravans","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733122637,"pid":23476,"hostname":"SHEKO","reqId":"req-5","res":{"statusCode":201},"responseTime":13.52599999999984,"msg":"request completed"}
+{"level":30,"time":1791733122638,"pid":23476,"hostname":"SHEKO","reqId":"req-6","req":{"method":"GET","url":"/api/caravans/231d3aa0-ef82-490a-bf11-f0ee40427e2d","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733122642,"pid":23476,"hostname":"SHEKO","reqId":"req-6","res":{"statusCode":200},"responseTime":3.703399999999874,"msg":"request completed"}
+{"level":30,"time":1791733122642,"pid":23476,"hostname":"SHEKO","reqId":"req-7","req":{"method":"GET","url":"/api/world/caravans","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733122646,"pid":23476,"hostname":"SHEKO","reqId":"req-7","res":{"statusCode":200},"responseTime":3.6141999999999825,"msg":"request completed"}
+{"level":30,"time":1791733122944,"pid":23476,"hostname":"SHEKO","reqId":"req-1","req":{"method":"GET","url":"/api/auth/csrf","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733122945,"pid":23476,"hostname":"SHEKO","reqId":"req-1","res":{"statusCode":200},"responseTime":0.6082000000001244,"msg":"request completed"}
+{"level":30,"time":1791733122946,"pid":23476,"hostname":"SHEKO","reqId":"req-2","req":{"method":"POST","url":"/api/auth/register","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733122967,"pid":23476,"hostname":"SHEKO","reqId":"req-2","res":{"statusCode":201},"responseTime":20.954799999999977,"msg":"request completed"}
+{"level":30,"time":1791733122967,"pid":23476,"hostname":"SHEKO","reqId":"req-3","req":{"method":"POST","url":"/api/auth/login","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733122987,"pid":23476,"hostname":"SHEKO","reqId":"req-3","res":{"statusCode":200},"responseTime":19.929599999999937,"msg":"request completed"}
+{"level":30,"time":1791733122987,"pid":23476,"hostname":"SHEKO","reqId":"req-4","req":{"method":"POST","url":"/api/players","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123003,"pid":23476,"hostname":"SHEKO","reqId":"req-4","res":{"statusCode":201},"responseTime":15.211199999999735,"msg":"request completed"}
+{"level":30,"time":1791733123005,"pid":23476,"hostname":"SHEKO","reqId":"req-5","req":{"method":"POST","url":"/api/caravans","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123007,"pid":23476,"hostname":"SHEKO","reqId":"req-5","res":{"statusCode":400},"responseTime":2.4323999999996886,"msg":"request completed"}
+{"level":30,"time":1791733123007,"pid":23476,"hostname":"SHEKO","reqId":"req-6","req":{"method":"POST","url":"/api/caravans","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123010,"pid":23476,"hostname":"SHEKO","reqId":"req-6","res":{"statusCode":400},"responseTime":2.4416000000001077,"msg":"request completed"}
+{"level":30,"time":1791733123010,"pid":23476,"hostname":"SHEKO","reqId":"req-7","req":{"method":"POST","url":"/api/caravans","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123017,"pid":23476,"hostname":"SHEKO","reqId":"req-7","res":{"statusCode":400},"responseTime":7.313499999999749,"msg":"request completed"}
+{"level":30,"time":1791733123194,"pid":23476,"hostname":"SHEKO","reqId":"req-1","req":{"method":"GET","url":"/api/auth/csrf","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123194,"pid":23476,"hostname":"SHEKO","reqId":"req-1","res":{"statusCode":200},"responseTime":0.4329999999999927,"msg":"request completed"}
+{"level":30,"time":1791733123194,"pid":23476,"hostname":"SHEKO","reqId":"req-2","req":{"method":"POST","url":"/api/auth/register","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123231,"pid":23476,"hostname":"SHEKO","reqId":"req-2","res":{"statusCode":201},"responseTime":36.08089999999993,"msg":"request completed"}
+{"level":30,"time":1791733123231,"pid":23476,"hostname":"SHEKO","reqId":"req-3","req":{"method":"POST","url":"/api/auth/login","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123250,"pid":23476,"hostname":"SHEKO","reqId":"req-3","res":{"statusCode":200},"responseTime":19.673299999999927,"msg":"request completed"}
+{"level":30,"time":1791733123251,"pid":23476,"hostname":"SHEKO","reqId":"req-4","req":{"method":"POST","url":"/api/players","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123269,"pid":23476,"hostname":"SHEKO","reqId":"req-4","res":{"statusCode":201},"responseTime":17.90209999999979,"msg":"request completed"}
+{"level":30,"time":1791733123274,"pid":23476,"hostname":"SHEKO","reqId":"req-5","req":{"method":"GET","url":"/api/auth/csrf","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123274,"pid":23476,"hostname":"SHEKO","reqId":"req-5","res":{"statusCode":200},"responseTime":0.35470000000032087,"msg":"request completed"}
+{"level":30,"time":1791733123274,"pid":23476,"hostname":"SHEKO","reqId":"req-6","req":{"method":"POST","url":"/api/auth/register","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123293,"pid":23476,"hostname":"SHEKO","reqId":"req-6","res":{"statusCode":201},"responseTime":18.857300000000123,"msg":"request completed"}
+{"level":30,"time":1791733123293,"pid":23476,"hostname":"SHEKO","reqId":"req-7","req":{"method":"POST","url":"/api/auth/login","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123310,"pid":23476,"hostname":"SHEKO","reqId":"req-7","res":{"statusCode":200},"responseTime":17.080599999999777,"msg":"request completed"}
+{"level":30,"time":1791733123311,"pid":23476,"hostname":"SHEKO","reqId":"req-8","req":{"method":"POST","url":"/api/players","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123324,"pid":23476,"hostname":"SHEKO","reqId":"req-8","res":{"statusCode":201},"responseTime":13.906900000000405,"msg":"request completed"}
+{"level":30,"time":1791733123326,"pid":23476,"hostname":"SHEKO","reqId":"req-9","req":{"method":"POST","url":"/api/army/recruit","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123356,"pid":23476,"hostname":"SHEKO","reqId":"req-9","res":{"statusCode":201},"responseTime":29.939800000000105,"msg":"request completed"}
+{"level":30,"time":1791733123356,"pid":23476,"hostname":"SHEKO","reqId":"req-a","req":{"method":"POST","url":"/api/army/recruit","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123378,"pid":23476,"hostname":"SHEKO","reqId":"req-a","res":{"statusCode":201},"responseTime":21.993999999999687,"msg":"request completed"}
+{"level":30,"time":1791733123379,"pid":23476,"hostname":"SHEKO","reqId":"req-b","req":{"method":"POST","url":"/api/caravans","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123389,"pid":23476,"hostname":"SHEKO","reqId":"req-b","res":{"statusCode":201},"responseTime":10.154700000000048,"msg":"request completed"}
+{"level":30,"time":1791733123618,"pid":23476,"hostname":"SHEKO","reqId":"req-1","req":{"method":"GET","url":"/api/auth/csrf","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123618,"pid":23476,"hostname":"SHEKO","reqId":"req-1","res":{"statusCode":200},"responseTime":0.3669999999997344,"msg":"request completed"}
+{"level":30,"time":1791733123618,"pid":23476,"hostname":"SHEKO","reqId":"req-2","req":{"method":"POST","url":"/api/auth/register","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123640,"pid":23476,"hostname":"SHEKO","reqId":"req-2","res":{"statusCode":201},"responseTime":21.83680000000004,"msg":"request completed"}
+{"level":30,"time":1791733123640,"pid":23476,"hostname":"SHEKO","reqId":"req-3","req":{"method":"POST","url":"/api/auth/login","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123662,"pid":23476,"hostname":"SHEKO","reqId":"req-3","res":{"statusCode":200},"responseTime":21.45239999999967,"msg":"request completed"}
+{"level":30,"time":1791733123662,"pid":23476,"hostname":"SHEKO","reqId":"req-4","req":{"method":"POST","url":"/api/players","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123676,"pid":23476,"hostname":"SHEKO","reqId":"req-4","res":{"statusCode":201},"responseTime":13.75610000000006,"msg":"request completed"}
+{"level":30,"time":1791733123678,"pid":23476,"hostname":"SHEKO","reqId":"req-5","req":{"method":"GET","url":"/api/auth/csrf","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123679,"pid":23476,"hostname":"SHEKO","reqId":"req-5","res":{"statusCode":200},"responseTime":0.2727999999997337,"msg":"request completed"}
+{"level":30,"time":1791733123679,"pid":23476,"hostname":"SHEKO","reqId":"req-6","req":{"method":"POST","url":"/api/auth/register","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123703,"pid":23476,"hostname":"SHEKO","reqId":"req-6","res":{"statusCode":201},"responseTime":23.8442,"msg":"request completed"}
+{"level":30,"time":1791733123703,"pid":23476,"hostname":"SHEKO","reqId":"req-7","req":{"method":"POST","url":"/api/auth/login","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123721,"pid":23476,"hostname":"SHEKO","reqId":"req-7","res":{"statusCode":200},"responseTime":18.37429999999995,"msg":"request completed"}
+{"level":30,"time":1791733123721,"pid":23476,"hostname":"SHEKO","reqId":"req-8","req":{"method":"POST","url":"/api/players","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123746,"pid":23476,"hostname":"SHEKO","reqId":"req-8","res":{"statusCode":201},"responseTime":24.224499999999807,"msg":"request completed"}
+{"level":30,"time":1791733123748,"pid":23476,"hostname":"SHEKO","reqId":"req-9","req":{"method":"POST","url":"/api/army/recruit","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123766,"pid":23476,"hostname":"SHEKO","reqId":"req-9","res":{"statusCode":201},"responseTime":18.23239999999987,"msg":"request completed"}
+{"level":30,"time":1791733123766,"pid":23476,"hostname":"SHEKO","reqId":"req-a","req":{"method":"POST","url":"/api/army/recruit","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123784,"pid":23476,"hostname":"SHEKO","reqId":"req-a","res":{"statusCode":201},"responseTime":17.591899999999896,"msg":"request completed"}
+{"level":30,"time":1791733123785,"pid":23476,"hostname":"SHEKO","reqId":"req-b","req":{"method":"POST","url":"/api/caravans","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123794,"pid":23476,"hostname":"SHEKO","reqId":"req-b","res":{"statusCode":201},"responseTime":9.471399999999903,"msg":"request completed"}
+{"level":30,"time":1791733123804,"pid":23476,"hostname":"SHEKO","reqId":"req-c","req":{"method":"POST","url":"/api/caravans","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733123814,"pid":23476,"hostname":"SHEKO","reqId":"req-c","res":{"statusCode":201},"responseTime":9.285099999999602,"msg":"request completed"}
+{"level":30,"time":1791733124090,"pid":23476,"hostname":"SHEKO","reqId":"req-1","req":{"method":"GET","url":"/api/auth/csrf","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733124090,"pid":23476,"hostname":"SHEKO","reqId":"req-1","res":{"statusCode":200},"responseTime":0.4293999999999869,"msg":"request completed"}
+{"level":30,"time":1791733124090,"pid":23476,"hostname":"SHEKO","reqId":"req-2","req":{"method":"POST","url":"/api/auth/register","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733124127,"pid":23476,"hostname":"SHEKO","reqId":"req-2","res":{"statusCode":201},"responseTime":36.23279999999977,"msg":"request completed"}
+{"level":30,"time":1791733124127,"pid":23476,"hostname":"SHEKO","reqId":"req-3","req":{"method":"POST","url":"/api/auth/login","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733124149,"pid":23476,"hostname":"SHEKO","reqId":"req-3","res":{"statusCode":200},"responseTime":21.6266999999998,"msg":"request completed"}
+{"level":30,"time":1791733124149,"pid":23476,"hostname":"SHEKO","reqId":"req-4","req":{"method":"POST","url":"/api/players","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733124164,"pid":23476,"hostname":"SHEKO","reqId":"req-4","res":{"statusCode":201},"responseTime":15.20510000000013,"msg":"request completed"}
+{"level":30,"time":1791733124166,"pid":23476,"hostname":"SHEKO","reqId":"req-5","req":{"method":"GET","url":"/api/auth/csrf","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733124167,"pid":23476,"hostname":"SHEKO","reqId":"req-5","res":{"statusCode":200},"responseTime":0.3328999999998814,"msg":"request completed"}
+{"level":30,"time":1791733124167,"pid":23476,"hostname":"SHEKO","reqId":"req-6","req":{"method":"POST","url":"/api/auth/register","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733124185,"pid":23476,"hostname":"SHEKO","reqId":"req-6","res":{"statusCode":201},"responseTime":18.057600000000093,"msg":"request completed"}
+{"level":30,"time":1791733124185,"pid":23476,"hostname":"SHEKO","reqId":"req-7","req":{"method":"POST","url":"/api/auth/login","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733124203,"pid":23476,"hostname":"SHEKO","reqId":"req-7","res":{"statusCode":200},"responseTime":18.14390000000003,"msg":"request completed"}
+{"level":30,"time":1791733124204,"pid":23476,"hostname":"SHEKO","reqId":"req-8","req":{"method":"POST","url":"/api/players","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733124219,"pid":23476,"hostname":"SHEKO","reqId":"req-8","res":{"statusCode":201},"responseTime":15.539500000000317,"msg":"request completed"}
+{"level":30,"time":1791733124221,"pid":23476,"hostname":"SHEKO","reqId":"req-9","req":{"method":"POST","url":"/api/army/recruit","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733124242,"pid":23476,"hostname":"SHEKO","reqId":"req-9","res":{"statusCode":201},"responseTime":21.16969999999992,"msg":"request completed"}
+{"level":30,"time":1791733124242,"pid":23476,"hostname":"SHEKO","reqId":"req-a","req":{"method":"POST","url":"/api/army/recruit","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733124259,"pid":23476,"hostname":"SHEKO","reqId":"req-a","res":{"statusCode":201},"responseTime":16.884000000000015,"msg":"request completed"}
+{"level":30,"time":1791733124261,"pid":23476,"hostname":"SHEKO","reqId":"req-b","req":{"method":"POST","url":"/api/army/recruit","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733124280,"pid":23476,"hostname":"SHEKO","reqId":"req-b","res":{"statusCode":201},"responseTime":19.077299999999923,"msg":"request completed"}
+{"level":30,"time":1791733124280,"pid":23476,"hostname":"SHEKO","reqId":"req-c","req":{"method":"POST","url":"/api/caravans","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733124293,"pid":23476,"hostname":"SHEKO","reqId":"req-c","res":{"statusCode":201},"responseTime":12.64200000000028,"msg":"request completed"}
+{"level":30,"time":1791733124461,"pid":23476,"hostname":"SHEKO","reqId":"req-1","req":{"method":"GET","url":"/api/auth/csrf","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733124461,"pid":23476,"hostname":"SHEKO","reqId":"req-1","res":{"statusCode":200},"responseTime":0.3425000000002001,"msg":"request completed"}
+{"level":30,"time":1791733124461,"pid":23476,"hostname":"SHEKO","reqId":"req-2","req":{"method":"POST","url":"/api/auth/register","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733124483,"pid":23476,"hostname":"SHEKO","reqId":"req-2","res":{"statusCode":201},"responseTime":21.304299999999785,"msg":"request completed"}
+{"level":30,"time":1791733124483,"pid":23476,"hostname":"SHEKO","reqId":"req-3","req":{"method":"POST","url":"/api/auth/login","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733124502,"pid":23476,"hostname":"SHEKO","reqId":"req-3","res":{"statusCode":200},"responseTime":19.269800000000032,"msg":"request completed"}
+{"level":30,"time":1791733124502,"pid":23476,"hostname":"SHEKO","reqId":"req-4","req":{"method":"POST","url":"/api/players","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733124516,"pid":23476,"hostname":"SHEKO","reqId":"req-4","res":{"statusCode":201},"responseTime":13.30639999999994,"msg":"request completed"}
+{"level":30,"time":1791733124518,"pid":23476,"hostname":"SHEKO","reqId":"req-5","req":{"method":"GET","url":"/api/auth/csrf","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733124518,"pid":23476,"hostname":"SHEKO","reqId":"req-5","res":{"statusCode":200},"responseTime":0.2878000000000611,"msg":"request completed"}
+{"level":30,"time":1791733124518,"pid":23476,"hostname":"SHEKO","reqId":"req-6","req":{"method":"POST","url":"/api/auth/register","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733124537,"pid":23476,"hostname":"SHEKO","reqId":"req-6","res":{"statusCode":201},"responseTime":18.62350000000015,"msg":"request completed"}
+{"level":30,"time":1791733124537,"pid":23476,"hostname":"SHEKO","reqId":"req-7","req":{"method":"POST","url":"/api/auth/login","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733124553,"pid":23476,"hostname":"SHEKO","reqId":"req-7","res":{"statusCode":200},"responseTime":16.55119999999988,"msg":"request completed"}
+{"level":30,"time":1791733124554,"pid":23476,"hostname":"SHEKO","reqId":"req-8","req":{"method":"POST","url":"/api/players","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733124568,"pid":23476,"hostname":"SHEKO","reqId":"req-8","res":{"statusCode":201},"responseTime":14.500500000000102,"msg":"request completed"}
+{"level":30,"time":1791733124570,"pid":23476,"hostname":"SHEKO","reqId":"req-9","req":{"method":"POST","url":"/api/army/recruit","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733124594,"pid":23476,"hostname":"SHEKO","reqId":"req-9","res":{"statusCode":201},"responseTime":23.957400000000234,"msg":"request completed"}
+{"level":30,"time":1791733124594,"pid":23476,"hostname":"SHEKO","reqId":"req-a","req":{"method":"POST","url":"/api/army/recruit","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733124623,"pid":23476,"hostname":"SHEKO","reqId":"req-a","res":{"statusCode":201},"responseTime":28.873599999999897,"msg":"request completed"}
+{"level":30,"time":1791733124623,"pid":23476,"hostname":"SHEKO","reqId":"req-b","req":{"method":"POST","url":"/api/caravans","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733124633,"pid":23476,"hostname":"SHEKO","reqId":"req-b","res":{"statusCode":201},"responseTime":9.403700000000754,"msg":"request completed"}
+ [32m✓[39m tests/caravans.test.ts [2m([22m[2m8 tests[22m[2m)[22m[33m 2783[2mms[22m[39m
+   [33m[2m✓[22m[39m caravan dispatch and delivery[2m > [22mreserves cargo up front and walks the route to arrival and back [33m 813[2mms[22m[39m
+   [33m[2m✓[22m[39m caravan dispatch and delivery[2m > [22mrejects empty, out-of-world and unfunded cargo [33m 342[2mms[22m[39m
+   [33m[2m✓[22m[39m interception[2m > [22ma won ambush captures exactly the cargo on a 33.3% roll [33m 395[2mms[22m[39m
+   [33m[2m✓[22m[39m interception[2m > [22mdestroyed cargo benefits no one; surviving wagons roll on [33m 410[2mms[22m[39m
+   [33m[2m✓[22m[39m interception[2m > [22ma weak ambush is repelled and the host bleeds [33m 479[2mms[22m[39m
+   [33m[2m✓[22m[39m interception[2m > [22mguards: own wagons, far hosts, empty hosts, finished runs [33m 341[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m8 passed[39m[22m[90m (8)[39m
+[2m   Start at [22m 18:38:40
+[2m   Duration [22m 4.23s[2m (transform 576ms, setup 43ms, collect 1.10s, tests 2.78s, environment 0ms, prepare 125ms)[22m
+

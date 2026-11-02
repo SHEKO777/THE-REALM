@@ -1,0 +1,413 @@
+{
+  "login": 200,
+  "rows": [
+    {
+      "label": "fit",
+      "zoom": 1.0567,
+      "fit": 1.0567,
+      "ratio": 1,
+      "viewBox": "-563.272727272727 -690 5004.545454545454 3670",
+      "size": {
+        "w": 960,
+        "h": 704
+      },
+      "pan": {
+        "x": 1939,
+        "y": 1145
+      },
+      "army": {
+        "x": 581.1,
+        "y": 664.5,
+        "w": 33.1,
+        "h": 35.7
+      },
+      "stationary": null,
+      "scout": {
+        "x": 563.6,
+        "y": 629.8,
+        "w": 29.7,
+        "h": 39.7
+      },
+      "start": {
+        "x": 590,
+        "y": 686.8,
+        "w": 10,
+        "h": 10
+      },
+      "end": {
+        "x": 585.1,
+        "y": 689.8,
+        "w": 14,
+        "h": 14
+      },
+      "crown": {
+        "x": 583.3,
+        "y": 688,
+        "w": 17.7,
+        "h": 17.7
+      },
+      "paths": {
+        "count": 7509,
+        "chars": 3446037,
+        "fogChars": 1689321,
+        "fogSubpaths": 7563,
+        "maxChars": 1689321
+      },
+      "fogRegions": 7466,
+      "discovered": 16,
+      "status": "RETURNING",
+      "marches": 1
+    },
+    {
+      "label": "max",
+      "zoom": 40,
+      "fit": 1.0567,
+      "ratio": 37.855,
+      "viewBox": "1872.8977272727273 1096.525 132.20454545454544 96.95",
+      "size": {
+        "w": 960,
+        "h": 704
+      },
+      "pan": {
+        "x": 1939,
+        "y": 1145
+      },
+      "army": {
+        "x": -4030.7,
+        "y": 11126.7,
+        "w": 29,
+        "h": 36.4
+      },
+      "stationary": null,
+      "scout": {
+        "x": -4581.1,
+        "y": 10125.7,
+        "w": 34.6,
+        "h": 41
+      },
+      "start": {
+        "x": -4018.2,
+        "y": 11144.2,
+        "w": 10,
+        "h": 10
+      },
+      "end": {
+        "x": -4127.3,
+        "y": 11334.2,
+        "w": 14,
+        "h": 14
+      },
+      "crown": {
+        "x": -4134.4,
+        "y": 11327.1,
+        "w": 28.3,
+        "h": 28.3
+      },
+      "paths": {
+        "count": 7509,
+        "chars": 3446037,
+        "fogChars": 1689321,
+        "fogSubpaths": 7563,
+        "maxChars": 1689321
+      },
+      "fogRegions": 7466,
+      "discovered": 16,
+      "status": "RETURNING",
+      "marches": 1
+    },
+    {
+      "label": "max-centred",
+      "zoom": 40,
+      "fit": 1.0567,
+      "ratio": 37.855,
+      "viewBox": "1220.6886363636363 2575.150213068182 132.20454545454544 96.95",
+      "size": {
+        "w": 960,
+        "h": 704
+      },
+      "pan": {
+        "x": 1286.790909090909,
+        "y": 2623.625213068182
+      },
+      "army": {
+        "x": 704.4,
+        "y": 390.3,
+        "w": 32.6,
+        "h": 35.9
+      },
+      "stationary": null,
+      "scout": {
+        "x": 155.6,
+        "y": -609.2,
+        "w": 29.8,
+        "h": 39.1
+      },
+      "start": {
+        "x": 717.8,
+        "y": 407.2,
+        "w": 10,
+        "h": 10
+      },
+      "end": {
+        "x": 608.7,
+        "y": 597.2,
+        "w": 14,
+        "h": 14
+      },
+      "crown": {
+        "x": 601.6,
+        "y": 590.1,
+        "w": 28.3,
+        "h": 28.3
+      },
+      "paths": {
+        "count": 7509,
+        "chars": 3446037,
+        "fogChars": 1689321,
+        "fogSubpaths": 7563,
+        "maxChars": 1689321
+      },
+      "fogRegions": 7466,
+      "discovered": 16,
+      "status": "RETURNING",
+      "marches": 1
+    },
+    {
+      "label": "fit-again",
+      "zoom": 1.0567,
+      "fit": 1.0567,
+      "ratio": 1,
+      "viewBox": "-563.272727272727 -690 5004.545454545454 3670",
+      "size": {
+        "w": 960,
+        "h": 704
+      },
+      "pan": {
+        "x": 1939,
+        "y": 1145
+      },
+      "army": {
+        "x": 580,
+        "y": 663.9,
+        "w": 29.5,
+        "h": 36.5
+      },
+      "stationary": null,
+      "scout": {
+        "x": 564.7,
+        "y": 630,
+        "w": 34.5,
+        "h": 41
+      },
+      "start": {
+        "x": 590,
+        "y": 686.8,
+        "w": 10,
+        "h": 10
+      },
+      "end": {
+        "x": 585.1,
+        "y": 689.8,
+        "w": 14,
+        "h": 14
+      },
+      "crown": {
+        "x": 583.3,
+        "y": 688,
+        "w": 17.7,
+        "h": 17.7
+      },
+      "paths": {
+        "count": 7509,
+        "chars": 3446037,
+        "fogChars": 1689321,
+        "fogSubpaths": 7563,
+        "maxChars": 1689321
+      },
+      "fogRegions": 7466,
+      "discovered": 16,
+      "status": "RETURNING",
+      "marches": 1
+    },
+    {
+      "label": "fit-panned",
+      "zoom": 1.0567,
+      "fit": 1.0567,
+      "ratio": 1,
+      "viewBox": "-188.19318181818107 -580 5004.545454545454 3670",
+      "size": {
+        "w": 960,
+        "h": 704
+      },
+      "pan": {
+        "x": 2314.079545454546,
+        "y": 1255
+      },
+      "army": {
+        "x": 509,
+        "y": 643.4,
+        "w": 28.2,
+        "h": 35.9
+      },
+      "stationary": null,
+      "scout": {
+        "x": 493,
+        "y": 609.1,
+        "w": 33.9,
+        "h": 40.3
+      },
+      "start": {
+        "x": 518,
+        "y": 665.6,
+        "w": 10,
+        "h": 10
+      },
+      "end": {
+        "x": 513.2,
+        "y": 668.7,
+        "w": 14,
+        "h": 14
+      },
+      "crown": {
+        "x": 511.3,
+        "y": 666.9,
+        "w": 17.7,
+        "h": 17.7
+      },
+      "paths": {
+        "count": 7509,
+        "chars": 3446037,
+        "fogChars": 1689321,
+        "fogSubpaths": 7563,
+        "maxChars": 1689321
+      },
+      "fogRegions": 7466,
+      "discovered": 16,
+      "status": "RETURNING",
+      "marches": 1
+    },
+    {
+      "label": "fit-resized-1050x700",
+      "zoom": 1.0567,
+      "fit": 1.0567,
+      "ratio": 1,
+      "viewBox": "-368.99689440993825 -690 4615.9937888198765 3670",
+      "size": {
+        "w": 810,
+        "h": 644
+      },
+      "pan": {
+        "x": 1939,
+        "y": 1145
+      },
+      "army": {
+        "x": 516.6,
+        "y": 609.9,
+        "w": 28.8,
+        "h": 36.3
+      },
+      "stationary": null,
+      "scout": {
+        "x": 500.1,
+        "y": 578.8,
+        "w": 31,
+        "h": 39.3
+      },
+      "start": {
+        "x": 525.6,
+        "y": 632.6,
+        "w": 10,
+        "h": 10
+      },
+      "end": {
+        "x": 521,
+        "y": 635.2,
+        "w": 14,
+        "h": 14
+      },
+      "crown": {
+        "x": 519.2,
+        "y": 633.4,
+        "w": 17.7,
+        "h": 17.7
+      },
+      "paths": {
+        "count": 7509,
+        "chars": 3446037,
+        "fogChars": 1689321,
+        "fogSubpaths": 7563,
+        "maxChars": 1689321
+      },
+      "fogRegions": 7466,
+      "discovered": 16,
+      "status": "RETURNING",
+      "marches": 1
+    }
+  ],
+  "frames": {
+    "zoomIn": {
+      "frames": 196,
+      "p50": 16.7,
+      "p95": 33.4,
+      "max": 299.9,
+      "over33": 16,
+      "over50": 7
+    },
+    "zoomOut": {
+      "frames": 130,
+      "p50": 16.7,
+      "p95": 66.7,
+      "max": 316.6,
+      "over33": 37,
+      "over50": 21
+    },
+    "pan": {
+      "frames": 28,
+      "p50": 50,
+      "p95": 266.7,
+      "max": 283.4,
+      "over33": 28,
+      "over50": 10
+    }
+  },
+  "traces": {
+    "idle": {
+      "file": "qa\\evidence-map-perf-zoom-20261028\\trace-baseline-idle.json",
+      "events": 26995
+    },
+    "zoomIn": {
+      "file": "qa\\evidence-map-perf-zoom-20261028\\trace-baseline-zoomin.json",
+      "events": 44478,
+      "zooms": [
+        1.59,
+        2.39,
+        3.59,
+        5.39,
+        8.08,
+        12.12,
+        18.18,
+        27.27,
+        40
+      ]
+    },
+    "zoomOut": {
+      "file": "qa\\evidence-map-perf-zoom-20261028\\trace-baseline-zoomout.json",
+      "events": 46772,
+      "zooms": [
+        26.67,
+        17.78,
+        11.85,
+        7.9,
+        5.27,
+        3.51,
+        2.34,
+        1.56,
+        1.06
+      ]
+    },
+    "pan": {
+      "file": "qa\\evidence-map-perf-zoom-20261028\\trace-baseline-pan.json",
+      "events": 16690
+    }
+  }
+}

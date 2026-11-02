@@ -1,0 +1,64 @@
+
+[1m[46m RUN [49m[22m [36mv3.2.7 [39m[90mE:/down/chrom/كنترول شفت ان/apps/server[39m
+
+{"level":30,"time":1791733080513,"pid":19044,"hostname":"SHEKO","reqId":"req-1","req":{"method":"GET","url":"/api/auth/csrf","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733080524,"pid":19044,"hostname":"SHEKO","reqId":"req-1","res":{"statusCode":200},"responseTime":10.043300000000045,"msg":"request completed"}
+{"level":30,"time":1791733080525,"pid":19044,"hostname":"SHEKO","reqId":"req-2","req":{"method":"POST","url":"/api/auth/register","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733080551,"pid":19044,"hostname":"SHEKO","reqId":"req-2","res":{"statusCode":201},"responseTime":25.702099999999973,"msg":"request completed"}
+{"level":30,"time":1791733080551,"pid":19044,"hostname":"SHEKO","reqId":"req-3","req":{"method":"POST","url":"/api/auth/login","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733080580,"pid":19044,"hostname":"SHEKO","reqId":"req-3","res":{"statusCode":200},"responseTime":29.155599999999822,"msg":"request completed"}
+{"level":30,"time":1791733080581,"pid":19044,"hostname":"SHEKO","reqId":"req-4","req":{"method":"POST","url":"/api/players","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733080602,"pid":19044,"hostname":"SHEKO","reqId":"req-4","res":{"statusCode":201},"responseTime":21.042599999999766,"msg":"request completed"}
+ [31m❯[39m tests/caravans.test.ts [2m([22m[2m8 tests[22m[2m | [22m[31m1 failed[39m[2m | [22m[33m7 skipped[39m[2m)[22m[33m 696[2mms[22m[39m
+   [2m[90m↓[39m[22m caravan math[2m > [22mtravel time grows with route cost inside the floor and cap
+   [2m[90m↓[39m[22m caravan math[2m > [22mdocuments a valid capture distribution
+   [2m[90m↓[39m[22m caravan dispatch and delivery[2m > [22mreserves cargo up front and walks the route to arrival and back
+   [2m[90m↓[39m[22m caravan dispatch and delivery[2m > [22mrejects empty, out-of-world and unfunded cargo
+[31m   [31m×[31m interception[2m > [22ma won ambush captures exactly the cargo on a 33.3% roll[39m[33m 695[2mms[22m[39m
+[31m     → 
+Invalid `prisma.user.findUniqueOrThrow()` invocation in
+E:\down\chrom\كنترول شفت ان\apps\server\tests\caravans.test.ts:38:32
+
+  35 const ctx = await registerUser(app, email);
+  36 const res = await app.inject({ method: "POST", url: "/api/players", headers: authed(ctx), payload: { displayName: name, classId } });
+  37 expect(res.statusCode).toBe(201);
+→ 38 const me = await prisma.user.findUniqueOrThrow(
+An operation failed because it depends on one or more records that were required but not found. No record was found for a query.[39m
+   [2m[90m↓[39m[22m interception[2m > [22mdestroyed cargo benefits no one; surviving wagons roll on
+   [2m[90m↓[39m[22m interception[2m > [22ma weak ambush is repelled and the host bleeds
+   [2m[90m↓[39m[22m interception[2m > [22mguards: own wagons, far hosts, empty hosts, finished runs
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m tests/caravans.test.ts[2m > [22minterception[2m > [22ma won ambush captures exactly the cargo on a 33.3% roll
+[31m[1mPrismaClientKnownRequestError[22m: 
+Invalid `prisma.user.findUniqueOrThrow()` invocation in
+E:\down\chrom\كنترول شفت ان\apps\server\tests\caravans.test.ts:38:32
+
+  35 const ctx = await registerUser(app, email);
+  36 const res = await app.inject({ method: "POST", url: "/api/players", headers: authed(ctx), payload: { displayName: name, classId } });
+  37 expect(res.statusCode).toBe(201);
+→ 38 const me = await prisma.user.findUniqueOrThrow(
+An operation failed because it depends on one or more records that were required but not found. No record was found for a query.[39m
+[90m [2m❯[22m ei.handleRequestError ../../node_modules/@prisma/client/src/runtime/RequestHandler.ts:[2m228:13[22m[39m
+[90m [2m❯[22m ei.handleAndLogRequestError ../../node_modules/@prisma/client/src/runtime/RequestHandler.ts:[2m174:12[22m[39m
+[90m [2m❯[22m ei.request ../../node_modules/@prisma/client/src/runtime/RequestHandler.ts:[2m143:12[22m[39m
+[90m [2m❯[22m a ../../node_modules/@prisma/client/src/runtime/getPrismaClient.ts:[2m833:24[22m[39m
+[36m [2m❯[22m setupRuler tests/caravans.test.ts:[2m38:14[22m[39m
+    [90m 36| [39m  const res = await app.inject({ method: "POST", url: "/api/players", …
+    [90m 37| [39m  [34mexpect[39m(res[33m.[39mstatusCode)[33m.[39m[34mtoBe[39m([34m201[39m)[33m;[39m
+    [90m 38| [39m  [35mconst[39m me [33m=[39m [35mawait[39m prisma[33m.[39muser[33m.[39m[34mfindUniqueOrThrow[39m({ where[33m:[39m { email } })[33m;[39m
+    [90m   | [39m             [31m^[39m
+    [90m 39| [39m  const player = await prisma.player.findUniqueOrThrow({ where: { user…
+    [90m 40| [39m  const capital = await prisma.tile.findFirstOrThrow({ where: { ownerP…
+[90m [2m❯[22m twoHosts tests/caravans.test.ts:[2m125:15[22m[39m
+[90m [2m❯[22m tests/caravans.test.ts:[2m144:22[22m[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[33m7 skipped[39m[90m (8)[39m
+[2m   Start at [22m 18:37:58
+[2m   Duration [22m 2.14s[2m (transform 565ms, setup 43ms, collect 1.09s, tests 696ms, environment 0ms, prepare 121ms)[22m
+

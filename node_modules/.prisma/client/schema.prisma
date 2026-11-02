@@ -1,0 +1,849 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum UserRole {
+  USER
+  ADMIN
+}
+
+// Phase 1: authentication.
+// Phase 2: Player, PlayerStats.
+model User {
+  id           String   @id @default(uuid()) @db.Uuid
+  email        String   @unique
+  passwordHash String
+  role         UserRole @default(USER)
+  createdAt    DateTime @default(now()) @db.Timestamptz
+  updatedAt    DateTime @updatedAt @db.Timestamptz
+
+  sessions     Session[]
+  resetTokens  PasswordResetToken[]
+  player       Player?
+  adminActions AdminAuditLog[]
+}
+
+model Session {
+  id        String   @id @default(uuid()) @db.Uuid
+  userId    String   @db.Uuid
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tokenHash String   @unique
+  expiresAt DateTime @db.Timestamptz
+  createdAt DateTime @default(now()) @db.Timestamptz
+  ip        String?
+  userAgent String?
+
+  @@index([userId])
+  @@index([expiresAt])
+}
+
+model PasswordResetToken {
+  id        String    @id @default(uuid()) @db.Uuid
+  userId    String    @db.Uuid
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  tokenHash String    @unique
+  expiresAt DateTime  @db.Timestamptz
+  usedAt    DateTime? @db.Timestamptz
+  createdAt DateTime  @default(now()) @db.Timestamptz
+
+  @@index([userId])
+  @@index([expiresAt])
+}
+
+// Phase 2 player identity, overhauled by Phase 16 (realm overhaul).
+// `classId` is kept as the column name for migration safety but now stores a
+// RULER ARCHETYPE id (see game/rulers/archetypes.ts). Legacy class values were
+// remapped by prisma/migrations/<phase_16>/migration.sql.
+// xp = XP inside the CURRENT level (see game/progression/xp.ts).
+model Player {
+  id               String        @id @default(uuid()) @db.Uuid
+  userId           String        @unique @db.Uuid
+  user             User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  displayName      String
+  displayNameLower String        @unique
+  classId          String
+  level            Int           @default(1)
+  xp               Int           @default(0)
+  // Phase 16: deterministic starting-region assignment (world seed derived).
+  startRegionIndex Int?
+  // Phase 13: the world this kingdom lives in. NULL = the legacy grid world
+  // (resolved to `main`, byte-identical behaviour for existing accounts).
+  worldId          String?       @db.Uuid
+  world            World?        @relation(fields: [worldId], references: [id], onDelete: SetNull)
+  spawnId          String?       @unique @db.Uuid
+  spawn            KingdomSpawn? @relation("PlayerSpawn", fields: [spawnId], references: [id], onDelete: SetNull)
+  spawnReservation KingdomSpawn? @relation("SpawnReservation")
+  createdAt        DateTime      @default(now()) @db.Timestamptz
+  updatedAt        DateTime      @updatedAt @db.Timestamptz
+
+  stats               PlayerStats?
+  resources           PlayerResource[]
+  levelRewards        LevelUpReward[]
+  events              GameEventLog[]
+  ownedTiles          Tile[]               @relation("TileOwner")
+  army                Army?
+  mercenaryContracts  MercenaryContract[]
+  attacksMade         Attack[]             @relation("AttackAttacker")
+  attacksReceived     Attack[]             @relation("AttackDefender")
+  questProgress       QuestProgress[]
+  achievements        PlayerAchievement[]
+  inventory           InventoryItem[]
+  listings            MarketListing[]      @relation("ListingSeller")
+  tradesProposed      Trade[]              @relation("TradeProposer")
+  tradesPartnered     Trade[]              @relation("TradePartner")
+  allianceMember      AllianceMember?
+  allianceInvites     AllianceInvite[]
+  bossDamage          BossContribution[]
+  chatMessages        ChatMessage[]
+  heroes              Hero[]
+  scoutMissions       ScoutMission[]
+  exploredTiles       ExploredTile[]
+  recipeUnlocks       RecipeUnlock[]
+  caravans            Caravan[]
+  craftingJobs        CraftingJob[]
+  // Phase 25: per-player region fog and the persisted frontier scout.
+  regionDiscoveries   RegionDiscovery[]
+  regionScout         RegionScout?
+  regionScoutMissions RegionScoutMission[]
+}
+
+// Phase 2: server-derived combat numbers. Never accepted from the client.
+model PlayerStats {
+  id        String   @id @default(uuid()) @db.Uuid
+  playerId  String   @unique @db.Uuid
+  player    Player   @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  attack    Int
+  defense   Int
+  vitality  Int
+  power     Int
+  updatedAt DateTime @updatedAt @db.Timestamptz
+
+  @@index([power])
+}
+
+// Phase 3: economy. NUMERIC(20,6) — never float (amendment 1).
+model PlayerResource {
+  id              String   @id @default(uuid()) @db.Uuid
+  playerId        String   @db.Uuid
+  player          Player   @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  type            String
+  amount          Decimal  @db.Decimal(20, 6)
+  lastCollectedAt DateTime @db.Timestamptz
+  updatedAt       DateTime @updatedAt @db.Timestamptz
+
+  @@unique([playerId, type])
+  @@index([playerId])
+}
+
+// Phase 3: audit/event log for debugging, anti-cheat, and reward traceability.
+model GameEventLog {
+  id        String   @id @default(uuid()) @db.Uuid
+  playerId  String?  @db.Uuid
+  player    Player?  @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  actorType String
+  eventType String
+  payload   Json
+  createdAt DateTime @default(now()) @db.Timestamptz
+
+  @@index([playerId, createdAt])
+}
+
+// Phase 3: idempotency guard for level-up gem rewards.
+// One row per (player, reached level). Retry-safe: existing rows are skipped,
+// so a retry after partial failure can never grant the same level twice.
+model LevelUpReward {
+  id        String   @id @default(uuid()) @db.Uuid
+  playerId  String   @db.Uuid
+  player    Player   @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  level     Int
+  createdAt DateTime @default(now()) @db.Timestamptz
+
+  @@unique([playerId, level])
+  @@index([playerId])
+}
+
+// Phase 4: world map. Tiles are generated once (seeded) and persist;
+// ownership changes in later phases. No claiming/building/combat here.
+model World {
+  id        String   @id @default(uuid()) @db.Uuid
+  name      String   @unique
+  size      Int
+  seed      String
+  // Phase 13: "grid" (legacy tile world) | "region" (Version B region world).
+  // Existing rows default to "grid"; nothing reads it until the new code paths do.
+  kind      String   @default("grid")
+  createdAt DateTime @default(now()) @db.Timestamptz
+
+  tiles               Tile[]
+  landmarks           Landmark[]
+  scoutMissions       ScoutMission[]
+  exploredTiles       ExploredTile[]
+  tradeCastles        TradeCastle[]
+  tileEdges           TileEdge[]
+  kingdomSpawns       KingdomSpawn[]
+  players             Player[]
+  attacks             Attack[]
+  // Phase 25: additive per-player region exploration state.
+  regionDiscoveries   RegionDiscovery[]
+  regionScouts        RegionScout[]
+  regionScoutMissions RegionScoutMission[]
+}
+
+model Tile {
+  id            String              @id @default(uuid()) @db.Uuid
+  worldId       String              @db.Uuid
+  world         World               @relation(fields: [worldId], references: [id], onDelete: Cascade)
+  x             Int
+  y             Int
+  terrain       String
+  // Phase 13: the map's own public region id ("region-N") in region worlds;
+  // NULL for every legacy grid tile (Postgres treats NULLs as distinct).
+  regionKey     String?
+  ownerPlayerId String?             @db.Uuid
+  owner         Player?             @relation("TileOwner", fields: [ownerPlayerId], references: [id], onDelete: SetNull)
+  isCapital     Boolean             @default(false)
+  createdAt     DateTime            @default(now()) @db.Timestamptz
+  buildings     TerritoryBuilding[]
+  edgesA        TileEdge[]          @relation("TileEdgeA")
+  edgesB        TileEdge[]          @relation("TileEdgeB")
+  spawnTile     KingdomSpawnTile?
+  castleSpawn   KingdomSpawn?
+
+  // @@unique provides the composite index for world-coordinate lookups
+  // (amendment 1: no redundant @@index on the same columns).
+  @@unique([worldId, x, y])
+  @@unique([worldId, regionKey])
+  @@index([ownerPlayerId])
+  @@index([worldId, isCapital])
+}
+
+// Phase 13: Version B region-world adjacency. One row per unique neighbour
+// pair (canonical a<b by region index); seeded from the map's own shared
+// boundary geometry and immutable after seeding. Grid worlds never write here.
+model TileEdge {
+  id      String @id @default(uuid()) @db.Uuid
+  worldId String @db.Uuid
+  world   World  @relation(fields: [worldId], references: [id], onDelete: Cascade)
+  aTileId String @db.Uuid
+  aTile   Tile   @relation("TileEdgeA", fields: [aTileId], references: [id], onDelete: Cascade)
+  bTileId String @db.Uuid
+  bTile   Tile   @relation("TileEdgeB", fields: [bTileId], references: [id], onDelete: Cascade)
+
+  @@unique([aTileId, bTileId])
+  @@index([bTileId])
+  @@index([worldId])
+}
+
+// Phase 13: the ten approved Version B starting areas (frozen geometry from
+// docs/qa/spawn-layout-proposal/spawn-layout.json, consumed verbatim by the
+// seed). A spawn is reserved exactly once by a conditional CAS at registration
+// (`reservedByPlayerId IS NULL`); the unique index is the backstop.
+model KingdomSpawn {
+  id                 String    @id @default(uuid()) @db.Uuid
+  worldId            String    @db.Uuid
+  world              World     @relation(fields: [worldId], references: [id], onDelete: Cascade)
+  spawnIndex         Int
+  name               String
+  centerX            Float
+  centerY            Float
+  radius             Float
+  castleTileId       String    @unique @db.Uuid
+  castleTile         Tile      @relation(fields: [castleTileId], references: [id], onDelete: Cascade)
+  reservedByPlayerId String?   @unique @db.Uuid
+  reservedBy         Player?   @relation("SpawnReservation", fields: [reservedByPlayerId], references: [id], onDelete: SetNull)
+  reservedAt         DateTime? @db.Timestamptz
+  createdAt          DateTime  @default(now()) @db.Timestamptz
+
+  tiles  KingdomSpawnTile[]
+  player Player?            @relation("PlayerSpawn")
+
+  @@unique([worldId, spawnIndex])
+}
+
+// Phase 13: the six frozen regions of each starting area. `tileId` is GLOBALLY
+// unique — the database-level no-overlap guarantee across spawns.
+model KingdomSpawnTile {
+  spawnId String       @db.Uuid
+  spawn   KingdomSpawn @relation(fields: [spawnId], references: [id], onDelete: Cascade)
+  tileId  String       @unique @db.Uuid
+  tile    Tile         @relation(fields: [tileId], references: [id], onDelete: Cascade)
+  ord     Int
+
+  @@id([spawnId, tileId])
+}
+
+// Phase 17: strategic locations (capitals, fortresses, strongholds, outposts,
+// resource sites). A landmark is an ANCHOR TILE plus a territory footprint.
+//
+// Deliberately stores NO owner: who holds a landmark is always read from the
+// anchor Tile.ownerPlayerId. Conquest therefore remains a single conditional
+// `Tile.updateMany({ where: { id, ownerPlayerId } })` — the same race-safe write
+// as before — so existing ownership, capitals and in-flight marches are
+// untouched. Existing data is safe: landmarks are seeded by a ledgered script,
+// and a world with no landmarks behaves exactly as it did in Phase 16.
+model Landmark {
+  id        String   @id @default(uuid()) @db.Uuid
+  worldId   String   @db.Uuid
+  world     World    @relation(fields: [worldId], references: [id], onDelete: Cascade)
+  x         Int
+  y         Int
+  kind      String
+  name      String
+  /**
+   * Territory footprint radius in tiles (Chebyshev) transferred on conquest.
+   */
+  radius    Int      @default(1)
+  createdAt DateTime @default(now()) @db.Timestamptz
+
+  @@unique([worldId, x, y])
+  @@index([worldId, kind])
+}
+
+// Phase 6: buildings live on tiles; owner derived from the tile.
+// Types are config enums (see game/buildings/config.ts), one row per (tile, type).
+model TerritoryBuilding {
+  id        String   @id @default(uuid()) @db.Uuid
+  tileId    String   @db.Uuid
+  tile      Tile     @relation(fields: [tileId], references: [id], onDelete: Cascade)
+  type      String
+  level     Int      @default(1)
+  createdAt DateTime @default(now()) @db.Timestamptz
+  updatedAt DateTime @updatedAt @db.Timestamptz
+
+  @@unique([tileId, type])
+  @@index([tileId])
+}
+
+// Phase 7: one army per player. Upkeep settled lazily from timestamps;
+// starvation tracked via starvingSince/lastDesertionAt (no background jobs).
+model Army {
+  id              String    @id @default(uuid()) @db.Uuid
+  playerId        String    @unique @db.Uuid
+  player          Player    @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  lastUpkeepAt    DateTime  @db.Timestamptz
+  starvingSince   DateTime? @db.Timestamptz
+  lastDesertionAt DateTime? @db.Timestamptz
+  // Phase 17: where the garrison is standing, so armies are visible on the map.
+  // Nullable only until backfilled (to the ruler's capital); a standing army is
+  // always on a tile its ruler owns. Resolution writes it conditionally, so a
+  // second in-flight march can never move the same garrison twice.
+  locationX       Int?
+  locationY       Int?
+  // Phase 19: commanding hero (must belong to the same player). Command
+  // bonuses and ability effects apply in battle resolution; heroes gain XP.
+  commanderHeroId String?   @db.Uuid
+  commander       Hero?     @relation("ArmyCommander", fields: [commanderHeroId], references: [id], onDelete: SetNull)
+  createdAt       DateTime  @default(now()) @db.Timestamptz
+  updatedAt       DateTime  @updatedAt @db.Timestamptz
+
+  units ArmyUnit[]
+}
+
+model ArmyUnit {
+  id                String    @id @default(uuid()) @db.Uuid
+  armyId            String    @db.Uuid
+  army              Army      @relation(fields: [armyId], references: [id], onDelete: Cascade)
+  type              String
+  count             Int       @default(0)
+  // Phase 16: mercenary units live in the same ledger but are keyed apart from
+  // player-raised units and expire with their contract.
+  isMercenary       Boolean   @default(false)
+  contractExpiresAt DateTime? @db.Timestamptz
+
+  @@unique([armyId, type, isMercenary])
+  @@index([armyId])
+}
+
+// Phase 16: gold-hired mercenaries. Contract foundation only — no missions.
+// Units are escrowed into ArmyUnit(isMercenary=true); expiry sweeps them.
+model MercenaryContract {
+  id          String    @id @default(uuid()) @db.Uuid
+  playerId    String    @db.Uuid
+  player      Player    @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  unitType    String
+  count       Int
+  hireCost    Int
+  hiredAt     DateTime  @db.Timestamptz
+  expiresAt   DateTime  @db.Timestamptz
+  disbandedAt DateTime? @db.Timestamptz
+  status      String    @default("ACTIVE")
+  createdAt   DateTime  @default(now()) @db.Timestamptz
+
+  @@index([playerId, status])
+  @@index([status, expiresAt])
+}
+
+// Phase 16: idempotency ledger for one-off data migrations (world expansion,
+// archetype remap). A script re-run is a no-op once its name is recorded.
+model DataMigration {
+  name      String   @id
+  appliedAt DateTime @default(now()) @db.Timestamptz
+  details   Json     @default("{}")
+}
+
+// Phase 14: admin audit trail. Every admin action logged with actor + payload.
+model AdminAuditLog {
+  id          String   @id @default(uuid()) @db.Uuid
+  adminUserId String   @db.Uuid
+  admin       User     @relation(fields: [adminUserId], references: [id], onDelete: Cascade)
+  action      String
+  target      String?
+  payload     Json     @default("{}")
+  createdAt   DateTime @default(now()) @db.Timestamptz
+
+  @@index([adminUserId, createdAt])
+}
+
+// Phase 13: events, world boss, chat. Boss kill rewards distribute once via a
+// conditional ACTIVE->SLAIN claim inside the killing transaction.
+model WorldEvent {
+  id        String   @id @default(uuid()) @db.Uuid
+  kind      String
+  name      String
+  startsAt  DateTime @db.Timestamptz
+  endsAt    DateTime @db.Timestamptz
+  payload   Json     @default("{}")
+  createdAt DateTime @default(now()) @db.Timestamptz
+
+  bosses WorldBoss[]
+
+  @@index([startsAt, endsAt])
+}
+
+model WorldBoss {
+  id        String     @id @default(uuid()) @db.Uuid
+  eventId   String     @unique @db.Uuid
+  event     WorldEvent @relation(fields: [eventId], references: [id], onDelete: Cascade)
+  name      String
+  hp        Int
+  maxHp     Int
+  status    String     @default("ACTIVE")
+  // Phase 21: persistent lairs. WORLD bosses roam the difficulty gradient;
+  // BLACKSMITH bosses hold recipe unlocks. Nulls = legacy global event boss.
+  kind      String     @default("WORLD")
+  worldId   String?    @db.Uuid
+  x         Int?
+  y         Int?
+  powerMult Float      @default(1)
+  recipeId  String?
+  createdAt DateTime   @default(now()) @db.Timestamptz
+  updatedAt DateTime   @updatedAt @db.Timestamptz
+
+  contributions BossContribution[]
+}
+
+model BossContribution {
+  id        String    @id @default(uuid()) @db.Uuid
+  bossId    String    @db.Uuid
+  boss      WorldBoss @relation(fields: [bossId], references: [id], onDelete: Cascade)
+  playerId  String    @db.Uuid
+  player    Player    @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  damage    Int       @default(0)
+  createdAt DateTime  @default(now()) @db.Timestamptz
+  updatedAt DateTime  @updatedAt @db.Timestamptz
+
+  @@unique([bossId, playerId])
+  @@index([bossId])
+}
+
+model ChatMessage {
+  id         String    @id @default(uuid()) @db.Uuid
+  channel    String
+  allianceId String?   @db.Uuid
+  alliance   Alliance? @relation(fields: [allianceId], references: [id], onDelete: Cascade)
+  playerId   String    @db.Uuid
+  player     Player    @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  body       String
+  createdAt  DateTime  @default(now()) @db.Timestamptz
+
+  @@index([channel, createdAt])
+}
+
+// Phase 12: alliances. One alliance per player (unique member row).
+// Invites are explicit rows; leadership transfer required before leaving.
+model Alliance {
+  id             String   @id @default(uuid()) @db.Uuid
+  name           String   @unique
+  tag            String   @unique
+  leaderPlayerId String   @db.Uuid
+  createdAt      DateTime @default(now()) @db.Timestamptz
+
+  members AllianceMember[]
+  invites AllianceInvite[]
+  chat    ChatMessage[]
+}
+
+model AllianceMember {
+  id         String   @id @default(uuid()) @db.Uuid
+  allianceId String   @db.Uuid
+  alliance   Alliance @relation(fields: [allianceId], references: [id], onDelete: Cascade)
+  playerId   String   @unique @db.Uuid
+  player     Player   @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  role       String   @default("MEMBER")
+  joinedAt   DateTime @default(now()) @db.Timestamptz
+
+  @@index([allianceId])
+}
+
+model AllianceInvite {
+  id         String   @id @default(uuid()) @db.Uuid
+  allianceId String   @db.Uuid
+  alliance   Alliance @relation(fields: [allianceId], references: [id], onDelete: Cascade)
+  playerId   String   @db.Uuid
+  player     Player   @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  status     String   @default("PENDING")
+  createdAt  DateTime @default(now()) @db.Timestamptz
+
+  @@unique([allianceId, playerId])
+  @@index([playerId, status])
+}
+
+// Phase 18: heroes. Every player owns exactly one permanent starting hero
+// (created inside the signup transaction, nation-templated); additional heroes
+// come from scouting, battles, encounters and boss rewards. `heroKey` makes
+// creation idempotent: the starter key is unique per player, so retries and
+// backfills can never duplicate it.
+model Hero {
+  id              String          @id @default(uuid()) @db.Uuid
+  playerId        String          @db.Uuid
+  player          Player          @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  heroKey         String
+  name            String
+  title           String?
+  nationId        String
+  rarity          String          @default("common")
+  level           Int             @default(1)
+  xp              Int             @default(0)
+  attack          Int
+  defense         Int
+  vitality        Int
+  abilities       Json            @default("[]")
+  isStarter       Boolean         @default(false)
+  status          String          @default("ACTIVE")
+  createdAt       DateTime        @default(now()) @db.Timestamptz
+  gear            InventoryItem[] @relation("HeroGear")
+  commandedArmies Army[]          @relation("ArmyCommander")
+
+  @@unique([playerId, heroKey])
+  @@index([playerId])
+}
+
+// Phase 20: scouting and exploration. Missions resolve server-side on a sweep;
+// discoveries persist; explored tiles drive each ruler's personal fog of war.
+model ScoutMission {
+  id         String    @id @default(uuid()) @db.Uuid
+  playerId   String    @db.Uuid
+  player     Player    @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  worldId    String    @db.Uuid
+  world      World     @relation(fields: [worldId], references: [id], onDelete: Cascade)
+  fromX      Int
+  fromY      Int
+  toX        Int
+  toY        Int
+  status     String    @default("SCOUTING")
+  departsAt  DateTime  @db.Timestamptz
+  arrivesAt  DateTime  @db.Timestamptz
+  resolvedAt DateTime? @db.Timestamptz
+  result     Json?
+  createdAt  DateTime  @default(now()) @db.Timestamptz
+
+  @@index([status, arrivesAt])
+  @@index([playerId])
+}
+
+model ExploredTile {
+  playerId   String   @db.Uuid
+  player     Player   @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  worldId    String   @db.Uuid
+  world      World    @relation(fields: [worldId], references: [id], onDelete: Cascade)
+  x          Int
+  y          Int
+  exploredAt DateTime @default(now()) @db.Timestamptz
+
+  @@unique([playerId, worldId, x, y])
+  @@index([playerId, worldId])
+}
+
+// Phase 25: per-player fog of war for the Version B region world. A row means
+// this ruler has server-confirmed knowledge of this region; absence means the
+// region is hidden (geometry only, no owner/buildings/units). The existing
+// grid `ExploredTile` above is deliberately untouched and unrelated.
+model RegionDiscovery {
+  playerId     String   @db.Uuid
+  player       Player   @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  worldId      String   @db.Uuid
+  world        World    @relation(fields: [worldId], references: [id], onDelete: Cascade)
+  regionKey    String
+  discoveredAt DateTime @default(now()) @db.Timestamptz
+
+  @@id([playerId, worldId, regionKey])
+  @@index([playerId, worldId])
+}
+
+// Phase 25: the one persisted mounted scout a ruler owns. `regionKey` is its
+// current (or last returned) position; mission rows carry the authoritative
+// route/timestamps while it is away. Scout HQ itself is a real
+// `TerritoryBuilding(type="scout_hq")` on an owned region.
+model RegionScout {
+  id        String   @id @default(uuid()) @db.Uuid
+  playerId  String   @unique @db.Uuid
+  player    Player   @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  worldId   String   @db.Uuid
+  world     World    @relation(fields: [worldId], references: [id], onDelete: Cascade)
+  regionKey String
+  status    String   @default("IDLE") // IDLE | MOVING | DISCOVERING
+  createdAt DateTime @default(now()) @db.Timestamptz
+  updatedAt DateTime @updatedAt @db.Timestamptz
+
+  missions RegionScoutMission[]
+}
+
+// Phase 25: a region-aware frontier scouting mission. The route is an ordered
+// list of server-owned region ids (origin inclusive, target last) through
+// already-discovered regions plus the single undiscovered frontier target.
+// Status: MOVING (10s per edge) -> DISCOVERING (5s) -> COMPLETE | CANCELLED.
+// Completion inserts the RegionDiscovery row idempotently in one transaction.
+model RegionScoutMission {
+  id              String      @id @default(uuid()) @db.Uuid
+  playerId        String      @db.Uuid
+  player          Player      @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  worldId         String      @db.Uuid
+  world           World       @relation(fields: [worldId], references: [id], onDelete: Cascade)
+  scoutId         String      @db.Uuid
+  scout           RegionScout @relation(fields: [scoutId], references: [id], onDelete: Cascade)
+  originRegionKey String
+  targetRegionKey String
+  route           Json
+  routeIndex      Int         @default(0)
+  // Phase 28.1: fraction (0..1) of `route` already covered when the mission
+  // begins. 0 for every fresh mission; a recall sets it so the returning scout
+  // starts exactly at its current interpolated position (no teleport).
+  startFraction   Float       @default(0)
+  status          String      @default("MOVING")
+  departsAt       DateTime    @db.Timestamptz
+  arrivesAt       DateTime    @db.Timestamptz
+  discoveryEndsAt DateTime    @db.Timestamptz
+  completedAt     DateTime?   @db.Timestamptz
+  cancelledAt     DateTime?   @db.Timestamptz
+  createdAt       DateTime    @default(now()) @db.Timestamptz
+  updatedAt       DateTime    @updatedAt @db.Timestamptz
+
+  @@index([status, discoveryEndsAt])
+  @@index([playerId, status])
+  @@index([scoutId])
+}
+
+// Phase 21: persistent recipe unlocks. A Blacksmith Boss kill grants every
+// contributor the smith's recipe; crafting a locked recipe without it fails.
+model RecipeUnlock {
+  playerId   String   @db.Uuid
+  player     Player   @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  recipeId   String
+  source     String
+  unlockedAt DateTime @default(now()) @db.Timestamptz
+
+  @@unique([playerId, recipeId])
+  @@index([playerId])
+}
+
+model InventoryItem {
+  id             String   @id @default(uuid()) @db.Uuid
+  playerId       String   @db.Uuid
+  player         Player   @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  itemId         String
+  equipped       Boolean  @default(false)
+  locked         Boolean  @default(false)
+  // Phase 19: which hero wears this item (null = the ruler themself). A row is
+  // a unique physical item, so it can never be worn twice at once.
+  equippedHeroId String?  @db.Uuid
+  equippedHero   Hero?    @relation("HeroGear", fields: [equippedHeroId], references: [id], onDelete: SetNull)
+  createdAt      DateTime @default(now()) @db.Timestamptz
+
+  @@index([playerId])
+  @@index([playerId, equipped])
+  @@index([equippedHeroId])
+}
+
+// Phase 23: exactly five protected neutral trade castles. A separate entity
+// from landmarks (never conquerable, never ownable): the anchor tile stays
+// wilderness and conquest/attack validation rejects castle tiles explicitly.
+model TradeCastle {
+  id        String   @id @default(uuid()) @db.Uuid
+  worldId   String   @db.Uuid
+  world     World    @relation(fields: [worldId], references: [id], onDelete: Cascade)
+  x         Int
+  y         Int
+  name      String
+  createdAt DateTime @default(now()) @db.Timestamptz
+  trades    Trade[]
+
+  @@unique([worldId, x, y])
+}
+
+model Caravan {
+  id            String    @id @default(uuid()) @db.Uuid
+  ownerId       String    @db.Uuid
+  owner         Player    @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+  kind          String    @default("TRADE")
+  status        String    @default("PREPARING")
+  fromX         Int
+  fromY         Int
+  toX           Int
+  toY           Int
+  route         Json?
+  routeCost     Float     @default(0)
+  departsAt     DateTime  @db.Timestamptz
+  arrivesAt     DateTime  @db.Timestamptz
+  cargoGold     Int       @default(0)
+  cargoResource Json      @default("{}")
+  cargoItems    Json      @default("[]")
+  escortPower   Int       @default(0)
+  escortedBy    String?
+  missionType   String?
+  missionId     String?
+  returnOfId    String?
+  resolvedAt    DateTime? @db.Timestamptz
+  result        Json?
+  createdAt     DateTime  @default(now()) @db.Timestamptz
+
+  @@index([status, arrivesAt])
+  @@index([ownerId])
+}
+
+// Phase 22: crafting jobs bound to caravan deliveries. Materials ride a
+// caravan to the smith; the job starts only when the delivery lands, runs for
+// the recipe duration, and pays out exactly once on collection.
+model CraftingJob {
+  id           String    @id @default(uuid()) @db.Uuid
+  playerId     String    @db.Uuid
+  player       Player    @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  recipeId     String
+  blacksmithId String?
+  status       String    @default("AWAITING_DELIVERY")
+  materials    Json      @default("{}")
+  caravanId    String?
+  completesAt  DateTime? @db.Timestamptz
+  collectedAt  DateTime? @db.Timestamptz
+  createdAt    DateTime  @default(now()) @db.Timestamptz
+
+  @@index([playerId, status])
+  @@index([status, completesAt])
+}
+
+model MarketListing {
+  id              String   @id @default(uuid()) @db.Uuid
+  sellerId        String   @db.Uuid
+  seller          Player   @relation("ListingSeller", fields: [sellerId], references: [id], onDelete: Cascade)
+  inventoryItemId String   @unique
+  itemId          String
+  priceGold       Int
+  status          String   @default("ACTIVE")
+  createdAt       DateTime @default(now()) @db.Timestamptz
+  updatedAt       DateTime @updatedAt @db.Timestamptz
+
+  @@index([status, createdAt])
+  @@index([sellerId])
+}
+
+model Trade {
+  id                String       @id @default(uuid()) @db.Uuid
+  proposerId        String       @db.Uuid
+  proposer          Player       @relation("TradeProposer", fields: [proposerId], references: [id], onDelete: Cascade)
+  partnerId         String       @db.Uuid
+  partner           Player       @relation("TradePartner", fields: [partnerId], references: [id], onDelete: Cascade)
+  offerItems        Json         @default("[]")
+  offerGold         Int          @default(0)
+  requestItems      Json         @default("[]")
+  requestGold       Int          @default(0)
+  status            String       @default("PROPOSED")
+  // Phase 24: caravan settlement. Both sides wagon their contributions to a
+  // protected trade castle; settlement is atomic after both deliveries land
+  // and both rulers confirm the delivered goods.
+  castleId          String?
+  castle            TradeCastle? @relation(fields: [castleId], references: [id], onDelete: SetNull)
+  offerResources    Json         @default("{}")
+  requestResources  Json         @default("{}")
+  proposerConfirm   Boolean      @default(false)
+  partnerConfirm    Boolean      @default(false)
+  proposerCaravanId String?
+  partnerCaravanId  String?
+  expiresAt         DateTime?    @db.Timestamptz
+  settledAt         DateTime?    @db.Timestamptz
+  createdAt         DateTime     @default(now()) @db.Timestamptz
+  updatedAt         DateTime     @updatedAt @db.Timestamptz
+
+  @@index([proposerId, status])
+  @@index([partnerId, status])
+}
+
+// Phase 9: quest progress (tutorial one-time + daily date-keyed) and achievements.
+// dateKey "" = one-time tutorial; "YYYY-MM-DD" = daily instance.
+model QuestProgress {
+  id        String    @id @default(uuid()) @db.Uuid
+  playerId  String    @db.Uuid
+  player    Player    @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  questId   String
+  dateKey   String    @default("")
+  progress  Int       @default(0)
+  claimedAt DateTime? @db.Timestamptz
+  createdAt DateTime  @default(now()) @db.Timestamptz
+  updatedAt DateTime  @updatedAt @db.Timestamptz
+
+  @@unique([playerId, questId, dateKey])
+  @@index([playerId])
+}
+
+model PlayerAchievement {
+  id            String   @id @default(uuid()) @db.Uuid
+  playerId      String   @db.Uuid
+  player        Player   @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  achievementId String
+  unlockedAt    DateTime @default(now()) @db.Timestamptz
+
+  @@unique([playerId, achievementId])
+  @@index([playerId])
+}
+
+// Phase 8 attacks, overhauled by Phase 16 into route-aware MARCHES.
+// Units escrowed in `units` at launch; survivors return on resolution.
+// `path` is the server-computed route (persists across restarts); `arrivesAt`
+// is derived from the route cost and the slowest unit speed. Resolution is
+// claimed conditionally (MARCHING -> RESOLVING) so it happens exactly once.
+model Attack {
+  id               String    @id @default(uuid()) @db.Uuid
+  attackerPlayerId String    @db.Uuid
+  attacker         Player    @relation("AttackAttacker", fields: [attackerPlayerId], references: [id], onDelete: Cascade)
+  defenderPlayerId String?   @db.Uuid
+  defender         Player?   @relation("AttackDefender", fields: [defenderPlayerId], references: [id], onDelete: SetNull)
+  fromX            Int
+  fromY            Int
+  toX              Int
+  toY              Int
+  // Phase 13: the world this march belongs to. NULL on legacy rows (migration
+  // backfills them to `main`); new marches always set it.
+  worldId          String?   @db.Uuid
+  world            World?    @relation(fields: [worldId], references: [id], onDelete: SetNull)
+  units            Json
+  powerMult        Float
+  // Phase 16 march extensions.
+  kind             String    @default("ATTACK")
+  path             Json?
+  speed            Float     @default(1)
+  distanceTiles    Int       @default(0)
+  routeCost        Float     @default(0)
+  status           String    @default("MARCHING")
+  departsAt        DateTime  @db.Timestamptz
+  arrivesAt        DateTime  @db.Timestamptz
+  resolvedAt       DateTime? @db.Timestamptz
+  result           Json?
+  createdAt        DateTime  @default(now()) @db.Timestamptz
+
+  @@index([status, arrivesAt])
+  @@index([attackerPlayerId])
+  @@index([defenderPlayerId])
+}

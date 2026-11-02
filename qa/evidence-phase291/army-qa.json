@@ -1,0 +1,1004 @@
+{
+  "startedAt": "2026-10-29T01:39:51.414Z",
+  "steps": [
+    {
+      "at": "2026-10-29T01:39:54.788Z",
+      "step": "0-start",
+      "data": {
+        "marker": {
+          "rect": {
+            "x": 638.76,
+            "y": 717.63,
+            "w": 24.42,
+            "h": 33.86,
+            "cx": 650.97,
+            "cy": 734.56
+          },
+          "world": {
+            "x": 1443.978817142254,
+            "y": 2683.0068957662957
+          },
+          "attrs": {
+            "data-testid": "stationary-army",
+            "data-army-id": "87fdf6cb-4ac3-4ddb-bddb-45c3711e105a",
+            "data-owner-id": "90c35ec0-552b-4a90-a2ad-52e7a3425624",
+            "data-region-key": "region-4003",
+            "data-mine": "1",
+            "data-strength": "5",
+            "data-tier": "1",
+            "data-tier-label": "Band",
+            "data-soldiers": "4",
+            "data-selected": "0",
+            "data-hit-radius-px": "24"
+          }
+        },
+        "map": {
+          "zoom": 1.056675749318801,
+          "fitZoom": 1.056675749318801,
+          "viewBox": "-569.7316421895862 -690 5017.463284379172 3670",
+          "pan": {
+            "x": 1939,
+            "y": 1145
+          },
+          "selectedUnit": null,
+          "marches": 0,
+          "armies": 1,
+          "scale": 0.20408719346049045
+        }
+      }
+    },
+    {
+      "at": "2026-10-29T01:39:54.805Z",
+      "step": "0-attacks",
+      "data": {
+        "total": 2,
+        "moveRowsBefore": 2
+      }
+    },
+    {
+      "at": "2026-10-29T01:39:55.406Z",
+      "step": "0-panel",
+      "data": "Stationed\nBand · tier 1\n\nYour host\n\nid 87fdf6cb-4ac3-4ddb-bddb-45c3711e105a\n\nPosition: region-4003\n\nDestination: none (standing)\n\nStatus: OK\n\nTroops: 5 · band · 10 atk / 15 def\n\nCapital: region-4662\n\nmilitia: 5\nReturn to Kingdom\n\nReturn uses a real MOVE march: the server derives your capital and the route, and the whole garrison rides home over time."
+    },
+    {
+      "at": "2026-10-29T01:39:59.686Z",
+      "step": "1-zoom",
+      "data": {
+        "map": {
+          "zoom": 40,
+          "fitZoom": 1.056675749318801,
+          "viewBox": "1377.6934479044976 2575.7457660344003 132.54579439252336 96.95",
+          "pan": {
+            "x": 1443.9663451007593,
+            "y": 2624.2207660344
+          },
+          "selectedUnit": "stationary:87fdf6cb-4ac3-4ddb-bddb-45c3711e105a",
+          "marches": 0,
+          "armies": 1,
+          "scale": 7.725632012137781
+        },
+        "stationary": {
+          "rect": {
+            "x": -446.75,
+            "y": 408.65,
+            "w": 39,
+            "h": 43.5,
+            "cx": -427.25,
+            "cy": 430.4
+          },
+          "world": {
+            "x": 1291.3251455801712,
+            "y": 2625.7617689305143
+          },
+          "attrs": {
+            "data-testid": "stationary-army",
+            "data-army-id": "87fdf6cb-4ac3-4ddb-bddb-45c3711e105a",
+            "data-owner-id": "90c35ec0-552b-4a90-a2ad-52e7a3425624",
+            "data-region-key": "region-4003",
+            "data-mine": "1",
+            "data-strength": "5",
+            "data-tier": "1",
+            "data-tier-label": "Band",
+            "data-soldiers": "4",
+            "data-selected": "1",
+            "data-hit-radius-px": "24"
+          }
+        }
+      }
+    },
+    {
+      "at": "2026-10-29T01:40:01.340Z",
+      "step": "2-launch-samples",
+      "data": {
+        "appearedMs": 272,
+        "first": {
+          "t": 276,
+          "rect": {
+            "x": -451.17,
+            "y": 412.82,
+            "w": 33.07,
+            "h": 35.9,
+            "cx": -434.63,
+            "cy": 430.77
+          },
+          "world": {
+            "x": 1290.024127703898,
+            "y": 2625.4902146789436
+          },
+          "attrs": {
+            "data-testid": "moving-army",
+            "data-march-id": "80206096-3eba-4ed0-ac68-e38282636ed5",
+            "data-outgoing": "1",
+            "data-kind": "MOVE",
+            "data-region-key": "region-4662",
+            "data-tier": "1",
+            "data-tier-label": "Band",
+            "data-soldiers": "4",
+            "data-marching": "1",
+            "data-heading": "2.080",
+            "data-formation-width": "28.3",
+            "data-formation-height": "38.1",
+            "data-selected": "0",
+            "data-hit-radius-px": "26"
+          }
+        },
+        "last": {
+          "t": 1483,
+          "rect": {
+            "x": -478.45,
+            "y": 412.24,
+            "w": 28.21,
+            "h": 36.13,
+            "cx": -464.35,
+            "cy": 430.31
+          },
+          "world": {
+            "x": 1286.4931893809166,
+            "y": 2625.4448957754994
+          },
+          "attrs": {
+            "data-testid": "moving-army",
+            "data-march-id": "80206096-3eba-4ed0-ac68-e38282636ed5",
+            "data-outgoing": "1",
+            "data-kind": "MOVE",
+            "data-region-key": "region-4662",
+            "data-tier": "1",
+            "data-tier-label": "Band",
+            "data-soldiers": "4",
+            "data-marching": "1",
+            "data-heading": "2.080",
+            "data-formation-width": "28.3",
+            "data-formation-height": "38.1",
+            "data-selected": "0",
+            "data-hit-radius-px": "26"
+          }
+        },
+        "maxStep": 4.579617887990235,
+        "dStart": 7.389269246684677,
+        "dEnd": 37.100109164259905,
+        "sampleCount": 22
+      }
+    },
+    {
+      "at": "2026-10-29T01:40:01.471Z",
+      "step": "2-network",
+      "data": [
+        {
+          "url": "/api/attacks/return",
+          "method": "POST",
+          "body": "{\"armyId\":\"87fdf6cb-4ac3-4ddb-bddb-45c3711e105a\"}",
+          "at": 1793237999857,
+          "status": 200,
+          "json": {
+            "success": true,
+            "data": {
+              "armyId": "87fdf6cb-4ac3-4ddb-bddb-45c3711e105a",
+              "status": "LAUNCHED",
+              "attackId": "80206096-3eba-4ed0-ac68-e38282636ed5",
+              "fromRegion": "region-4003",
+              "toRegion": "region-4662",
+              "path": [
+                "region-4003",
+                "region-4662"
+              ],
+              "departsAt": "2026-10-29T01:39:59.862Z",
+              "arrivesAt": "2026-10-29T01:40:29.862Z"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-10-29T01:40:01.484Z",
+      "step": "2-march-row",
+      "data": {
+        "id": "80206096-3eba-4ed0-ac68-e38282636ed5",
+        "outgoing": true,
+        "kind": "MOVE",
+        "attacker": "QaBrowser291",
+        "defender": null,
+        "attackerPlayerId": "90c35ec0-552b-4a90-a2ad-52e7a3425624",
+        "defenderPlayerId": null,
+        "fromX": 104003,
+        "fromY": 0,
+        "toX": 104662,
+        "toY": 0,
+        "units": {},
+        "path": [
+          "region-4003",
+          "region-4662"
+        ],
+        "distanceTiles": 1,
+        "speed": 0.9,
+        "status": "MARCHING",
+        "departsAt": "2026-10-29T01:39:59.862Z",
+        "arrivesAt": "2026-10-29T01:40:29.862Z",
+        "resolvedAt": null,
+        "result": null,
+        "fromRegion": "region-4003",
+        "toRegion": "region-4662"
+      }
+    },
+    {
+      "at": "2026-10-29T01:40:02.286Z",
+      "step": "3-pan",
+      "data": {
+        "beforePan": {
+          "rect": {
+            "x": -479.21,
+            "y": 413.61,
+            "w": 28.7,
+            "h": 36.12,
+            "cx": -464.86,
+            "cy": 431.67
+          },
+          "world": {
+            "x": 1286.3948429626005,
+            "y": 2625.621146363243
+          },
+          "attrs": {
+            "data-testid": "moving-army",
+            "data-march-id": "80206096-3eba-4ed0-ac68-e38282636ed5",
+            "data-outgoing": "1",
+            "data-kind": "MOVE",
+            "data-region-key": "region-4662",
+            "data-tier": "1",
+            "data-tier-label": "Band",
+            "data-soldiers": "4",
+            "data-marching": "1",
+            "data-heading": "2.080",
+            "data-formation-width": "28.3",
+            "data-formation-height": "38.1",
+            "data-selected": "0",
+            "data-hit-radius-px": "26"
+          }
+        },
+        "afterPan": {
+          "rect": {
+            "x": -582.31,
+            "y": 349.19,
+            "w": 28.7,
+            "h": 36.1,
+            "cx": -567.96,
+            "cy": 367.24
+          },
+          "world": {
+            "x": 1285.9930978437787,
+            "y": 2626.3411300141765
+          },
+          "attrs": {
+            "data-testid": "moving-army",
+            "data-march-id": "80206096-3eba-4ed0-ac68-e38282636ed5",
+            "data-outgoing": "1",
+            "data-kind": "MOVE",
+            "data-region-key": "region-4662",
+            "data-tier": "1",
+            "data-tier-label": "Band",
+            "data-soldiers": "4",
+            "data-marching": "1",
+            "data-heading": "2.080",
+            "data-formation-width": "28.3",
+            "data-formation-height": "38.1",
+            "data-selected": "0",
+            "data-hit-radius-px": "26"
+          }
+        },
+        "vbBefore": "1377.6934479044976 2575.7457660344003 132.54579439252336 96.95",
+        "vbAfter": "1390.6373731381425 2584.8065136979517 132.54579439252336 96.95"
+      }
+    },
+    {
+      "at": "2026-10-29T01:40:03.189Z",
+      "step": "4-resize",
+      "data": {
+        "afterResize": {
+          "rect": {
+            "x": -585.64,
+            "y": 396.46,
+            "w": 30.08,
+            "h": 36.44,
+            "cx": -570.6,
+            "cy": 414.68
+          },
+          "world": {
+            "x": 1285.5505389613559,
+            "y": 2627.134257659023
+          },
+          "attrs": {
+            "data-testid": "moving-army",
+            "data-march-id": "80206096-3eba-4ed0-ac68-e38282636ed5",
+            "data-outgoing": "1",
+            "data-kind": "MOVE",
+            "data-region-key": "region-4662",
+            "data-tier": "1",
+            "data-tier-label": "Band",
+            "data-soldiers": "4",
+            "data-marching": "1",
+            "data-heading": "2.080",
+            "data-formation-width": "28.3",
+            "data-formation-height": "38.1",
+            "data-selected": "0",
+            "data-hit-radius-px": "26"
+          }
+        },
+        "map": {
+          "zoom": 40,
+          "fitZoom": 1.056675749318801,
+          "viewBox": "1378.7988959268214 2584.8065136979517 156.2227488151659 96.95",
+          "pan": {
+            "x": 1456.9102703344042,
+            "y": 2633.2815136979516
+          },
+          "selectedUnit": "stationary:87fdf6cb-4ac3-4ddb-bddb-45c3711e105a",
+          "marches": 1,
+          "armies": 0,
+          "scale": 8.70551858243563
+        }
+      }
+    },
+    {
+      "at": "2026-10-29T01:40:06.379Z",
+      "step": "5-reload",
+      "data": {
+        "afterReload": {
+          "rect": {
+            "x": 755.5,
+            "y": 792.05,
+            "w": 28.57,
+            "h": 35.86,
+            "cx": 769.78,
+            "cy": 809.98
+          },
+          "world": {
+            "x": 1283.9937151594102,
+            "y": 2629.9243044630066
+          },
+          "attrs": {
+            "data-testid": "moving-army",
+            "data-march-id": "80206096-3eba-4ed0-ac68-e38282636ed5",
+            "data-outgoing": "1",
+            "data-kind": "MOVE",
+            "data-region-key": "region-4662",
+            "data-tier": "1",
+            "data-tier-label": "Band",
+            "data-soldiers": "4",
+            "data-marching": "1",
+            "data-heading": "2.080",
+            "data-formation-width": "28.3",
+            "data-formation-height": "38.1",
+            "data-selected": "0",
+            "data-hit-radius-px": "26"
+          }
+        },
+        "reloadActive": {
+          "id": "80206096-3eba-4ed0-ac68-e38282636ed5",
+          "outgoing": true,
+          "kind": "MOVE",
+          "attacker": "QaBrowser291",
+          "defender": null,
+          "attackerPlayerId": "90c35ec0-552b-4a90-a2ad-52e7a3425624",
+          "defenderPlayerId": null,
+          "fromX": 104003,
+          "fromY": 0,
+          "toX": 104662,
+          "toY": 0,
+          "units": {},
+          "path": [
+            "region-4003",
+            "region-4662"
+          ],
+          "distanceTiles": 1,
+          "speed": 0.9,
+          "status": "MARCHING",
+          "departsAt": "2026-10-29T01:39:59.862Z",
+          "arrivesAt": "2026-10-29T01:40:29.862Z",
+          "resolvedAt": null,
+          "result": null,
+          "fromRegion": "region-4003",
+          "toRegion": "region-4662"
+        }
+      }
+    },
+    {
+      "at": "2026-10-29T01:40:30.237Z",
+      "step": "6-arrival-approach",
+      "data": {
+        "preArrival": [
+          {
+            "t": -898,
+            "rect": {
+              "x": 751.31,
+              "y": 796.27,
+              "w": 31.46,
+              "h": 36.21,
+              "cx": 767.04,
+              "cy": 814.38
+            }
+          },
+          {
+            "t": -837,
+            "rect": {
+              "x": 751.46,
+              "y": 796.04,
+              "w": 30.19,
+              "h": 36.46,
+              "cx": 766.55,
+              "cy": 814.27
+            }
+          },
+          {
+            "t": -776,
+            "rect": {
+              "x": 752.14,
+              "y": 796.09,
+              "w": 29.23,
+              "h": 36.43,
+              "cx": 766.76,
+              "cy": 814.3
+            }
+          },
+          {
+            "t": -711,
+            "rect": {
+              "x": 752.92,
+              "y": 796.42,
+              "w": 28.2,
+              "h": 36.11,
+              "cx": 767.02,
+              "cy": 814.47
+            }
+          },
+          {
+            "t": -649,
+            "rect": {
+              "x": 753.78,
+              "y": 796.99,
+              "w": 28.16,
+              "h": 35.87,
+              "cx": 767.87,
+              "cy": 814.93
+            }
+          },
+          {
+            "t": -587,
+            "rect": {
+              "x": 756.84,
+              "y": 798.66,
+              "w": 28.3,
+              "h": 35.36,
+              "cx": 770.99,
+              "cy": 816.34
+            }
+          },
+          {
+            "t": -526,
+            "rect": {
+              "x": 759.9,
+              "y": 799.27,
+              "w": 28.6,
+              "h": 35.91,
+              "cx": 774.19,
+              "cy": 817.23
+            }
+          },
+          {
+            "t": -462,
+            "rect": {
+              "x": 762.9,
+              "y": 800.01,
+              "w": 28.76,
+              "h": 36.31,
+              "cx": 777.29,
+              "cy": 818.17
+            }
+          },
+          {
+            "t": -400,
+            "rect": {
+              "x": 765.96,
+              "y": 801.02,
+              "w": 30.93,
+              "h": 36.47,
+              "cx": 781.42,
+              "cy": 819.26
+            }
+          },
+          {
+            "t": -339,
+            "rect": {
+              "x": 769.02,
+              "y": 802.33,
+              "w": 32.48,
+              "h": 36.33,
+              "cx": 785.25,
+              "cy": 820.49
+            }
+          },
+          {
+            "t": -274,
+            "rect": {
+              "x": 772.02,
+              "y": 803.86,
+              "w": 33.07,
+              "h": 35.93,
+              "cx": 788.56,
+              "cy": 821.83
+            }
+          },
+          {
+            "t": -208,
+            "rect": {
+              "x": 774.55,
+              "y": 805.58,
+              "w": 33.28,
+              "h": 35.38,
+              "cx": 791.19,
+              "cy": 823.27
+            }
+          },
+          {
+            "t": -137,
+            "rect": {
+              "x": 776.79,
+              "y": 806.28,
+              "w": 32.83,
+              "h": 35.84,
+              "cx": 793.2,
+              "cy": 824.2
+            }
+          },
+          {
+            "t": -74,
+            "rect": {
+              "x": 779.5,
+              "y": 806.99,
+              "w": 30.99,
+              "h": 36.28,
+              "cx": 794.99,
+              "cy": 825.13
+            }
+          },
+          {
+            "t": -7,
+            "rect": {
+              "x": 782.82,
+              "y": 807.95,
+              "w": 30.05,
+              "h": 36.48,
+              "cx": 797.85,
+              "cy": 826.19
+            }
+          },
+          {
+            "t": 59,
+            "rect": {
+              "x": 784.84,
+              "y": 809.35,
+              "w": 28.76,
+              "h": 35.32,
+              "cx": 799.22,
+              "cy": 827.01
+            }
+          },
+          {
+            "t": 126,
+            "rect": {
+              "x": 784.84,
+              "y": 809.35,
+              "w": 28.76,
+              "h": 35.32,
+              "cx": 799.22,
+              "cy": 827.01
+            }
+          },
+          {
+            "t": 192,
+            "rect": {
+              "x": 784.84,
+              "y": 809.35,
+              "w": 28.76,
+              "h": 35.32,
+              "cx": 799.22,
+              "cy": 827.01
+            }
+          }
+        ],
+        "lastMoving": {
+          "t": 192,
+          "rect": {
+            "x": 784.84,
+            "y": 809.35,
+            "w": 28.76,
+            "h": 35.32,
+            "cx": 799.22,
+            "cy": 827.01
+          }
+        }
+      }
+    },
+    {
+      "at": "2026-10-29T01:40:31.169Z",
+      "step": "6-arrival",
+      "data": {
+        "arrived": {
+          "rect": {
+            "x": 786.5,
+            "y": 809.5,
+            "w": 24.42,
+            "h": 33.86,
+            "cx": 798.71,
+            "cy": 826.43
+          },
+          "world": {
+            "x": 1411.578046189253,
+            "y": 2702.8261808507687
+          },
+          "attrs": {
+            "data-testid": "stationary-army",
+            "data-army-id": "87fdf6cb-4ac3-4ddb-bddb-45c3711e105a",
+            "data-owner-id": "90c35ec0-552b-4a90-a2ad-52e7a3425624",
+            "data-region-key": "region-4662",
+            "data-mine": "1",
+            "data-strength": "5",
+            "data-tier": "1",
+            "data-tier-label": "Band",
+            "data-soldiers": "4",
+            "data-selected": "0",
+            "data-hit-radius-px": "24"
+          }
+        },
+        "map": {
+          "zoom": 1.056675749318801,
+          "fitZoom": 1.056675749318801,
+          "viewBox": "-1017.8720379146921 -690 5913.744075829384 3670",
+          "pan": {
+            "x": 1939,
+            "y": 1145
+          },
+          "selectedUnit": null,
+          "marches": 0,
+          "armies": 1,
+          "scale": 0.22997275204359674
+        },
+        "resolved": {
+          "id": "80206096-3eba-4ed0-ac68-e38282636ed5",
+          "outgoing": true,
+          "kind": "MOVE",
+          "attacker": "QaBrowser291",
+          "defender": null,
+          "attackerPlayerId": "90c35ec0-552b-4a90-a2ad-52e7a3425624",
+          "defenderPlayerId": null,
+          "fromX": 104003,
+          "fromY": 0,
+          "toX": 104662,
+          "toY": 0,
+          "units": {},
+          "path": [
+            "region-4003",
+            "region-4662"
+          ],
+          "distanceTiles": 1,
+          "speed": 0.9,
+          "status": "RESOLVED",
+          "departsAt": "2026-10-29T01:39:59.862Z",
+          "arrivesAt": "2026-10-29T01:40:29.862Z",
+          "resolvedAt": "2026-10-29T01:40:30.001Z",
+          "result": {
+            "kind": "MOVE",
+            "landed": true
+          },
+          "fromRegion": "region-4003",
+          "toRegion": "region-4662"
+        },
+        "moveRowsAfter": 3,
+        "moveRowsBefore": 2,
+        "units": [
+          {
+            "type": "militia",
+            "count": 5
+          }
+        ]
+      }
+    },
+    {
+      "at": "2026-10-29T01:40:31.172Z",
+      "step": "6-arrival-continuity",
+      "data": {
+        "dArrival": 0.7723341245860099
+      }
+    }
+  ],
+  "checks": {
+    "stationary-army-in-field": {
+      "ok": true,
+      "detail": {
+        "data-testid": "stationary-army",
+        "data-army-id": "87fdf6cb-4ac3-4ddb-bddb-45c3711e105a",
+        "data-owner-id": "90c35ec0-552b-4a90-a2ad-52e7a3425624",
+        "data-region-key": "region-4003",
+        "data-mine": "1",
+        "data-strength": "5",
+        "data-tier": "1",
+        "data-tier-label": "Band",
+        "data-soldiers": "4",
+        "data-selected": "0",
+        "data-hit-radius-px": "24"
+      }
+    },
+    "army-strength-5": {
+      "ok": true,
+      "detail": {
+        "data-testid": "stationary-army",
+        "data-army-id": "87fdf6cb-4ac3-4ddb-bddb-45c3711e105a",
+        "data-owner-id": "90c35ec0-552b-4a90-a2ad-52e7a3425624",
+        "data-region-key": "region-4003",
+        "data-mine": "1",
+        "data-strength": "5",
+        "data-tier": "1",
+        "data-tier-label": "Band",
+        "data-soldiers": "4",
+        "data-selected": "0",
+        "data-hit-radius-px": "24"
+      }
+    },
+    "panel-offers-return": {
+      "ok": true,
+      "detail": "Stationed\nBand · tier 1\n\nYour host\n\nid 87fdf6cb-4ac3-4ddb-bddb-45c3711e105a\n\nPosition: region-4003\n\nDestination: none (standing)\n\nStatus: OK\n\nTroops: 5 · band · 10 atk / 15 def\n\nCapital: region-4662\n\nmilitia: 5\nReturn to Kingdom\n\nReturn uses a real MOVE march: the server derives your capital and the"
+    },
+    "zoomed-high": {
+      "ok": true,
+      "detail": 40
+    },
+    "stationary-visible-at-zoom": {
+      "ok": true,
+      "detail": {
+        "data-testid": "stationary-army",
+        "data-army-id": "87fdf6cb-4ac3-4ddb-bddb-45c3711e105a",
+        "data-owner-id": "90c35ec0-552b-4a90-a2ad-52e7a3425624",
+        "data-region-key": "region-4003",
+        "data-mine": "1",
+        "data-strength": "5",
+        "data-tier": "1",
+        "data-tier-label": "Band",
+        "data-soldiers": "4",
+        "data-selected": "1",
+        "data-hit-radius-px": "24"
+      }
+    },
+    "clicked-return-army": {
+      "ok": true,
+      "detail": {
+        "x": 1064,
+        "y": 346.28125,
+        "disabled": false,
+        "text": "Return to Kingdom",
+        "clicked": true
+      }
+    },
+    "moving-marker-appears": {
+      "ok": true,
+      "detail": {
+        "appearedMs": 272
+      }
+    },
+    "launch-no-instant-teleport": {
+      "ok": true,
+      "detail": {
+        "dStart": 7.389269246684677,
+        "appearedMs": 272
+      }
+    },
+    "launch-frame-continuity": {
+      "ok": true,
+      "detail": {
+        "maxStep": 4.579617887990235,
+        "steps": [
+          3.822054421381263,
+          2.1812381804837377,
+          4.579617887990235,
+          4.165573189850327,
+          1.613009609394805,
+          3.1164242329952647,
+          3.1894356867633897,
+          3.2559176893773114,
+          1.5163442880823745,
+          0.21954498400097786,
+          0.28071337695233545,
+          0.9481033698917286,
+          0.36069377593742213,
+          0.6428841264178108,
+          0.8300602387778714,
+          0.6574191965557307,
+          1.3507405376310946,
+          1.49281613067386,
+          0.4176122603564015,
+          0.2501999200639357,
+          0.610737259384111
+        ]
+      }
+    },
+    "handoff-offset-removed": {
+      "ok": true,
+      "detail": {
+        "dEnd": 37.100109164259905
+      }
+    },
+    "server-confirmed-march": {
+      "ok": true,
+      "detail": {
+        "armyId": "87fdf6cb-4ac3-4ddb-bddb-45c3711e105a",
+        "status": "LAUNCHED",
+        "attackId": "80206096-3eba-4ed0-ac68-e38282636ed5",
+        "fromRegion": "region-4003",
+        "toRegion": "region-4662",
+        "path": [
+          "region-4003",
+          "region-4662"
+        ],
+        "departsAt": "2026-10-29T01:39:59.862Z",
+        "arrivesAt": "2026-10-29T01:40:29.862Z"
+      }
+    },
+    "march-is-real-move": {
+      "ok": true,
+      "detail": {
+        "id": "80206096-3eba-4ed0-ac68-e38282636ed5",
+        "outgoing": true,
+        "kind": "MOVE",
+        "attacker": "QaBrowser291",
+        "defender": null,
+        "attackerPlayerId": "90c35ec0-552b-4a90-a2ad-52e7a3425624",
+        "defenderPlayerId": null,
+        "fromX": 104003,
+        "fromY": 0,
+        "toX": 104662,
+        "toY": 0,
+        "units": {},
+        "path": [
+          "region-4003",
+          "region-4662"
+        ],
+        "distanceTiles": 1,
+        "speed": 0.9,
+        "status": "MARCHING",
+        "departsAt": "2026-10-29T01:39:59.862Z",
+        "arrivesAt": "2026-10-29T01:40:29.862Z",
+        "resolvedAt": null,
+        "result": null,
+        "fromRegion": "region-4003",
+        "toRegion": "region-4662"
+      }
+    },
+    "march-route-valid-shape": {
+      "ok": true,
+      "detail": [
+        "region-4003",
+        "region-4662"
+      ]
+    },
+    "march-not-teleported": {
+      "ok": true,
+      "detail": {
+        "departsAt": "2026-10-29T01:39:59.862Z",
+        "arrivesAt": "2026-10-29T01:40:29.862Z"
+      }
+    },
+    "march-persists-across-pan": {
+      "ok": true,
+      "detail": {
+        "id": "80206096-3eba-4ed0-ac68-e38282636ed5"
+      }
+    },
+    "pan-actually-changed-view": {
+      "ok": true,
+      "detail": {
+        "vbBefore": "1377.6934479044976 2575.7457660344003 132.54579439252336 96.95",
+        "vbAfter": "1390.6373731381425 2584.8065136979517 132.54579439252336 96.95"
+      }
+    },
+    "marker-follows-world-not-screen": {
+      "ok": true,
+      "detail": {
+        "dx": -103.10000000000002
+      }
+    },
+    "march-persists-across-resize": {
+      "ok": true,
+      "detail": {
+        "id": "80206096-3eba-4ed0-ac68-e38282636ed5"
+      }
+    },
+    "marker-position-updated-on-resize": {
+      "ok": true,
+      "detail": {
+        "x": -585.64,
+        "y": 396.46,
+        "w": 30.08,
+        "h": 36.44,
+        "cx": -570.6,
+        "cy": 414.68
+      }
+    },
+    "march-persists-across-reload": {
+      "ok": true,
+      "detail": {
+        "id": "80206096-3eba-4ed0-ac68-e38282636ed5",
+        "status": "MARCHING"
+      }
+    },
+    "reload-keeps-arrival-time": {
+      "ok": true,
+      "detail": {
+        "before": "2026-10-29T01:40:29.862Z",
+        "after": "2026-10-29T01:40:29.862Z"
+      }
+    },
+    "arrived-stationary-at-capital": {
+      "ok": true,
+      "detail": {
+        "data-testid": "stationary-army",
+        "data-army-id": "87fdf6cb-4ac3-4ddb-bddb-45c3711e105a",
+        "data-owner-id": "90c35ec0-552b-4a90-a2ad-52e7a3425624",
+        "data-region-key": "region-4662",
+        "data-mine": "1",
+        "data-strength": "5",
+        "data-tier": "1",
+        "data-tier-label": "Band",
+        "data-soldiers": "4",
+        "data-selected": "0",
+        "data-hit-radius-px": "24"
+      }
+    },
+    "exactly-one-new-move-row": {
+      "ok": true,
+      "detail": {
+        "before": 2,
+        "after": 3
+      }
+    },
+    "march-resolved-once": {
+      "ok": true,
+      "detail": {
+        "status": "RESOLVED",
+        "resolvedAt": "2026-10-29T01:40:30.001Z"
+      }
+    },
+    "composition-preserved": {
+      "ok": true,
+      "detail": [
+        {
+          "type": "militia",
+          "count": 5
+        }
+      ]
+    },
+    "arrival-no-teleport": {
+      "ok": true,
+      "detail": {
+        "dArrival": 0.7723341245860099
+      }
+    }
+  },
+  "finishedAt": "2026-10-29T01:40:31.924Z",
+  "ok": true
+}

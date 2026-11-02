@@ -1,0 +1,6 @@
+before: {"users":2,"players":1,"tiles":65536,"ownedTiles":6,"capitals":1,"resourceRows":5,"resourceSum":"7519.210439","armies":1,"armiesPlaced":0,"attacks":1,"landmarks":0,"migrations":3}
+placed 1 garrison(s) on their capital
+registered 1 ruler seat(s) as strategic locations
+seeded 27 neutral strategic locations (0 skipped)
+after: {"users":2,"players":1,"tiles":65536,"ownedTiles":6,"capitals":1,"resourceRows":5,"resourceSum":"7519.210439","armies":1,"armiesPlaced":1,"attacks":1,"landmarks":28,"migrations":4}
+SEED_LANDMARKS_OK

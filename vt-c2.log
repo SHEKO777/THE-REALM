@@ -1,0 +1,25 @@
+
+[1m[46m RUN [49m[22m [36mv3.2.7 [39m[90mE:/down/chrom/كنترول شفت ان/apps/server[39m
+
+{"level":30,"time":1791733038983,"pid":20496,"hostname":"SHEKO","reqId":"req-1","req":{"method":"GET","url":"/api/auth/csrf","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733038994,"pid":20496,"hostname":"SHEKO","reqId":"req-1","res":{"statusCode":200},"responseTime":9.43159999999989,"msg":"request completed"}
+{"level":30,"time":1791733038994,"pid":20496,"hostname":"SHEKO","reqId":"req-2","req":{"method":"POST","url":"/api/auth/register","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733039021,"pid":20496,"hostname":"SHEKO","reqId":"req-2","res":{"statusCode":201},"responseTime":26.13059999999996,"msg":"request completed"}
+{"level":30,"time":1791733039021,"pid":20496,"hostname":"SHEKO","reqId":"req-3","req":{"method":"POST","url":"/api/auth/login","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733039041,"pid":20496,"hostname":"SHEKO","reqId":"req-3","res":{"statusCode":200},"responseTime":20.023500000000013,"msg":"request completed"}
+{"level":30,"time":1791733039041,"pid":20496,"hostname":"SHEKO","reqId":"req-4","req":{"method":"POST","url":"/api/players","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733039064,"pid":20496,"hostname":"SHEKO","reqId":"req-4","res":{"statusCode":201},"responseTime":22.09550000000013,"msg":"request completed"}
+{"level":30,"time":1791733039067,"pid":20496,"hostname":"SHEKO","reqId":"req-5","req":{"method":"POST","url":"/api/caravans","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733039082,"pid":20496,"hostname":"SHEKO","reqId":"req-5","res":{"statusCode":201},"responseTime":14.221000000000004,"msg":"request completed"}
+{"level":30,"time":1791733039083,"pid":20496,"hostname":"SHEKO","reqId":"req-6","req":{"method":"GET","url":"/api/caravans/3b75de80-6ad0-432e-a328-98c892f3430f","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733039087,"pid":20496,"hostname":"SHEKO","reqId":"req-6","res":{"statusCode":200},"responseTime":3.7409000000000106,"msg":"request completed"}
+{"level":30,"time":1791733039087,"pid":20496,"hostname":"SHEKO","reqId":"req-7","req":{"method":"GET","url":"/api/world/caravans","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791733039091,"pid":20496,"hostname":"SHEKO","reqId":"req-7","res":{"statusCode":200},"responseTime":3.6231000000002496,"msg":"request completed"}
+ [32m✓[39m tests/caravans.test.ts [2m([22m[2m8 tests[22m[2m | [22m[33m7 skipped[39m[2m)[22m[33m 701[2mms[22m[39m
+   [33m[2m✓[22m[39m caravan dispatch and delivery[2m > [22mreserves cargo up front and walks the route to arrival and back [33m 700[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m1 passed[39m[22m[2m | [22m[33m7 skipped[39m[90m (8)[39m
+[2m   Start at [22m 18:37:17
+[2m   Duration [22m 2.12s[2m (transform 559ms, setup 42ms, collect 1.07s, tests 701ms, environment 0ms, prepare 124ms)[22m
+

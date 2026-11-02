@@ -1,0 +1,223 @@
+{
+ "world": {
+  "size": 128,
+  "seed": "the-realm-test-world-v1"
+ },
+ "tileCount": 16384,
+ "exactlySquare": true,
+ "oobTiles": 0,
+ "terrainCensus": {
+  "water": 1667,
+  "plains": 6218,
+  "forest": 4829,
+  "hill": 2424,
+  "mountain": 383,
+  "desert": 863
+ },
+ "unknownTerrains": [],
+ "ringAllWater": true,
+ "owned": [
+  {
+   "x": 21,
+   "y": 19,
+   "terrain": "hill",
+   "isCapital": false,
+   "owner": {
+    "displayName": "SHEKO"
+   }
+  },
+  {
+   "x": 20,
+   "y": 20,
+   "terrain": "forest",
+   "isCapital": false,
+   "owner": {
+    "displayName": "SHEKO"
+   }
+  },
+  {
+   "x": 21,
+   "y": 20,
+   "terrain": "forest",
+   "isCapital": false,
+   "owner": {
+    "displayName": "SHEKO"
+   }
+  },
+  {
+   "x": 20,
+   "y": 19,
+   "terrain": "plains",
+   "isCapital": true,
+   "owner": {
+    "displayName": "SHEKO"
+   }
+  },
+  {
+   "x": 20,
+   "y": 18,
+   "terrain": "plains",
+   "isCapital": false,
+   "owner": {
+    "displayName": "SHEKO"
+   }
+  },
+  {
+   "x": 21,
+   "y": 18,
+   "terrain": "hill",
+   "isCapital": false,
+   "owner": {
+    "displayName": "SHEKO"
+   }
+  },
+  {
+   "x": 105,
+   "y": 50,
+   "terrain": "plains",
+   "isCapital": true,
+   "owner": {
+    "displayName": "TEST_0"
+   }
+  }
+ ],
+ "capitals": 2,
+ "buildings": [
+  {
+   "type": "farm",
+   "level": 3,
+   "tile": {
+    "x": 21,
+    "y": 19
+   }
+  }
+ ],
+ "armies": [
+  {
+   "locationX": 20,
+   "locationY": 19,
+   "player": {
+    "displayName": "SHEKO"
+   }
+  },
+  {
+   "locationX": 105,
+   "locationY": 50,
+   "player": {
+    "displayName": "TEST_0"
+   }
+  }
+ ],
+ "armiesInBounds": true,
+ "landmarks": [
+  {
+   "x": 47,
+   "y": 30,
+   "kind": "FORTRESS",
+   "name": "Ashfen Keep"
+  },
+  {
+   "x": 95,
+   "y": 61,
+   "kind": "OUTPOST",
+   "name": "Ironfen Keep"
+  },
+  {
+   "x": 15,
+   "y": 70,
+   "kind": "OUTPOST",
+   "name": "Stormfen Keep"
+  },
+  {
+   "x": 55,
+   "y": 107,
+   "kind": "MINE_SITE",
+   "name": "Ironmouth Pit"
+  },
+  {
+   "x": 25,
+   "y": 68,
+   "kind": "STRONGHOLD",
+   "name": "Ravenfen Keep"
+  },
+  {
+   "x": 65,
+   "y": 90,
+   "kind": "OUTPOST",
+   "name": "Dawnfen Keep"
+  },
+  {
+   "x": 102,
+   "y": 61,
+   "kind": "MINE_SITE",
+   "name": "Stonereach Pit"
+  },
+  {
+   "x": 112,
+   "y": 92,
+   "kind": "OUTPOST",
+   "name": "Highfen Keep"
+  },
+  {
+   "x": 52,
+   "y": 117,
+   "kind": "STRONGHOLD",
+   "name": "Emberfen Keep"
+  },
+  {
+   "x": 21,
+   "y": 77,
+   "kind": "FORTRESS",
+   "name": "Wolffen Keep"
+  },
+  {
+   "x": 53,
+   "y": 6,
+   "kind": "OUTPOST",
+   "name": "Thornfen Keep"
+  },
+  {
+   "x": 36,
+   "y": 29,
+   "kind": "OUTPOST",
+   "name": "Greyfen Keep"
+  },
+  {
+   "x": 110,
+   "y": 108,
+   "kind": "STRONGHOLD",
+   "name": "Coldfen Keep"
+  },
+  {
+   "x": 48,
+   "y": 82,
+   "kind": "OUTPOST",
+   "name": "Brightfen Keep"
+  }
+ ],
+ "landmarksInBounds": true,
+ "landmarkKinds": {
+  "FORTRESS": 2,
+  "OUTPOST": 7,
+  "MINE_SITE": 2,
+  "STRONGHOLD": 3
+ },
+ "landmarkOnLand": {
+  "forest": 6,
+  "hill": 1,
+  "plains": 6,
+  "desert": 1
+ },
+ "migrations": [
+  "phase16-realm-overhaul:expand",
+  "phase16-realm-overhaul:terrain",
+  "phase16-realm-overhaul:stats",
+  "phase17-strategic-map:landmarks",
+  "phaseA-shrink-world:terrain",
+  "phaseA-shrink-world:remap",
+  "phaseA-shrink-world:armies",
+  "phaseA-shrink-world:trim",
+  "phaseA-shrink-world:landmarks",
+  "phaseA-shrink-world:size"
+ ]
+}

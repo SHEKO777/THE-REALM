@@ -1,0 +1,1914 @@
+{
+  "createdAt": "2026-11-01T20:10:20.846Z",
+  "api": "http://localhost:3001",
+  "database": "the_realm_test",
+  "elapsedMs": 175421,
+  "budget": {
+    "ratePerSec": 4,
+    "burst": 4,
+    "requestsSent": 430
+  },
+  "totals": {
+    "accounts": 9,
+    "suitesPassed": 9,
+    "requests": 430,
+    "throttled429": 0,
+    "retryAfterHonoured": 0,
+    "gameplayFailures": 0,
+    "harnessErrors": 0,
+    "expectedNegatives": 36
+  },
+  "accounts": [
+    {
+      "email": "realmqa9c.01@example.com",
+      "displayName": "Realm9C01",
+      "playerId": "d608c6a0-f8aa-4ae8-b33e-5f62b61fa2ad",
+      "spawnIndex": 2,
+      "capital": "region-4258",
+      "login": {
+        "ok": true,
+        "identityStable": true,
+        "secondSessionOk": true
+      },
+      "resources": {
+        "start": {
+          "gold": 400,
+          "wood": 200,
+          "stone": 200,
+          "food": 300,
+          "gems": 5
+        },
+        "afterHq": {
+          "food": 300,
+          "gems": 5,
+          "gold": 250,
+          "wood": 100,
+          "stone": 150
+        },
+        "afterRecruit": {
+          "gems": 5,
+          "stone": 150,
+          "wood": 100,
+          "food": 249.999233,
+          "gold": 150
+        }
+      },
+      "scout": {
+        "hqBuilt": true,
+        "hqRegion": "region-4258",
+        "scoutAtHq": true,
+        "missions": [
+          {
+            "target": "region-4281",
+            "plannedMs": 25000,
+            "settleLagMs": 249,
+            "status": "COMPLETE",
+            "discoveryGain": 1
+          },
+          {
+            "target": "region-6463",
+            "plannedMs": 15000,
+            "settleLagMs": 258,
+            "status": "COMPLETE",
+            "discoveryGain": 1
+          }
+        ],
+        "recallPrevious": {
+          "target": "region-4281",
+          "requested": "previous",
+          "teleported": false,
+          "plannedMs": 10000,
+          "settleLagMs": 251,
+          "finalRegion": "region-4281",
+          "discoveryGained": 0
+        },
+        "recallHq": {
+          "target": "region-4258",
+          "requested": "hq",
+          "teleported": false,
+          "plannedMs": 20000,
+          "settleLagMs": 252,
+          "finalRegion": "region-4258",
+          "discoveryGained": 0
+        }
+      },
+      "army": {
+        "initialUnits": {},
+        "initialEmpty": true,
+        "locationBefore": {
+          "x": 104258,
+          "y": 0
+        },
+        "recruited": true,
+        "unitsAfterRecruit": {
+          "militia": 10
+        },
+        "march": {
+          "to": "region-4208",
+          "plannedMs": 30000,
+          "settleLagMs": 8399,
+          "arrivedX": 104208,
+          "arrivedY": 0,
+          "compositionPreserved": true
+        },
+        "return": {
+          "plannedMs": 30000,
+          "settleLagMs": 0,
+          "backAtCapital": true,
+          "compositionPreserved": true
+        }
+      },
+      "negatives": [
+        {
+          "test": "invalid scout target",
+          "status": 409,
+          "expected": "400/409",
+          "ok": true
+        },
+        {
+          "test": "recall without destination",
+          "status": 400,
+          "expected": "400",
+          "ok": true
+        },
+        {
+          "test": "mixed march payload",
+          "status": 400,
+          "expected": "400",
+          "ok": true
+        },
+        {
+          "test": "unauthenticated army read",
+          "status": 401,
+          "expected": "401",
+          "ok": true
+        }
+      ],
+      "db": {
+        "ownedRegions": 6,
+        "capitals": 1,
+        "discoveries": 12,
+        "heroCount": 1,
+        "scoutRegion": "region-4258",
+        "armyLocation": {
+          "x": 104258,
+          "y": 0
+        },
+        "armyUnits": 10,
+        "missionStatuses": {
+          "COMPLETE": 2,
+          "RETURNED": 2
+        },
+        "resources": {
+          "gems": 5,
+          "stone": 150,
+          "wood": 100,
+          "food": 249.873867,
+          "gold": 150
+        }
+      },
+      "dbMatchesApi": true
+    },
+    {
+      "email": "realmqa9c.02@example.com",
+      "displayName": "Realm9C02",
+      "playerId": "7cf30825-a372-4ec3-9e90-38d2e3da25bb",
+      "spawnIndex": 1,
+      "capital": "region-6085",
+      "login": {
+        "ok": true,
+        "identityStable": true,
+        "secondSessionOk": true
+      },
+      "resources": {
+        "start": {
+          "gold": 400,
+          "wood": 200,
+          "stone": 200,
+          "food": 300,
+          "gems": 5
+        },
+        "afterHq": {
+          "food": 300,
+          "gems": 5,
+          "gold": 250,
+          "wood": 100,
+          "stone": 150
+        },
+        "afterRecruit": {
+          "gems": 5,
+          "stone": 150,
+          "wood": 100,
+          "food": 249.999953,
+          "gold": 150
+        }
+      },
+      "scout": {
+        "hqBuilt": true,
+        "hqRegion": "region-6085",
+        "scoutAtHq": true,
+        "missions": [
+          {
+            "target": "region-6747",
+            "plannedMs": 15000,
+            "settleLagMs": 250,
+            "status": "COMPLETE",
+            "discoveryGain": 1
+          },
+          {
+            "target": "region-5142",
+            "plannedMs": 25000,
+            "settleLagMs": 259,
+            "status": "COMPLETE",
+            "discoveryGain": 1
+          }
+        ],
+        "recallPrevious": {
+          "target": "region-6747",
+          "requested": "previous",
+          "teleported": false,
+          "plannedMs": 20000,
+          "settleLagMs": 252,
+          "finalRegion": "region-6747",
+          "discoveryGained": 0
+        },
+        "recallHq": {
+          "target": "region-6085",
+          "requested": "hq",
+          "teleported": false,
+          "plannedMs": 10000,
+          "settleLagMs": 247,
+          "finalRegion": "region-6085",
+          "discoveryGained": 0
+        }
+      },
+      "army": {
+        "initialUnits": {},
+        "initialEmpty": true,
+        "locationBefore": {
+          "x": 106085,
+          "y": 0
+        },
+        "recruited": true,
+        "unitsAfterRecruit": {
+          "militia": 10
+        },
+        "march": {
+          "to": "region-5731",
+          "plannedMs": 30000,
+          "settleLagMs": 6239,
+          "arrivedX": 105731,
+          "arrivedY": 0,
+          "compositionPreserved": true
+        },
+        "return": {
+          "plannedMs": 30000,
+          "settleLagMs": 0,
+          "backAtCapital": true,
+          "compositionPreserved": true
+        }
+      },
+      "negatives": [
+        {
+          "test": "invalid scout target",
+          "status": 409,
+          "expected": "400/409",
+          "ok": true
+        },
+        {
+          "test": "recall without destination",
+          "status": 400,
+          "expected": "400",
+          "ok": true
+        },
+        {
+          "test": "mixed march payload",
+          "status": 400,
+          "expected": "400",
+          "ok": true
+        },
+        {
+          "test": "unauthenticated army read",
+          "status": 401,
+          "expected": "401",
+          "ok": true
+        }
+      ],
+      "db": {
+        "ownedRegions": 6,
+        "capitals": 1,
+        "discoveries": 12,
+        "heroCount": 1,
+        "scoutRegion": "region-6085",
+        "armyLocation": {
+          "x": 106085,
+          "y": 0
+        },
+        "armyUnits": 10,
+        "missionStatuses": {
+          "COMPLETE": 2,
+          "RETURNED": 2
+        },
+        "resources": {
+          "gems": 5,
+          "stone": 150,
+          "food": 249.889872,
+          "gold": 150,
+          "wood": 100
+        }
+      },
+      "dbMatchesApi": true
+    },
+    {
+      "email": "realmqa9c.03@example.com",
+      "displayName": "Realm9C03",
+      "playerId": "d015d983-e6ec-4c5f-b5ee-973090b3c702",
+      "spawnIndex": 6,
+      "capital": "region-4662",
+      "login": {
+        "ok": true,
+        "identityStable": true,
+        "secondSessionOk": true
+      },
+      "resources": {
+        "start": {
+          "gold": 400,
+          "wood": 200,
+          "stone": 200,
+          "food": 300,
+          "gems": 5
+        },
+        "afterHq": {
+          "food": 300,
+          "gems": 5,
+          "gold": 250,
+          "wood": 100,
+          "stone": 150
+        },
+        "afterRecruit": {
+          "gems": 5,
+          "stone": 150,
+          "wood": 100,
+          "food": 249.999112,
+          "gold": 150
+        }
+      },
+      "scout": {
+        "hqBuilt": true,
+        "hqRegion": "region-4662",
+        "scoutAtHq": true,
+        "missions": [
+          {
+            "target": "region-7177",
+            "plannedMs": 15000,
+            "settleLagMs": 279,
+            "status": "COMPLETE",
+            "discoveryGain": 1
+          },
+          {
+            "target": "region-5569",
+            "plannedMs": 15000,
+            "settleLagMs": 522,
+            "status": "COMPLETE",
+            "discoveryGain": 1
+          }
+        ],
+        "recallPrevious": {
+          "target": "region-7177",
+          "requested": "previous",
+          "teleported": false,
+          "plannedMs": 10000,
+          "settleLagMs": 292,
+          "finalRegion": "region-7177",
+          "discoveryGained": 0
+        },
+        "recallHq": {
+          "target": "region-4662",
+          "requested": "hq",
+          "teleported": false,
+          "plannedMs": 10000,
+          "settleLagMs": 1541,
+          "finalRegion": "region-4662",
+          "discoveryGained": 0
+        }
+      },
+      "army": {
+        "initialUnits": {},
+        "initialEmpty": true,
+        "locationBefore": {
+          "x": 104662,
+          "y": 0
+        },
+        "recruited": true,
+        "unitsAfterRecruit": {
+          "militia": 10
+        },
+        "march": {
+          "to": "region-4003",
+          "plannedMs": 30000,
+          "settleLagMs": 12092,
+          "arrivedX": 104003,
+          "arrivedY": 0,
+          "compositionPreserved": true
+        },
+        "return": {
+          "plannedMs": 30000,
+          "settleLagMs": 0,
+          "backAtCapital": true,
+          "compositionPreserved": true
+        }
+      },
+      "negatives": [
+        {
+          "test": "invalid scout target",
+          "status": 409,
+          "expected": "400/409",
+          "ok": true
+        },
+        {
+          "test": "recall without destination",
+          "status": 400,
+          "expected": "400",
+          "ok": true
+        },
+        {
+          "test": "mixed march payload",
+          "status": 400,
+          "expected": "400",
+          "ok": true
+        },
+        {
+          "test": "unauthenticated army read",
+          "status": 401,
+          "expected": "401",
+          "ok": true
+        }
+      ],
+      "db": {
+        "ownedRegions": 6,
+        "capitals": 1,
+        "discoveries": 12,
+        "heroCount": 1,
+        "scoutRegion": "region-4662",
+        "armyLocation": {
+          "x": 104662,
+          "y": 0
+        },
+        "armyUnits": 10,
+        "missionStatuses": {
+          "COMPLETE": 2,
+          "RETURNED": 2
+        },
+        "resources": {
+          "gems": 5,
+          "food": 249.904235,
+          "gold": 150,
+          "stone": 150,
+          "wood": 100
+        }
+      },
+      "dbMatchesApi": true
+    },
+    {
+      "email": "realmqa9c.04@example.com",
+      "displayName": "Realm9C04",
+      "playerId": "b87abd80-eed5-450d-bae1-5116b63fbc6e",
+      "spawnIndex": 3,
+      "capital": "region-282",
+      "login": {
+        "ok": true,
+        "identityStable": true,
+        "secondSessionOk": true
+      },
+      "resources": {
+        "start": {
+          "gold": 400,
+          "wood": 200,
+          "stone": 200,
+          "food": 300,
+          "gems": 5
+        },
+        "afterHq": {
+          "food": 300,
+          "gems": 5,
+          "gold": 250,
+          "wood": 100,
+          "stone": 150
+        },
+        "afterRecruit": {
+          "gems": 5,
+          "stone": 150,
+          "wood": 100,
+          "food": 249.99969,
+          "gold": 150
+        }
+      },
+      "scout": {
+        "hqBuilt": true,
+        "hqRegion": "region-282",
+        "scoutAtHq": true,
+        "missions": [
+          {
+            "target": "region-3585",
+            "plannedMs": 15000,
+            "settleLagMs": 200,
+            "status": "COMPLETE",
+            "discoveryGain": 1
+          },
+          {
+            "target": "region-1275",
+            "plannedMs": 15000,
+            "settleLagMs": 279,
+            "status": "COMPLETE",
+            "discoveryGain": 1
+          }
+        ],
+        "recallPrevious": {
+          "target": "region-3585",
+          "requested": "previous",
+          "teleported": false,
+          "plannedMs": 10000,
+          "settleLagMs": 261,
+          "finalRegion": "region-3585",
+          "discoveryGained": 0
+        },
+        "recallHq": {
+          "target": "region-282",
+          "requested": "hq",
+          "teleported": false,
+          "plannedMs": 10000,
+          "settleLagMs": 262,
+          "finalRegion": "region-282",
+          "discoveryGained": 0
+        }
+      },
+      "army": {
+        "initialUnits": {},
+        "initialEmpty": true,
+        "locationBefore": {
+          "x": 100282,
+          "y": 0
+        },
+        "recruited": true,
+        "unitsAfterRecruit": {
+          "militia": 10
+        },
+        "march": {
+          "to": "region-2605",
+          "plannedMs": 30000,
+          "settleLagMs": 5526,
+          "arrivedX": 102605,
+          "arrivedY": 0,
+          "compositionPreserved": true
+        },
+        "return": {
+          "plannedMs": 30000,
+          "settleLagMs": 0,
+          "backAtCapital": true,
+          "compositionPreserved": true
+        }
+      },
+      "negatives": [
+        {
+          "test": "invalid scout target",
+          "status": 409,
+          "expected": "400/409",
+          "ok": true
+        },
+        {
+          "test": "recall without destination",
+          "status": 400,
+          "expected": "400",
+          "ok": true
+        },
+        {
+          "test": "mixed march payload",
+          "status": 400,
+          "expected": "400",
+          "ok": true
+        },
+        {
+          "test": "unauthenticated army read",
+          "status": 401,
+          "expected": "401",
+          "ok": true
+        }
+      ],
+      "db": {
+        "ownedRegions": 6,
+        "capitals": 1,
+        "discoveries": 12,
+        "heroCount": 1,
+        "scoutRegion": "region-282",
+        "armyLocation": {
+          "x": 100282,
+          "y": 0
+        },
+        "armyUnits": 10,
+        "missionStatuses": {
+          "COMPLETE": 2,
+          "RETURNED": 2
+        },
+        "resources": {
+          "gems": 5,
+          "stone": 150,
+          "wood": 100,
+          "food": 249.886412,
+          "gold": 150
+        }
+      },
+      "dbMatchesApi": true
+    },
+    {
+      "email": "realmqa9c.05@example.com",
+      "displayName": "Realm9C05",
+      "playerId": "c5966696-81c6-44a1-baf6-3b81334331fb",
+      "spawnIndex": 10,
+      "capital": "region-5781",
+      "login": {
+        "ok": true,
+        "identityStable": true,
+        "secondSessionOk": true
+      },
+      "resources": {
+        "start": {
+          "gold": 400,
+          "wood": 200,
+          "stone": 200,
+          "food": 300,
+          "gems": 5
+        },
+        "afterHq": {
+          "food": 300,
+          "gems": 5,
+          "gold": 250,
+          "wood": 100,
+          "stone": 150
+        },
+        "afterRecruit": {
+          "gems": 5,
+          "stone": 150,
+          "wood": 100,
+          "food": 249.999931,
+          "gold": 150
+        }
+      },
+      "scout": {
+        "hqBuilt": true,
+        "hqRegion": "region-5781",
+        "scoutAtHq": true,
+        "missions": [
+          {
+            "target": "region-5693",
+            "plannedMs": 25000,
+            "settleLagMs": 246,
+            "status": "COMPLETE",
+            "discoveryGain": 1
+          },
+          {
+            "target": "region-5452",
+            "plannedMs": 15000,
+            "settleLagMs": 255,
+            "status": "COMPLETE",
+            "discoveryGain": 1
+          }
+        ],
+        "recallPrevious": {
+          "target": "region-5693",
+          "requested": "previous",
+          "teleported": false,
+          "plannedMs": 10000,
+          "settleLagMs": 251,
+          "finalRegion": "region-5693",
+          "discoveryGained": 0
+        },
+        "recallHq": {
+          "target": "region-5781",
+          "requested": "hq",
+          "teleported": false,
+          "plannedMs": 20000,
+          "settleLagMs": 243,
+          "finalRegion": "region-5781",
+          "discoveryGained": 0
+        }
+      },
+      "army": {
+        "initialUnits": {},
+        "initialEmpty": true,
+        "locationBefore": {
+          "x": 105781,
+          "y": 0
+        },
+        "recruited": true,
+        "unitsAfterRecruit": {
+          "militia": 10
+        },
+        "march": {
+          "to": "region-5474",
+          "plannedMs": 30000,
+          "settleLagMs": 10904,
+          "arrivedX": 105474,
+          "arrivedY": 0,
+          "compositionPreserved": true
+        },
+        "return": {
+          "plannedMs": 30000,
+          "settleLagMs": 0,
+          "backAtCapital": true,
+          "compositionPreserved": true
+        }
+      },
+      "negatives": [
+        {
+          "test": "invalid scout target",
+          "status": 409,
+          "expected": "400/409",
+          "ok": true
+        },
+        {
+          "test": "recall without destination",
+          "status": 400,
+          "expected": "400",
+          "ok": true
+        },
+        {
+          "test": "mixed march payload",
+          "status": 400,
+          "expected": "400",
+          "ok": true
+        },
+        {
+          "test": "unauthenticated army read",
+          "status": 401,
+          "expected": "401",
+          "ok": true
+        }
+      ],
+      "db": {
+        "ownedRegions": 6,
+        "capitals": 1,
+        "discoveries": 12,
+        "heroCount": 1,
+        "scoutRegion": "region-5781",
+        "armyLocation": {
+          "x": 105781,
+          "y": 0
+        },
+        "armyUnits": 10,
+        "missionStatuses": {
+          "COMPLETE": 2,
+          "RETURNED": 2
+        },
+        "resources": {
+          "gems": 5,
+          "stone": 150,
+          "wood": 100,
+          "food": 249.884656,
+          "gold": 150
+        }
+      },
+      "dbMatchesApi": true
+    },
+    {
+      "email": "realmqa9c.06@example.com",
+      "displayName": "Realm9C06",
+      "playerId": "4796215e-7a3b-4900-9893-f1e2058abd99",
+      "spawnIndex": 8,
+      "capital": "region-6416",
+      "login": {
+        "ok": true,
+        "identityStable": true,
+        "secondSessionOk": true
+      },
+      "resources": {
+        "start": {
+          "gold": 400,
+          "wood": 200,
+          "stone": 200,
+          "food": 300,
+          "gems": 5
+        },
+        "afterHq": {
+          "food": 300,
+          "gems": 5,
+          "gold": 250,
+          "wood": 100,
+          "stone": 150
+        },
+        "afterRecruit": {
+          "gems": 5,
+          "stone": 150,
+          "wood": 100,
+          "food": 249.999233,
+          "gold": 150
+        }
+      },
+      "scout": {
+        "hqBuilt": true,
+        "hqRegion": "region-6416",
+        "scoutAtHq": true,
+        "missions": [
+          {
+            "target": "region-6738",
+            "plannedMs": 15000,
+            "settleLagMs": 470,
+            "status": "COMPLETE",
+            "discoveryGain": 1
+          },
+          {
+            "target": "region-4859",
+            "plannedMs": 15000,
+            "settleLagMs": 273,
+            "status": "COMPLETE",
+            "discoveryGain": 1
+          }
+        ],
+        "recallPrevious": {
+          "target": "region-6738",
+          "requested": "previous",
+          "teleported": false,
+          "plannedMs": 10000,
+          "settleLagMs": 769,
+          "finalRegion": "region-6738",
+          "discoveryGained": 0
+        },
+        "recallHq": {
+          "target": "region-6416",
+          "requested": "hq",
+          "teleported": false,
+          "plannedMs": 10000,
+          "settleLagMs": 307,
+          "finalRegion": "region-6416",
+          "discoveryGained": 0
+        }
+      },
+      "army": {
+        "initialUnits": {},
+        "initialEmpty": true,
+        "locationBefore": {
+          "x": 106416,
+          "y": 0
+        },
+        "recruited": true,
+        "unitsAfterRecruit": {
+          "militia": 10
+        },
+        "march": {
+          "to": "region-4040",
+          "plannedMs": 30000,
+          "settleLagMs": 10523,
+          "arrivedX": 104040,
+          "arrivedY": 0,
+          "compositionPreserved": true
+        },
+        "return": {
+          "plannedMs": 30000,
+          "settleLagMs": 0,
+          "backAtCapital": true,
+          "compositionPreserved": true
+        }
+      },
+      "negatives": [
+        {
+          "test": "invalid scout target",
+          "status": 409,
+          "expected": "400/409",
+          "ok": true
+        },
+        {
+          "test": "recall without destination",
+          "status": 400,
+          "expected": "400",
+          "ok": true
+        },
+        {
+          "test": "mixed march payload",
+          "status": 400,
+          "expected": "400",
+          "ok": true
+        },
+        {
+          "test": "unauthenticated army read",
+          "status": 401,
+          "expected": "401",
+          "ok": true
+        }
+      ],
+      "db": {
+        "ownedRegions": 6,
+        "capitals": 1,
+        "discoveries": 12,
+        "heroCount": 1,
+        "scoutRegion": "region-6416",
+        "armyLocation": {
+          "x": 106416,
+          "y": 0
+        },
+        "armyUnits": 10,
+        "missionStatuses": {
+          "COMPLETE": 2,
+          "RETURNED": 2
+        },
+        "resources": {
+          "gems": 5,
+          "food": 249.870043,
+          "gold": 150,
+          "stone": 150,
+          "wood": 100
+        }
+      },
+      "dbMatchesApi": true
+    },
+    {
+      "email": "realmqa9c.07@example.com",
+      "displayName": "Realm9C07",
+      "playerId": "fa3baa3f-1cf3-455f-bfc3-06f0d16cd815",
+      "spawnIndex": 9,
+      "capital": "region-6683",
+      "login": {
+        "ok": true,
+        "identityStable": true,
+        "secondSessionOk": true
+      },
+      "resources": {
+        "start": {
+          "gold": 400,
+          "wood": 200,
+          "stone": 200,
+          "food": 300,
+          "gems": 5
+        },
+        "afterHq": {
+          "food": 300,
+          "gems": 5,
+          "gold": 250,
+          "wood": 100,
+          "stone": 150
+        },
+        "afterRecruit": {
+          "gems": 5,
+          "stone": 150,
+          "wood": 100,
+          "food": 249.999946,
+          "gold": 150
+        }
+      },
+      "scout": {
+        "hqBuilt": true,
+        "hqRegion": "region-6683",
+        "scoutAtHq": true,
+        "missions": [
+          {
+            "target": "region-5770",
+            "plannedMs": 15000,
+            "settleLagMs": 261,
+            "status": "COMPLETE",
+            "discoveryGain": 1
+          },
+          {
+            "target": "region-4045",
+            "plannedMs": 15000,
+            "settleLagMs": 257,
+            "status": "COMPLETE",
+            "discoveryGain": 1
+          }
+        ],
+        "recallPrevious": {
+          "target": "region-5770",
+          "requested": "previous",
+          "teleported": false,
+          "plannedMs": 10000,
+          "settleLagMs": 233,
+          "finalRegion": "region-5770",
+          "discoveryGained": 0
+        },
+        "recallHq": {
+          "target": "region-6683",
+          "requested": "hq",
+          "teleported": false,
+          "plannedMs": 10000,
+          "settleLagMs": 253,
+          "finalRegion": "region-6683",
+          "discoveryGained": 0
+        }
+      },
+      "army": {
+        "initialUnits": {},
+        "initialEmpty": true,
+        "locationBefore": {
+          "x": 106683,
+          "y": 0
+        },
+        "recruited": true,
+        "unitsAfterRecruit": {
+          "militia": 10
+        },
+        "march": {
+          "to": "region-4087",
+          "plannedMs": 30000,
+          "settleLagMs": 7774,
+          "arrivedX": 104087,
+          "arrivedY": 0,
+          "compositionPreserved": true
+        },
+        "return": {
+          "plannedMs": 30000,
+          "settleLagMs": 0,
+          "backAtCapital": true,
+          "compositionPreserved": true
+        }
+      },
+      "negatives": [
+        {
+          "test": "invalid scout target",
+          "status": 409,
+          "expected": "400/409",
+          "ok": true
+        },
+        {
+          "test": "recall without destination",
+          "status": 400,
+          "expected": "400",
+          "ok": true
+        },
+        {
+          "test": "mixed march payload",
+          "status": 400,
+          "expected": "400",
+          "ok": true
+        },
+        {
+          "test": "unauthenticated army read",
+          "status": 401,
+          "expected": "401",
+          "ok": true
+        }
+      ],
+      "db": {
+        "ownedRegions": 6,
+        "capitals": 1,
+        "discoveries": 12,
+        "heroCount": 1,
+        "scoutRegion": "region-6683",
+        "armyLocation": {
+          "x": 106683,
+          "y": 0
+        },
+        "armyUnits": 10,
+        "missionStatuses": {
+          "COMPLETE": 2,
+          "RETURNED": 2
+        },
+        "resources": {
+          "gems": 5,
+          "stone": 150,
+          "wood": 100,
+          "food": 249.891241,
+          "gold": 150
+        }
+      },
+      "dbMatchesApi": true
+    },
+    {
+      "email": "realmqa9c.08@example.com",
+      "displayName": "Realm9C08",
+      "playerId": "e8ad108c-21ac-4874-8e05-290c1f6ef9fa",
+      "spawnIndex": 5,
+      "capital": "region-5158",
+      "login": {
+        "ok": true,
+        "identityStable": true,
+        "secondSessionOk": true
+      },
+      "resources": {
+        "start": {
+          "gold": 400,
+          "wood": 200,
+          "stone": 200,
+          "food": 300,
+          "gems": 5
+        },
+        "afterHq": {
+          "food": 300,
+          "gems": 5,
+          "gold": 250,
+          "wood": 100,
+          "stone": 150
+        },
+        "afterRecruit": {
+          "gems": 5,
+          "stone": 150,
+          "wood": 100,
+          "food": 249.999113,
+          "gold": 150
+        }
+      },
+      "scout": {
+        "hqBuilt": true,
+        "hqRegion": "region-5158",
+        "scoutAtHq": true,
+        "missions": [
+          {
+            "target": "region-6510",
+            "plannedMs": 15000,
+            "settleLagMs": 242,
+            "status": "COMPLETE",
+            "discoveryGain": 1
+          },
+          {
+            "target": "region-5975",
+            "plannedMs": 15000,
+            "settleLagMs": 243,
+            "status": "COMPLETE",
+            "discoveryGain": 1
+          }
+        ],
+        "recallPrevious": {
+          "target": "region-6510",
+          "requested": "previous",
+          "teleported": false,
+          "plannedMs": 10000,
+          "settleLagMs": 252,
+          "finalRegion": "region-6510",
+          "discoveryGained": 0
+        },
+        "recallHq": {
+          "target": "region-5158",
+          "requested": "hq",
+          "teleported": false,
+          "plannedMs": 10000,
+          "settleLagMs": 535,
+          "finalRegion": "region-5158",
+          "discoveryGained": 0
+        }
+      },
+      "army": {
+        "initialUnits": {},
+        "initialEmpty": true,
+        "locationBefore": {
+          "x": 105158,
+          "y": 0
+        },
+        "recruited": true,
+        "unitsAfterRecruit": {
+          "militia": 10
+        },
+        "march": {
+          "to": "region-4963",
+          "plannedMs": 30000,
+          "settleLagMs": 3744,
+          "arrivedX": 104963,
+          "arrivedY": 0,
+          "compositionPreserved": true
+        },
+        "return": {
+          "plannedMs": 30000,
+          "settleLagMs": 0,
+          "backAtCapital": true,
+          "compositionPreserved": true
+        }
+      },
+      "negatives": [
+        {
+          "test": "invalid scout target",
+          "status": 409,
+          "expected": "400/409",
+          "ok": true
+        },
+        {
+          "test": "recall without destination",
+          "status": 400,
+          "expected": "400",
+          "ok": true
+        },
+        {
+          "test": "mixed march payload",
+          "status": 400,
+          "expected": "400",
+          "ok": true
+        },
+        {
+          "test": "unauthenticated army read",
+          "status": 401,
+          "expected": "401",
+          "ok": true
+        }
+      ],
+      "db": {
+        "ownedRegions": 6,
+        "capitals": 1,
+        "discoveries": 12,
+        "heroCount": 1,
+        "scoutRegion": "region-5158",
+        "armyLocation": {
+          "x": 105158,
+          "y": 0
+        },
+        "armyUnits": 10,
+        "missionStatuses": {
+          "COMPLETE": 2,
+          "RETURNED": 2
+        },
+        "resources": {
+          "gems": 5,
+          "stone": 150,
+          "wood": 100,
+          "food": 249.909022,
+          "gold": 150
+        }
+      },
+      "dbMatchesApi": true
+    },
+    {
+      "email": "realmqa9c.09@example.com",
+      "displayName": "Realm9C09",
+      "playerId": "f33df2ad-086f-478c-8dd4-2c9f8f077ae7",
+      "spawnIndex": 4,
+      "capital": "region-4980",
+      "login": {
+        "ok": true,
+        "identityStable": true,
+        "secondSessionOk": true
+      },
+      "resources": {
+        "start": {
+          "gold": 400,
+          "wood": 200,
+          "stone": 200,
+          "food": 300,
+          "gems": 5
+        },
+        "afterHq": {
+          "food": 300,
+          "gems": 5,
+          "gold": 250,
+          "wood": 100,
+          "stone": 150
+        },
+        "afterRecruit": {
+          "gems": 5,
+          "food": 249.999968,
+          "gold": 150,
+          "stone": 150,
+          "wood": 100
+        }
+      },
+      "scout": {
+        "hqBuilt": true,
+        "hqRegion": "region-4980",
+        "scoutAtHq": true,
+        "missions": [
+          {
+            "target": "region-5566",
+            "plannedMs": 25000,
+            "settleLagMs": 256,
+            "status": "COMPLETE",
+            "discoveryGain": 1
+          },
+          {
+            "target": "region-5972",
+            "plannedMs": 15000,
+            "settleLagMs": 258,
+            "status": "COMPLETE",
+            "discoveryGain": 1
+          }
+        ],
+        "recallPrevious": {
+          "target": "region-5566",
+          "requested": "previous",
+          "teleported": false,
+          "plannedMs": 10000,
+          "settleLagMs": 534,
+          "finalRegion": "region-5566",
+          "discoveryGained": 0
+        },
+        "recallHq": {
+          "target": "region-4980",
+          "requested": "hq",
+          "teleported": false,
+          "plannedMs": 20000,
+          "settleLagMs": 248,
+          "finalRegion": "region-4980",
+          "discoveryGained": 0
+        }
+      },
+      "army": {
+        "initialUnits": {},
+        "initialEmpty": true,
+        "locationBefore": {
+          "x": 104980,
+          "y": 0
+        },
+        "recruited": true,
+        "unitsAfterRecruit": {
+          "militia": 10
+        },
+        "march": {
+          "to": "region-4182",
+          "plannedMs": 30000,
+          "settleLagMs": 3536,
+          "arrivedX": 104182,
+          "arrivedY": 0,
+          "compositionPreserved": true
+        },
+        "return": {
+          "plannedMs": 30000,
+          "settleLagMs": 0,
+          "backAtCapital": true,
+          "compositionPreserved": true
+        }
+      },
+      "negatives": [
+        {
+          "test": "invalid scout target",
+          "status": 409,
+          "expected": "400/409",
+          "ok": true
+        },
+        {
+          "test": "recall without destination",
+          "status": 400,
+          "expected": "400",
+          "ok": true
+        },
+        {
+          "test": "mixed march payload",
+          "status": 400,
+          "expected": "400",
+          "ok": true
+        },
+        {
+          "test": "unauthenticated army read",
+          "status": 401,
+          "expected": "401",
+          "ok": true
+        }
+      ],
+      "db": {
+        "ownedRegions": 6,
+        "capitals": 1,
+        "discoveries": 12,
+        "heroCount": 1,
+        "scoutRegion": "region-4980",
+        "armyLocation": {
+          "x": 104980,
+          "y": 0
+        },
+        "armyUnits": 10,
+        "missionStatuses": {
+          "COMPLETE": 2,
+          "RETURNED": 2
+        },
+        "resources": {
+          "gems": 5,
+          "stone": 150,
+          "food": 249.895768,
+          "gold": 150,
+          "wood": 100
+        }
+      },
+      "dbMatchesApi": true
+    }
+  ],
+  "isolation": {
+    "armyIdsDiffer": true,
+    "armyLocationsDiffer": true,
+    "foreignCancelStatus": null,
+    "foreignScoutStatus": 409,
+    "aSeesNoBOnlyRegion": true,
+    "bOnlyRegionsCount": 12,
+    "aArmyOwnerMatches": true,
+    "thirdAccountIdentity": "d015d983-e6ec-4c5f-b5ee-973090b3c702"
+  },
+  "databaseIntegrity": {
+    "users": 9,
+    "players": 9,
+    "spawn_reserved": 9,
+    "players_without_6_regions": 0,
+    "players_without_capital": 0,
+    "duplicate_region_owners": 0,
+    "tiles": 7482,
+    "edges": 19980,
+    "spawns": 10,
+    "spawnTiles": 60
+  },
+  "gameplayFailures": [],
+  "harnessErrors": [],
+  "negativeResults": [
+    {
+      "account": "Realm9C07",
+      "test": "invalid scout target",
+      "status": 409,
+      "expected": "400|409",
+      "ok": true
+    },
+    {
+      "account": "Realm9C07",
+      "test": "recall without destination",
+      "status": 400,
+      "expected": "400",
+      "ok": true
+    },
+    {
+      "account": "Realm9C07",
+      "test": "mixed march payload",
+      "status": 400,
+      "expected": "400",
+      "ok": true
+    },
+    {
+      "account": "Realm9C07",
+      "test": "unauthenticated army read",
+      "status": 401,
+      "expected": "401",
+      "ok": true
+    },
+    {
+      "account": "Realm9C08",
+      "test": "invalid scout target",
+      "status": 409,
+      "expected": "400|409",
+      "ok": true
+    },
+    {
+      "account": "Realm9C08",
+      "test": "recall without destination",
+      "status": 400,
+      "expected": "400",
+      "ok": true
+    },
+    {
+      "account": "Realm9C08",
+      "test": "mixed march payload",
+      "status": 400,
+      "expected": "400",
+      "ok": true
+    },
+    {
+      "account": "Realm9C08",
+      "test": "unauthenticated army read",
+      "status": 401,
+      "expected": "401",
+      "ok": true
+    },
+    {
+      "account": "Realm9C04",
+      "test": "invalid scout target",
+      "status": 409,
+      "expected": "400|409",
+      "ok": true
+    },
+    {
+      "account": "Realm9C04",
+      "test": "recall without destination",
+      "status": 400,
+      "expected": "400",
+      "ok": true
+    },
+    {
+      "account": "Realm9C04",
+      "test": "mixed march payload",
+      "status": 400,
+      "expected": "400",
+      "ok": true
+    },
+    {
+      "account": "Realm9C04",
+      "test": "unauthenticated army read",
+      "status": 401,
+      "expected": "401",
+      "ok": true
+    },
+    {
+      "account": "Realm9C03",
+      "test": "invalid scout target",
+      "status": 409,
+      "expected": "400|409",
+      "ok": true
+    },
+    {
+      "account": "Realm9C03",
+      "test": "recall without destination",
+      "status": 400,
+      "expected": "400",
+      "ok": true
+    },
+    {
+      "account": "Realm9C03",
+      "test": "mixed march payload",
+      "status": 400,
+      "expected": "400",
+      "ok": true
+    },
+    {
+      "account": "Realm9C03",
+      "test": "unauthenticated army read",
+      "status": 401,
+      "expected": "401",
+      "ok": true
+    },
+    {
+      "account": "Realm9C06",
+      "test": "invalid scout target",
+      "status": 409,
+      "expected": "400|409",
+      "ok": true
+    },
+    {
+      "account": "Realm9C06",
+      "test": "recall without destination",
+      "status": 400,
+      "expected": "400",
+      "ok": true
+    },
+    {
+      "account": "Realm9C01",
+      "test": "invalid scout target",
+      "status": 409,
+      "expected": "400|409",
+      "ok": true
+    },
+    {
+      "account": "Realm9C06",
+      "test": "mixed march payload",
+      "status": 400,
+      "expected": "400",
+      "ok": true
+    },
+    {
+      "account": "Realm9C01",
+      "test": "recall without destination",
+      "status": 400,
+      "expected": "400",
+      "ok": true
+    },
+    {
+      "account": "Realm9C01",
+      "test": "mixed march payload",
+      "status": 400,
+      "expected": "400",
+      "ok": true
+    },
+    {
+      "account": "Realm9C01",
+      "test": "unauthenticated army read",
+      "status": 401,
+      "expected": "401",
+      "ok": true
+    },
+    {
+      "account": "Realm9C06",
+      "test": "unauthenticated army read",
+      "status": 401,
+      "expected": "401",
+      "ok": true
+    },
+    {
+      "account": "Realm9C09",
+      "test": "invalid scout target",
+      "status": 409,
+      "expected": "400|409",
+      "ok": true
+    },
+    {
+      "account": "Realm9C09",
+      "test": "recall without destination",
+      "status": 400,
+      "expected": "400",
+      "ok": true
+    },
+    {
+      "account": "Realm9C09",
+      "test": "mixed march payload",
+      "status": 400,
+      "expected": "400",
+      "ok": true
+    },
+    {
+      "account": "Realm9C09",
+      "test": "unauthenticated army read",
+      "status": 401,
+      "expected": "401",
+      "ok": true
+    },
+    {
+      "account": "Realm9C02",
+      "test": "invalid scout target",
+      "status": 409,
+      "expected": "400|409",
+      "ok": true
+    },
+    {
+      "account": "Realm9C02",
+      "test": "recall without destination",
+      "status": 400,
+      "expected": "400",
+      "ok": true
+    },
+    {
+      "account": "Realm9C05",
+      "test": "invalid scout target",
+      "status": 409,
+      "expected": "400|409",
+      "ok": true
+    },
+    {
+      "account": "Realm9C02",
+      "test": "mixed march payload",
+      "status": 400,
+      "expected": "400",
+      "ok": true
+    },
+    {
+      "account": "Realm9C05",
+      "test": "recall without destination",
+      "status": 400,
+      "expected": "400",
+      "ok": true
+    },
+    {
+      "account": "Realm9C02",
+      "test": "unauthenticated army read",
+      "status": 401,
+      "expected": "401",
+      "ok": true
+    },
+    {
+      "account": "Realm9C05",
+      "test": "mixed march payload",
+      "status": 400,
+      "expected": "400",
+      "ok": true
+    },
+    {
+      "account": "Realm9C05",
+      "test": "unauthenticated army read",
+      "status": 401,
+      "expected": "401",
+      "ok": true
+    }
+  ],
+  "latency": [
+    {
+      "endpoint": "GET /api/world/scout",
+      "n": 83,
+      "p50": 22,
+      "p95": 2034,
+      "max": 3001
+    },
+    {
+      "endpoint": "GET /api/army",
+      "n": 74,
+      "p50": 242,
+      "p95": 1021,
+      "max": 1752
+    },
+    {
+      "endpoint": "GET /api/attacks",
+      "n": 71,
+      "p50": 7,
+      "p95": 992,
+      "max": 1826
+    },
+    {
+      "endpoint": "GET /api/players/me",
+      "n": 30,
+      "p50": 738,
+      "p95": 2497,
+      "max": 3742
+    },
+    {
+      "endpoint": "POST /api/world/scout/missions",
+      "n": 28,
+      "p50": 493,
+      "p95": 2144,
+      "max": 2214
+    },
+    {
+      "endpoint": "GET /api/economy",
+      "n": 27,
+      "p50": 1737,
+      "p95": 2235,
+      "max": 2240
+    },
+    {
+      "endpoint": "POST /api/world/scout/recall",
+      "n": 27,
+      "p50": 223,
+      "p95": 744,
+      "max": 754
+    },
+    {
+      "endpoint": "GET /api/auth/csrf",
+      "n": 18,
+      "p50": 500,
+      "p95": 2071,
+      "max": 2071
+    },
+    {
+      "endpoint": "POST /api/auth/login",
+      "n": 18,
+      "p50": 1023,
+      "p95": 5529,
+      "max": 5529
+    },
+    {
+      "endpoint": "POST /api/attacks",
+      "n": 18,
+      "p50": 284,
+      "p95": 1264,
+      "max": 1264
+    },
+    {
+      "endpoint": "GET /api/world/regionmap",
+      "n": 9,
+      "p50": 2034,
+      "p95": 4013,
+      "max": 4013
+    },
+    {
+      "endpoint": "POST /api/army/recruit",
+      "n": 9,
+      "p50": 22,
+      "p95": 494,
+      "max": 494
+    },
+    {
+      "endpoint": "POST /api/attacks/return",
+      "n": 9,
+      "p50": 31,
+      "p95": 262,
+      "max": 262
+    },
+    {
+      "endpoint": "POST /api/world/regions/region-4258/buildings",
+      "n": 1,
+      "p50": 288,
+      "p95": 288,
+      "max": 288
+    },
+    {
+      "endpoint": "POST /api/world/regions/region-5781/buildings",
+      "n": 1,
+      "p50": 2049,
+      "p95": 2049,
+      "max": 2049
+    },
+    {
+      "endpoint": "POST /api/world/regions/region-6683/buildings",
+      "n": 1,
+      "p50": 269,
+      "p95": 269,
+      "max": 269
+    },
+    {
+      "endpoint": "POST /api/world/regions/region-6085/buildings",
+      "n": 1,
+      "p50": 2286,
+      "p95": 2286,
+      "max": 2286
+    },
+    {
+      "endpoint": "POST /api/world/regions/region-282/buildings",
+      "n": 1,
+      "p50": 2295,
+      "p95": 2295,
+      "max": 2295
+    },
+    {
+      "endpoint": "POST /api/world/regions/region-6416/buildings",
+      "n": 1,
+      "p50": 2275,
+      "p95": 2275,
+      "max": 2275
+    },
+    {
+      "endpoint": "POST /api/world/regions/region-4662/buildings",
+      "n": 1,
+      "p50": 2273,
+      "p95": 2273,
+      "max": 2273
+    },
+    {
+      "endpoint": "POST /api/world/regions/region-5158/buildings",
+      "n": 1,
+      "p50": 2041,
+      "p95": 2041,
+      "max": 2041
+    },
+    {
+      "endpoint": "POST /api/world/regions/region-4980/buildings",
+      "n": 1,
+      "p50": 2020,
+      "p95": 2020,
+      "max": 2020
+    }
+  ],
+  "statusHistogram": [
+    {
+      "key": "GET /api/world/scout 200",
+      "n": 83
+    },
+    {
+      "key": "GET /api/attacks 200",
+      "n": 71
+    },
+    {
+      "key": "GET /api/army 200",
+      "n": 65
+    },
+    {
+      "key": "GET /api/players/me 200",
+      "n": 30
+    },
+    {
+      "key": "GET /api/economy 200",
+      "n": 27
+    },
+    {
+      "key": "GET /api/auth/csrf 200",
+      "n": 18
+    },
+    {
+      "key": "POST /api/auth/login 200",
+      "n": 18
+    },
+    {
+      "key": "POST /api/world/scout/missions 200",
+      "n": 18
+    },
+    {
+      "key": "POST /api/world/scout/recall 200",
+      "n": 18
+    },
+    {
+      "key": "POST /api/world/scout/missions 409",
+      "n": 10
+    },
+    {
+      "key": "GET /api/world/regionmap 200",
+      "n": 9
+    },
+    {
+      "key": "POST /api/army/recruit 201",
+      "n": 9
+    },
+    {
+      "key": "POST /api/attacks 201",
+      "n": 9
+    },
+    {
+      "key": "POST /api/attacks/return 200",
+      "n": 9
+    },
+    {
+      "key": "POST /api/world/scout/recall 400",
+      "n": 9
+    },
+    {
+      "key": "POST /api/attacks 400",
+      "n": 9
+    },
+    {
+      "key": "GET /api/army 401",
+      "n": 9
+    },
+    {
+      "key": "POST /api/world/regions/region-4258/buildings 201",
+      "n": 1
+    },
+    {
+      "key": "POST /api/world/regions/region-5781/buildings 201",
+      "n": 1
+    },
+    {
+      "key": "POST /api/world/regions/region-6683/buildings 201",
+      "n": 1
+    },
+    {
+      "key": "POST /api/world/regions/region-6085/buildings 201",
+      "n": 1
+    },
+    {
+      "key": "POST /api/world/regions/region-282/buildings 201",
+      "n": 1
+    },
+    {
+      "key": "POST /api/world/regions/region-6416/buildings 201",
+      "n": 1
+    },
+    {
+      "key": "POST /api/world/regions/region-4662/buildings 201",
+      "n": 1
+    },
+    {
+      "key": "POST /api/world/regions/region-5158/buildings 201",
+      "n": 1
+    },
+    {
+      "key": "POST /api/world/regions/region-4980/buildings 201",
+      "n": 1
+    }
+  ],
+  "throughputPerMinute": 147
+}

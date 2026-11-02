@@ -1,0 +1,56 @@
+
+[1m[46m RUN [49m[22m [36mv3.2.7 [39m[90mE:/down/chrom/كنترول شفت ان/apps/server[39m
+
+{"level":30,"time":1791734974785,"pid":20676,"hostname":"SHEKO","reqId":"req-1","req":{"method":"GET","url":"/api/auth/csrf","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791734974796,"pid":20676,"hostname":"SHEKO","reqId":"req-1","res":{"statusCode":200},"responseTime":9.465800000000172,"msg":"request completed"}
+{"level":30,"time":1791734974796,"pid":20676,"hostname":"SHEKO","reqId":"req-2","req":{"method":"POST","url":"/api/auth/register","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791734974825,"pid":20676,"hostname":"SHEKO","reqId":"req-2","res":{"statusCode":201},"responseTime":28.39930000000004,"msg":"request completed"}
+{"level":30,"time":1791734974825,"pid":20676,"hostname":"SHEKO","reqId":"req-3","req":{"method":"POST","url":"/api/auth/login","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791734974847,"pid":20676,"hostname":"SHEKO","reqId":"req-3","res":{"statusCode":200},"responseTime":21.537399999999707,"msg":"request completed"}
+{"level":30,"time":1791734974847,"pid":20676,"hostname":"SHEKO","reqId":"req-4","req":{"method":"POST","url":"/api/players","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791734974871,"pid":20676,"hostname":"SHEKO","reqId":"req-4","res":{"statusCode":201},"responseTime":24.12519999999995,"msg":"request completed"}
+{"level":30,"time":1791734974874,"pid":20676,"hostname":"SHEKO","reqId":"req-5","req":{"method":"GET","url":"/api/auth/csrf","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791734974874,"pid":20676,"hostname":"SHEKO","reqId":"req-5","res":{"statusCode":200},"responseTime":0.377100000000155,"msg":"request completed"}
+{"level":30,"time":1791734974874,"pid":20676,"hostname":"SHEKO","reqId":"req-6","req":{"method":"POST","url":"/api/auth/register","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791734974893,"pid":20676,"hostname":"SHEKO","reqId":"req-6","res":{"statusCode":201},"responseTime":18.103200000000015,"msg":"request completed"}
+{"level":30,"time":1791734974893,"pid":20676,"hostname":"SHEKO","reqId":"req-7","req":{"method":"POST","url":"/api/auth/login","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791734974911,"pid":20676,"hostname":"SHEKO","reqId":"req-7","res":{"statusCode":200},"responseTime":18.33159999999998,"msg":"request completed"}
+{"level":30,"time":1791734974912,"pid":20676,"hostname":"SHEKO","reqId":"req-8","req":{"method":"POST","url":"/api/players","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791734974928,"pid":20676,"hostname":"SHEKO","reqId":"req-8","res":{"statusCode":201},"responseTime":16.567399999999907,"msg":"request completed"}
+{"level":30,"time":1791734974934,"pid":20676,"hostname":"SHEKO","reqId":"req-9","req":{"method":"POST","url":"/api/trades","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791734974936,"pid":20676,"hostname":"SHEKO","reqId":"req-9","res":{"statusCode":400},"responseTime":2.278200000000197,"msg":"request completed"}
+ [31m❯[39m tests/trading.test.ts [2m([22m[2m5 tests[22m[2m | [22m[31m1 failed[39m[2m | [22m[33m4 skipped[39m[2m)[22m[33m 751[2mms[22m[39m
+   [2m[90m↓[39m[22m caravan trading (Phase 24)[2m > [22msettles items and gold atomically after both deliveries and both confirms
+[31m   [31m×[31m caravan trading (Phase 24)[2m > [22mgold-only trades still ride wagons to the castle[39m[33m 750[2mms[22m[39m
+[31m     → expected 400 to be 201 // Object.is equality[39m
+   [2m[90m↓[39m[22m caravan trading (Phase 24)[2m > [22mexpiry refunds both sides without settling
+   [2m[90m↓[39m[22m caravan trading (Phase 24)[2m > [22man intercepted delivery fails the trade and refunds the surviving side
+   [2m[90m↓[39m[22m caravan trading (Phase 24)[2m > [22mthird parties cannot touch a trade
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m tests/trading.test.ts[2m > [22mcaravan trading (Phase 24)[2m > [22mgold-only trades still ride wagons to the castle
+[31m[1mAssertionError[22m: expected 400 to be 201 // Object.is equality[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[32m- 201[39m
+[31m+ 400[39m
+
+[36m [2m❯[22m tests/trading.test.ts:[2m154:29[22m[39m
+    [90m152| [39m
+    [90m153| [39m    const prop = await propose(app, a, "GoldBen", castle.id, { items: …
+    [90m154| [39m    [34mexpect[39m(prop[33m.[39mstatusCode)[33m.[39m[34mtoBe[39m([34m201[39m)[33m;[39m
+    [90m   | [39m                            [31m^[39m
+    [90m155| [39m    [35mconst[39m tradeId [33m=[39m prop[33m.[39m[34mjson[39m()[33m.[39mdata[33m.[39mid [35mas[39m string[33m;[39m
+    [90m156| [39m    expect((await app.inject({ method: "POST", url: `/api/trades/${tra…
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[33m4 skipped[39m[90m (5)[39m
+[2m   Start at [22m 19:09:32
+[2m   Duration [22m 2.23s[2m (transform 593ms, setup 41ms, collect 1.13s, tests 751ms, environment 0ms, prepare 127ms)[22m
+

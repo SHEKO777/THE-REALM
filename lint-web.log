@@ -1,0 +1,24 @@
+
+E:\down\chrom\كنترول شفت ان\apps\web\src\components\MapViewport.tsx
+  153:6  warning  React Hook useMemo has a missing dependency: 'attacksQuery.data'. Either include it or remove the dependency array                                                    react-hooks/exhaustive-deps
+  164:6  warning  React Hook useMemo has missing dependencies: 'regionsQuery.data?.myRegionIndex' and 'regionsQuery.data?.regions'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+
+E:\down\chrom\كنترول شفت ان\apps\web\src\features\map\AttackSection.tsx
+  54:6  warning  React Hook useMemo has missing dependencies: 'armyQuery.data?.mercenaryUnits' and 'armyQuery.data?.units'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+
+E:\down\chrom\كنترول شفت ان\apps\web\src\features\player\CreateCharacterPage.tsx
+  42:20  warning  Compilation Skipped: Use of incompatible library
+
+This API returns functions which cannot be memoized without leading to stale UI. To prevent this, by default React Compiler will skip memoizing this component/hook. However, you may see issues if values from this API are passed to other components/hooks that are memoized.
+
+E:\down\chrom\كنترول شفت ان\apps\web\src\features\player\CreateCharacterPage.tsx:42:20
+  40 |     defaultValues: { classId: "warden" },
+  41 |   });
+> 42 |   const selected = watch("classId");
+     |                    ^^^^^ React Hook Form's `useForm()` API returns a `watch()` function which cannot be memoized safely.
+  43 |
+  44 |   return (
+  45 |     <main className="mx-auto grid w-full max-w-2xl gap-5 p-4 sm:p-6">  react-hooks/incompatible-library
+
+✖ 4 problems (0 errors, 4 warnings)
+

@@ -1,0 +1,139 @@
+{
+  "phase": 10,
+  "date": "2026-10-16",
+  "scope": "Version B only (worldB.ts region generation + MapPageB.tsx render layer)",
+  "world": {
+    "WORLD_W": 3878,
+    "WORLD_H": 2370,
+    "SCALE": 2,
+    "landBBox": [132, 32, 3662, 2284],
+    "mainRingBBox": [294, 32, 3662, 2246],
+    "voidBBox": [1620, 814, 2266, 1452],
+    "voidCenter": [1928, 1146],
+    "landArea": 4033228,
+    "islands": 11,
+    "holes": 5,
+    "mainRingVerts": 1438,
+    "fitZoom": 1.203986664079451,
+    "fitViewBox": "-110 -425.48295454545473 4098 3220.9659090909095"
+  },
+  "regionCount": {
+    "before": { "regions": 1500, "signature": "2106561866", "seedSeparation": 34, "source": "metrics-before-phase10.json (pre-change checkpoint source)" },
+    "after": { "regions": 4000, "signature": "3543538630", "seedSeparation": 21, "source": "metrics-after-phase10.json (live source) + live DOM" },
+    "signatureNote": "3543538630 is byte-identical to the Phase 8 4,000-region geometry signature - the same deterministic Voronoi set was restored, not a rewritten world."
+  },
+  "noResizeProof": {
+    "unchanged": ["WORLD_W", "WORLD_H", "landBBox", "mainRingBBox", "voidBBox", "voidCenter", "landArea", "islands", "holes", "mainRingVerts", "fitZoom", "fitViewBox"],
+    "worldBTracedSha256Unchanged": true,
+    "AppTsxSha256Unchanged": true
+  },
+  "geometryValidation": {
+    "count": 4000,
+    "unique": 4000,
+    "emptyRegions": 0,
+    "landSamples": 20000,
+    "landCoveredExactlyOnce": 20000,
+    "landCoveredZeroTimes": 0,
+    "landCoveredTwiceOrMore": 0,
+    "seaSamples": 4000,
+    "seaWronglyCovered": 0,
+    "voidSamples": 275,
+    "voidWronglyCovered": 0,
+    "areaConservationDeltaPct": 0.0,
+    "areaMin": 116.72585000051185,
+    "areaMedian": 985.4896346572787,
+    "areaMax": 2544.056199999526,
+    "regionsUnder50Units2": 0,
+    "regionsOver8000Units2": 0,
+    "triangulationError": 5.951733997972119e-16,
+    "holeStructure": "OK: Void aligned, islet on land, 4 lakes inside mainland"
+  },
+  "domVerification": {
+    "method": "FNV-1a hash over sorted (id + '|' + d) for every path[id^=region-] in the live map SVG, compared with the same computation over getWorldB() from the compiled source",
+    "domCount": 4000,
+    "genCount": 4000,
+    "domUniqueIds": 4000,
+    "contiguousIds0toN": true,
+    "domFnvHash": 3081937002,
+    "genFnvHash": 3081937002,
+    "domTotalDChars": 561738,
+    "genTotalDChars": 561738,
+    "verdict": "DOM renders exactly the generated 4,000 regions (no missing, hidden or extra geometry)"
+  },
+  "selectionTests": {
+    "method": "for each region, an interior point (bbox candidate -> isPointInFill), screen-projected, real pointerdown/pointerup dispatched on the element from elementFromPoint; then window.__mapB.selected and the highlight path d compared",
+    "perRegionSweep": { "tested": 4000, "ok": 4000, "noInteriorPoint": 0, "selectedMismatch": 0, "overlayDMismatch": 0, "chunksMs": [2341, 13515, 12376, 13361] },
+    "seaClears": { "point1_world_60_60": { "hit": "svg", "selected": null }, "point2_world_3800_2300": { "hit": "svg", "selected": null } },
+    "voidInert": { "centre_world_1928_1146": { "hit": "path(data-void)", "selectionUnchanged": true }, "rimInside_world_2228_1146": { "hit": "path(data-void)", "selectionUnchanged": true } },
+    "landOutsideVoidRim": { "radius": 336, "directionsSelectingARegion": "6 of 8 (the 2 misses fall on non-land holes/lakes and correctly do not select)" },
+    "dragPansWithoutSelecting": { "viewBoxMoved": true, "dx": 110, "dy": 279, "selectionUnchanged": true },
+    "zoomLimits": { "floorEqualsFit": true, "fitZoom": 1.2, "capZOOM_MAX": 40 },
+    "reset": { "returnsToFit": true }
+  },
+  "isletRootCauseAndFix": {
+    "islet": { "worldCentre": [2024, 2184], "tracedIslandIdx": 0, "islandBBox": [1920, 1938, 2128, 2284], "islandVerts": 136 },
+    "beforeFix": {
+      "selectionStateChanged": true,
+      "highlightPixelsChanged": 0,
+      "changedPixelsOutOf": 1131600,
+      "controlWithDecoHidden": { "changedPixels": 82781, "avgDelta": 83 },
+      "verdict": "clicking the islet DID select the region, but the opaque 4-band bullseye decoration was painted after the region layer and completely covered the gold selection highlight -> zero visual feedback"
+    },
+    "landCoverageCheck": { "landSamples": 7208, "landWithoutRegion": 0, "verdict": "the islet is fully partitioned; regions track land exactly at every radius (deco discs overhang real land visually, but that sea area correctly clears selection)" },
+    "fix": "the selection highlight was moved out of RegionLayer and is now rendered as the LAST child of the map SVG, after the decoration group (pointer-events:none)",
+    "afterFix": {
+      "paintOrder": { "decoGroupIndex": 4004, "highlightIndex": 4005, "isLastChild": true, "totalChildren": 4006 },
+      "fitViewDiffChangedPixels": 155,
+      "closeupDiffChangedPixels": 43363,
+      "dMatchesSelectedRegion": true,
+      "highlightPointerEvents": "none"
+    }
+  },
+  "brownOverlaysRemoval": {
+    "source": "MapPageB.tsx decoration group: deco.branches.map -> path stroke=\"#321d16\" (brown lines) and ridgePath (ridgeTeethPath sawtooth) -> path fill=\"#6a472a\" (brown triangles)",
+    "removed": ["branches line renderer (24 polylines)", "ridge sawtooth renderer + ridgeTeethPath() + ridgePath memo"],
+    "dataKeptIntact": { "worldB.decorations.branches": 24, "worldB.decorations.ridge": 14, "note": "only the render layer was disabled; the underlying decoration data and the region generator are untouched" },
+    "domAfter": { "elementsWithBranchStroke_321d16": 0, "elementsWithRidgeFill_6a472a": 0, "decoGroupChildren": ["circle:#c7bfe6 (lavender city marker)", "path:#3e3125", "path:#7ba6b4", "path:#25af48", "path:#a39990 (ringed islet)", "circle:#ccc2e5"], "whitePinkDots": 0 },
+    "brownRegionsPreserved": { "totalRegions": 4000, "unknownFills": 0, "brownFamilyRegions": 631, "brownFillCounts": { "#5c3a24": 156, "#6d4527": 156, "#7c5030": 155, "#8b5a32": 164 }, "brownPlusSalmonTanRegions": 1344, "familyTotals": { "green": 562, "darkGreen": 208, "mint": 336, "lime": 415, "gold": 198, "cream": 62, "salmon": 713, "brown": 631, "purple": 213, "sage": 348, "blue": 204, "olive": 110 } }
+  },
+  "phase9Preservation": {
+    "svgLayers": 3,
+    "layerChildren": [4, 4006, 2],
+    "animatedElements": 5,
+    "animations": [
+      { "class": "p9-drift-a", "animationName": "p9-drift-a", "duration": "90s" },
+      { "class": "p9-drift-b", "animationName": "p9-drift-b", "duration": "130s" },
+      { "class": "p9-void-spin-rev", "animationName": "p9-spin", "duration": "150s" },
+      { "class": "p9-void-spin", "animationName": "p9-spin", "duration": "80s" },
+      { "class": "p9-void-breathe", "animationName": "p9-breathe", "duration": "7s" }
+    ],
+    "animationPlayStateObserved": "paused (correct: document.hidden is true in this session, so the Phase 9 visibility pause class is active)",
+    "prefersReducedMotionRulePresent": true,
+    "pauseClassRuleOccurrences": 5,
+    "whitePinkDots": 0,
+    "seaColor": "#0f3d47 (unchanged)",
+    "voidBlackHoleGradientsPresent": true
+  },
+  "minimap": { "present": true, "ariaLabel": "Minimap", "children": ["silhouette path", "void path", "viewport indicator rect (gold 0.08)"], "clickMovedMainView": true, "centreBefore": [1939, 1185], "centreAfter": [2049, 1610] },
+  "resize": {
+    "method": "container height 830 -> 430 px, then window resize event (ResizeObserver delivery needs frames and the page is hidden)",
+    "resizedViewBox": "-1241.2790697674423 -110 6360.5581395348845 2590",
+    "resizedAspect": 2.456,
+    "overlaysSynced": true,
+    "restoredViewBox": "-110 -425.48295454545473 4098 3220.9659090909095",
+    "restoredMatchesInitial": true,
+    "selectionStillWorks": "region-1311"
+  },
+  "toolchain": {
+    "tsc": "exit 0",
+    "eslintChangedFiles": "exit 0",
+    "productionBuild": "exit 0 (only the pre-existing 592.47 kB chunk > 500 kB warning)",
+    "webVitest": "no test files in apps/web (pre-existing; vitest exits 1 with 'No test files found')",
+    "browserConsole": { "errors": 0, "warnings": 0 }
+  },
+  "limitations": [
+    "The desktop window is hidden in this session: requestAnimationFrame never fires and browser.screenshot is blocked, so evidence images were produced by rasterising the live map SVG in-page (canvas) and the animations could not be FPS-measured; no FPS claim is made.",
+    "ResizeObserver re-fit delivery could not be exercised while hidden (frame-driven); the equivalent window-resize path was used and behaved correctly.",
+    "The 'brown regions preserved' count is a live DOM count of palette-coloured region paths; the palette code itself (worldB.ts PALETTE) was not modified."
+  ]
+}

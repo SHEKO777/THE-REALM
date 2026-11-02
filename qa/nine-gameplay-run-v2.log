@@ -1,0 +1,18 @@
+database 'the_realm_test' on ::1 | api http://localhost:3001 -> {"status":"ok","db":"up","time":"2026-11-01T19:15:52.187Z"}
+running 9 accounts in parallel (4 req/s budget, staggered)
+
+=== summary (174866 ms, 9 accounts, 9 suites passed) ===
+Realm9C01 spawn  4 region-4980 | hq true | m1 region-5566 lag 245ms | m2 region-5972 lag 265ms | prev region-5566 tp=false lag 261ms | hq region-4980 lag 245ms | army 10 march->region-4182 lag 9068ms | home true
+Realm9C02 spawn  9 region-6683 | hq true | m1 region-5770 lag 258ms | m2 region-4045 lag 260ms | prev region-5770 tp=false lag 263ms | hq region-6683 lag 255ms | army 10 march->region-4087 lag 9107ms | home true
+Realm9C03 spawn  6 region-4662 | hq true | m1 region-7177 lag 267ms | m2 region-5569 lag 256ms | prev region-7177 tp=false lag 247ms | hq region-4662 lag 547ms | army 10 march->region-4003 lag 9599ms | home true
+Realm9C04 spawn 10 region-5781 | hq true | m1 region-5693 lag 257ms | m2 region-5452 lag 262ms | prev region-5693 tp=false lag 275ms | hq region-5781 lag 245ms | army 10 march->region-5474 lag 6770ms | home true
+Realm9C05 spawn  8 region-6416 | hq true | m1 region-6738 lag 753ms | m2 region-4859 lag 530ms | prev region-6738 tp=false lag 251ms | hq region-6416 lag 1029ms | army 10 march->region-4040 lag 2391ms | home true
+Realm9C06 spawn  2 region-4258 | hq true | m1 region-4281 lag 268ms | m2 region-6463 lag 251ms | prev region-4281 tp=false lag 290ms | hq region-4258 lag 244ms | army 10 march->region-4208 lag 8530ms | home true
+Realm9C07 spawn  3 region-282 | hq true | m1 region-3585 lag 270ms | m2 region-1275 lag 262ms | prev region-3585 tp=false lag 273ms | hq region-282 lag 261ms | army 10 march->region-2605 lag 3423ms | home true
+Realm9C08 spawn  5 region-5158 | hq true | m1 region-6510 lag 250ms | m2 region-5975 lag 263ms | prev region-6510 tp=false lag 250ms | hq region-5158 lag 297ms | army 10 march->region-4963 lag 3369ms | home true
+Realm9C09 spawn  1 region-6085 | hq true | m1 region-6747 lag 266ms | m2 region-5142 lag 266ms | prev region-6747 tp=false lag 775ms | hq region-6085 lag 261ms | army 10 march->region-5731 lag 9353ms | home true
+
+requests 425 (146/min), 429s 0, retry-after honoured 0
+gameplay failures 0, harness errors 0
+report: qa/nine-account-gameplay-report-v2.json
+RUN_EXIT=0

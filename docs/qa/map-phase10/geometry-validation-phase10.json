@@ -1,0 +1,30 @@
+﻿=== METRICS ===
+{
+  "count": 4000,
+  "unique": 4000,
+  "minArea": 116.72585000051185,
+  "maxArea": 2544.056199999526,
+  "meanArea": 1008.3068849595836,
+  "medianArea": 985.4896346572787,
+  "generationMs": 402,
+  "signature": "3543538630",
+  "emptyRegions": 0,
+  "triangulationError": 5.951733997972119e-16,
+  "seedSeparation": 21
+}
+build wall ms: 404
+landArea: 4033228 world units^2
+mainRing verts: 1438 holes: 63,85,79,47,39 islands: 11
+=== COVERAGE (20,000 land samples: must be covered exactly once) ===
+land samples: 20000 | 0-cover: 0 | 1-cover: 20000 | 2+-cover: 0
+=== SEA + VOID (must never be covered) ===
+sea samples: 4000 | wrongly covered: 0 | void samples: 275 | wrongly covered: 0
+=== HOLE STRUCTURE + VOID ALIGNMENT ===
+Void hole area 323118 vs rim disc 321699 | ratio 1.004
+hole structure OK: Void aligned, islet on land, 4 lakes inside mainland
+=== AREA CONSERVATION ===
+sum(region areas): 4033228 vs landArea 4033228 | delta: 0.0000%
+=== AREA DISTRIBUTION ===
+min 117 p1 413 p50 985 p99 1739 max 2544
+regions < 50 units^2: 0 | > 8000: 0
+=== DETERMINISM (re-import in child process) ===

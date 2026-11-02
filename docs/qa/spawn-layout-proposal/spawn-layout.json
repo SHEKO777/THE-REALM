@@ -1,0 +1,198 @@
+{
+  "phase": 13,
+  "kind": "pre-implementation proposal - 10 coastal spawn layout study (analysis only; no game code changed)",
+  "date": "2026-10-16",
+  "status": "AWAITING USER APPROVAL",
+  "map": {
+    "version": "B (final expanded, Phase 12 result)",
+    "regions": 7482,
+    "mainlandRegions": 7406,
+    "islandComponents": {
+      "southernIsletChain": 51,
+      "westIsland": 21,
+      "rocks": [1, 2, 1]
+    },
+    "voidCenter": [1928, 1146],
+    "voidHoleCentroid": [1929.3, 1147.3],
+    "voidHoleAreaW2": 323118,
+    "coastBBox": [241.9, -526.3, 3662.0, 2824.9],
+    "landRegionMedianAreaW2": 985.8,
+    "mainland300RayRange": { "min": 1566.0, "minBearing": 112.5, "max": 1699.7, "maxBearing": 146.25 }
+  },
+  "method": {
+    "tiles": "Version B presentation regions (region-N); adjacency = exact shared boundary segments (2-dp canonical edge keys); connectivity verified by BFS",
+    "startAreaShape": "6 edge-connected regions; castle tile = region containing the spawn centre; 5 more = nearest adjacent regions by tile centre, rejecting sliver tiles (<420 w2 net) and heavy-vertex cells (>150 vertices); cluster centroid-distance cap 150 wu",
+    "validity": "centre inside coastRing, outside all 6 water holes, exact point-to-segment distance to every water edge >= 30 wu, containing-region quality, 6-region cluster fully in the mainland component",
+    "feasibilityScan": "360 bearings x r = 1750 -> 1150 wu (5 wu steps, 1 wu refine)",
+    "rotationSearch": "all 36 integer offsets of the 36-deg-spaced bearing set; offset 23 deg maximises the minimum per-bearing feasible radius",
+    "radiusToleranceWu": 0.01
+  },
+  "commonRadiusWu": 1642.0,
+  "rotationOffsetDeg": 23,
+  "bearingsDeg": [23, 59, 95, 131, 167, 203, 239, 275, 311, 347],
+  "rmaxAtBearingsWu": [1653, 1664, 1658, 1655, 1651, 1653, 1654, 1652, 1664, 1642],
+  "coastAtBearingWu": [1683.25, 1694.5, 1722.5, 1685.5, 1681.25, 1683.75, 1684.0, 1682.75, 1694.0, 1672.25],
+  "coastGapWu": [41.25, 52.5, 80.5, 43.5, 39.25, 41.75, 42.0, 40.75, 52.0, 30.25],
+  "rmaxAll360": [
+    1642, 1641, 1641, 1642, 1643, 1645, 1646, 1648, 1650, 1651, 1653, 1653, 1653, 1653, 1653, 1653, 1652, 1652, 1651, 1651,
+    1652, 1652, 1653, 1653, 1653, 1653, 1653, 1652, 1650, 1649, 1647, 1646, 1645, 1645, 1644, 1645, 1647, 1648, 1650, 1651,
+    1653, 1654, 1656, 1656, 1656, 1655, 1655, 1654, 1654, 1653, 1653, 1654, 1656, 1657, 1659, 1660, 1662, 1664, 1665, 1664,
+    1663, 1661, 1660, 1658, 1655, 1649, 1643, 1636, 1629, 1620, 1610, 1597, 1584, 1572, 1561, 1551, 1543, 1537, 1539, 1544,
+    1557, 1566, 1590, 1589, 1591, 1564, 1549, 1548, 1561, 1572, 1578, 1578, 1580, 1608, 1632, 1658, 1689, 1661, 1658, 1641,
+    1604, 1607, 1584, 1515, 1455, 1436, 1441, 1449, 1457, 1465, 1482, 1556, 1537, 1519, 1495, 1493, 1506, 1537, 1551, 1568,
+    1557, 1556, 1558, 1578, 1601, 1620, 1631, 1643, 1648, 1650, 1653, 1655, 1657, 1658, 1660, 1662, 1663, 1663, 1662, 1662,
+    1661, 1661, 1661, 1662, 1664, 1667, 1669, 1671, 1672, 1672, 1670, 1669, 1667, 1665, 1664, 1664, 1665, 1665, 1665, 1663,
+    1626, 1663, 1660, 1658, 1655, 1653, 1651, 1651, 1651, 1652, 1653, 1654, 1654, 1653, 1651, 1649, 1647, 1646, 1644, 1645,
+    1647, 1648, 1649, 1651, 1651, 1651, 1650, 1649, 1647, 1646, 1645, 1645, 1644, 1644, 1643, 1643, 1643, 1644, 1646, 1648,
+    1650, 1652, 1654, 1653, 1652, 1651, 1649, 1648, 1647, 1648, 1649, 1651, 1652, 1653, 1653, 1652, 1651, 1649, 1648, 1647,
+    1646, 1646, 1646, 1647, 1648, 1649, 1650, 1651, 1652, 1653, 1654, 1655, 1657, 1657, 1656, 1656, 1656, 1655, 1655, 1654,
+    1652, 1651, 1649, 1648, 1646, 1644, 1640, 1605, 1491, 1338, 1325, 1329, 1328, 1343, 1371, 1383, 1393, 1389, 1388, 1397,
+    1410, 1447, 1479, 1471, 1470, 1471, 1463, 1475, 1526, 1585, 1632, 1644, 1651, 1656, 1657, 1652, 1646, 1637, 1624, 1574,
+    1550, 1542, 1550, 1564, 1487, 1398, 1349, 1321, 1311, 1298, 1289, 1261, 1216, 0, 0, 0, 1203, 1198, 0, 0,
+    0, 1244, 1275, 1299, 1401, 1623, 1654, 1658, 1662, 1664, 1664, 1664, 1663, 1663, 1662, 1662, 1664, 1666, 1669, 1671,
+    1673, 1675, 1676, 1675, 1672, 1633, 1639, 1666, 1664, 1661, 1658, 1657, 1657, 1656, 1656, 1655, 1655, 1655, 1655, 1653,
+    1651, 1649, 1647, 1645, 1644, 1642, 1641, 1642, 1642, 1643, 1644, 1644, 1645, 1645, 1646, 1645, 1644, 1643, 1643, 1642
+  ],
+  "zerosNote": "rmax = 0 means no feasible centre >= 1150 wu on that bearing (deep WNW bay, 6 bearings: 293-295, 298-300)",
+  "spawns": [
+    {
+      "id": "spawn-1", "n": 1, "bearingDeg": 23, "center": [2569.58, -365.47], "radiusMeasuredWu": 1642.001,
+      "castleRegionId": "region-6085", "castleCentroid": [2587.26, -367.28], "castleAreaW2": 1019.7,
+      "members": ["region-5731", "region-6085", "region-6421", "region-6641", "region-6946", "region-7427"],
+      "memberAreasW2": [663, 1020, 838, 722, 991, 540],
+      "edges": [["region-5731","region-6085"],["region-5731","region-6421"],["region-5731","region-6641"],["region-5731","region-7427"],["region-6085","region-6421"],["region-6085","region-6946"],["region-6421","region-6641"],["region-6421","region-6946"]],
+      "cdMaxWu": 37.1, "netAreaW2": 4773, "waterDistCenterWu": 41.4, "bbox": [2522, -417, 2609, -328]
+    },
+    {
+      "id": "spawn-2", "n": 2, "bearingDeg": 59, "center": [3335.47, 300.31], "radiusMeasuredWu": 1642.0,
+      "castleRegionId": "region-4258", "castleCentroid": [3319.54, 303.54], "castleAreaW2": 765.2,
+      "members": ["region-4208", "region-4258", "region-4549", "region-4666", "region-5490", "region-7057"],
+      "memberAreasW2": [908, 765, 967, 767, 646, 728],
+      "edges": [["region-4208","region-4258"],["region-4208","region-4549"],["region-4208","region-5490"],["region-4258","region-4549"],["region-4258","region-4666"],["region-4258","region-5490"],["region-4258","region-7057"],["region-4666","region-7057"],["region-5490","region-7057"]],
+      "cdMaxWu": 39.2, "netAreaW2": 4781, "waterDistCenterWu": 52.5, "bbox": [3283, 256, 3375, 345]
+    },
+    {
+      "id": "spawn-3", "n": 3, "bearingDeg": 95, "center": [3563.75, 1289.11], "radiusMeasuredWu": 1641.998,
+      "castleRegionId": "region-282", "castleCentroid": [3578.29, 1284.15], "castleAreaW2": 1224.8,
+      "members": ["region-219", "region-282", "region-976", "region-2605", "region-2933", "region-3398"],
+      "memberAreasW2": [948, 1225, 888, 1191, 632, 892],
+      "edges": [["region-219","region-2933"],["region-219","region-3398"],["region-282","region-2605"],["region-282","region-2933"],["region-282","region-3398"],["region-976","region-2605"],["region-976","region-3398"],["region-2933","region-3398"]],
+      "cdMaxWu": 45.6, "netAreaW2": 5776, "waterDistCenterWu": 41.9, "bbox": [3505, 1212, 3599, 1336],
+      "note": "all six tiles are legacy regions (east flank kept as traced)"
+    },
+    {
+      "id": "spawn-4", "n": 4, "bearingDeg": 131, "center": [3167.23, 2223.25], "radiusMeasuredWu": 1641.998,
+      "castleRegionId": "region-4980", "castleCentroid": [3163.54, 2231.85], "castleAreaW2": 1047.8,
+      "members": ["region-4182", "region-4264", "region-4306", "region-4794", "region-4980", "region-6228"],
+      "memberAreasW2": [1211, 1016, 1014, 1131, 1048, 761],
+      "edges": [["region-4182","region-4794"],["region-4182","region-4980"],["region-4264","region-4306"],["region-4264","region-4980"],["region-4306","region-4980"],["region-4306","region-6228"],["region-4794","region-4980"],["region-4794","region-6228"],["region-4980","region-6228"]],
+      "cdMaxWu": 47.9, "netAreaW2": 6180, "waterDistCenterWu": 43.4, "bbox": [3126, 2188, 3220, 2288]
+    },
+    {
+      "id": "spawn-5", "n": 5, "bearingDeg": 167, "center": [2297.37, 2745.92], "radiusMeasuredWu": 1642.004,
+      "castleRegionId": "region-5158", "castleCentroid": [2299.31, 2736.46], "castleAreaW2": 735.2,
+      "members": ["region-4963", "region-5158", "region-5345", "region-6404", "region-6923", "region-7014"],
+      "memberAreasW2": [1068, 735, 684, 936, 1112, 480],
+      "edges": [["region-4963","region-5158"],["region-4963","region-5345"],["region-4963","region-6404"],["region-4963","region-7014"],["region-5158","region-5345"],["region-5158","region-6404"],["region-5158","region-6923"],["region-6404","region-6923"],["region-6404","region-7014"]],
+      "cdMaxWu": 35.9, "netAreaW2": 5015, "waterDistCenterWu": 39.3, "bbox": [2264, 2704, 2349, 2789]
+    },
+    {
+      "id": "spawn-6", "n": 6, "bearingDeg": 203, "center": [1286.42, 2657.47], "radiusMeasuredWu": 1642.001,
+      "castleRegionId": "region-4662", "castleCentroid": [1272.43, 2650.65], "castleAreaW2": 945.2,
+      "members": ["region-4003", "region-4212", "region-4662", "region-5872", "region-5914", "region-7099"],
+      "memberAreasW2": [777, 839, 945, 891, 772, 644],
+      "edges": [["region-4003","region-4662"],["region-4003","region-5914"],["region-4212","region-4662"],["region-4212","region-5914"],["region-4212","region-7099"],["region-4662","region-5872"],["region-4662","region-5914"],["region-4662","region-7099"],["region-5872","region-7099"]],
+      "cdMaxWu": 39.9, "netAreaW2": 4867, "waterDistCenterWu": 41.9, "bbox": [1227, 2609, 1324, 2704]
+    },
+    {
+      "id": "spawn-7", "n": 7, "bearingDeg": 239, "center": [520.53, 1991.69], "radiusMeasuredWu": 1642.0,
+      "castleRegionId": "region-6842", "castleCentroid": [510.5, 1986.93], "castleAreaW2": 1092.6,
+      "members": ["region-5480", "region-5499", "region-5536", "region-5747", "region-6586", "region-6842"],
+      "memberAreasW2": [737, 1259, 760, 929, 939, 1093],
+      "edges": [["region-5480","region-5499"],["region-5480","region-6586"],["region-5480","region-6842"],["region-5499","region-6842"],["region-5536","region-5747"],["region-5536","region-6842"],["region-5747","region-6586"],["region-5747","region-6842"],["region-6586","region-6842"]],
+      "cdMaxWu": 38.1, "netAreaW2": 5718, "waterDistCenterWu": 42.1, "bbox": [467, 1931, 568, 2036]
+    },
+    {
+      "id": "spawn-8", "n": 8, "bearingDeg": 275, "center": [292.25, 1002.89], "radiusMeasuredWu": 1641.998,
+      "castleRegionId": "region-6416", "castleCentroid": [311.67, 1002.83], "castleAreaW2": 1135.6,
+      "members": ["region-4040", "region-4200", "region-4957", "region-5838", "region-6416", "region-7160"],
+      "memberAreasW2": [1223, 1091, 1154, 1228, 1136, 602],
+      "edges": [["region-4040","region-4957"],["region-4040","region-6416"],["region-4200","region-4957"],["region-4200","region-5838"],["region-4200","region-6416"],["region-4200","region-7160"],["region-4957","region-5838"],["region-4957","region-6416"],["region-5838","region-7160"]],
+      "cdMaxWu": 47.6, "netAreaW2": 6433, "waterDistCenterWu": 40.5, "bbox": [242, 962, 337, 1062]
+    },
+    {
+      "id": "spawn-9", "n": 9, "bearingDeg": 311, "center": [688.77, 68.75], "radiusMeasuredWu": 1641.998,
+      "castleRegionId": "region-6683", "castleCentroid": [698.25, 70.9], "castleAreaW2": 1153.7,
+      "members": ["region-4087", "region-6109", "region-6253", "region-6376", "region-6683", "region-6911"],
+      "memberAreasW2": [1042, 1043, 946, 738, 1154, 995],
+      "edges": [["region-4087","region-6376"],["region-4087","region-6683"],["region-6109","region-6253"],["region-6109","region-6376"],["region-6109","region-6683"],["region-6109","region-6911"],["region-6253","region-6376"],["region-6376","region-6683"],["region-6683","region-6911"]],
+      "cdMaxWu": 40.6, "netAreaW2": 5918, "waterDistCenterWu": 52.1, "bbox": [629, 5, 721, 123]
+    },
+    {
+      "id": "spawn-10", "n": 10, "bearingDeg": 347, "center": [1558.63, -453.92], "radiusMeasuredWu": 1642.004,
+      "castleRegionId": "region-5781", "castleCentroid": [1557.17, -437.66], "castleAreaW2": 876.7,
+      "members": ["region-5474", "region-5592", "region-5781", "region-6198", "region-6427", "region-7465"],
+      "memberAreasW2": [1508, 1427, 877, 1266, 856, 1103],
+      "edges": [["region-5474","region-5592"],["region-5474","region-5781"],["region-5474","region-6198"],["region-5474","region-6427"],["region-5592","region-5781"],["region-5592","region-6198"],["region-5592","region-7465"],["region-5781","region-6427"],["region-5781","region-7465"]],
+      "cdMaxWu": 53.5, "netAreaW2": 7036, "waterDistCenterWu": 30.3, "bbox": [1511, -500, 1626, -399]
+    }
+  ],
+  "pairwise": {
+    "minCenterDistanceWu": 1014.8,
+    "minCenterPair": [2, 3],
+    "minCenterNote": "all ten consecutive bearing pairs measure 1014.8 wu (= 2R*sin(18)); 1014.8 is the global minimum",
+    "avgCenterDistanceWu": 2303.8,
+    "maxCenterDistanceWu": 3284.0,
+    "minAreaBoundaryDistanceWu": 894.6,
+    "minAreaPair": [7, 8],
+    "perSpawnMinAreaDistanceWu": { "spawn-1": 902.6, "spawn-2": 899.7, "spawn-3": 899.7, "spawn-4": 906.4, "spawn-5": 906.4, "spawn-6": 926.4, "spawn-7": 894.6, "spawn-8": 894.6, "spawn-9": 908.6, "spawn-10": 902.6 }
+  },
+  "validation": {
+    "equalRadiusSpreadWu": 0.006,
+    "toleranceWu": 0.01,
+    "uniqueReservedRegionIds": 60,
+    "totalReservedIds": 60,
+    "overlaps": 0,
+    "bfsConnectivity": "6/6 tiles reachable from the castle tile for all ten spawns",
+    "centroidsOnLand": "60/60",
+    "centersOnLand": "10/10",
+    "internalEdgePairsPerCluster": [8, 9, 8, 9, 9, 9, 9, 9, 9, 9],
+    "legacyTiles": 6,
+    "extensionTiles": 54,
+    "islandsExcluded": "southern islet (51 regions), west island (21), rocks (1+2+1) are untouched and are not spawn candidates (isolated components)"
+  },
+  "tightSectorsAvoided": {
+    "east_104_115": { "rmaxRangeWu": [1436, 1495], "note": "the 112.5 deg coastal dip" },
+    "southwest_248_267": { "rmaxRangeWu": [1325, 1491] },
+    "westNW_284_292": { "rmaxRangeWu": [1216, 1487] },
+    "wnw_293_300": { "rmax": 0, "note": "deep WNW bay; no feasible centre >= 1150 wu" }
+  },
+  "buildingRulesUsed": {
+    "buildingTypes": ["farm", "sawmill", "quarry", "mine", "gem_mine", "warehouse", "barracks"],
+    "slotsPerTile": { "capital": 6, "normal": 3 },
+    "clusterSlotsTotal": 21,
+    "startingResources": { "gold": 400, "wood": 200, "stone": 200, "food": 300, "gems": 5 },
+    "affordableStarterSet": { "buildings": ["farm", "sawmill", "quarry", "mine", "barracks"], "cost": { "gold": 270, "wood": 160, "stone": 120 } },
+    "capitalLandmark": { "radius": 3, "fortification": 12, "note": "anchor tile + transfer footprint radius in the live 50x50 world; the capital consumes its anchor tile only" }
+  },
+  "residuals": [
+    "spawn-10 centre clearance is 30.25 wu (the enforced 30 wu floor); raising the floor to 45 wu would lower the common radius to about 1627 wu",
+    "six bearings (293-300 deg) admit no feasible centre >= 1150 wu (deep WNW bay); avoided by the chosen rotation",
+    "the east-tip needle reaches r ~1743 wu at ~96 deg (between 32-ray samples, thin cells); spawn-3 sits 80.5 wu inside it by design",
+    "coastal clusters include coastal tiles whose outer boundary lies on the shoreline; all reserved tiles are valid land and every castle-region centre is >= 30 wu from water",
+    "tile sizes vary; every reserved tile has >= 480 w2 net area",
+    "the gameplay bridge (server coordinate space for the spawn reservation) is the one open architecture decision, see docs/SPAWN_LAYOUT_PROPOSAL.md section D"
+  ],
+  "files": {
+    "report": "docs/SPAWN_LAYOUT_PROPOSAL.md",
+    "previews": [
+      "docs/qa/spawn-layout-proposal/p13-spawns-fit.png",
+      "docs/qa/spawn-layout-proposal/p13-spawn-S3-east-tip.png",
+      "docs/qa/spawn-layout-proposal/p13-spawn-S5-south.png",
+      "docs/qa/spawn-layout-proposal/p13-spawn-S8-west.png",
+      "docs/qa/spawn-layout-proposal/p13-spawn-S10-north.png"
+    ],
+    "scripts": "docs/qa/spawn-layout-proposal/tools/spawn-layout-recon.mjs",
+    "data": "docs/qa/spawn-layout-proposal/spawn-layout.json"
+  }
+}

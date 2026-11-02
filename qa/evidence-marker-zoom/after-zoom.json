@@ -1,0 +1,4381 @@
+{
+  "startedAt": "2026-10-31T03:34:30.239Z",
+  "states": {
+    "stationary-zoom": {
+      "lastLabel": "step-9",
+      "steps": 10,
+      "rows": [
+        {
+          "label": "fit",
+          "at": "2026-10-31T03:34:36.466Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 1.056675749318801,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.42,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "-569.7316421895862 -690 5017.463284379172 3670",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 0.20408719346049045,
+          "unitsPerPx": 4.8998664886515355,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 887.23,
+              "y": 112.62,
+              "w": 10.25,
+              "h": 14.22,
+              "cx": 892.36,
+              "cy": 119.74
+            },
+            "anchorScreen": {
+              "x": 892.36,
+              "y": 123.86
+            },
+            "world": {
+              "x": 2626.749,
+              "y": -357.476
+            },
+            "regionKey": "region-5731",
+            "selected": "0",
+            "marching": null,
+            "status": null,
+            "moving": null,
+            "transform": "translate(2626.7492211552517 -357.4762035989147)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 6.42,
+            "screenH": 6.85
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 6.48,
+            "screenH": 7.17
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-1",
+          "at": "2026-10-31T03:34:37.620Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 1.59,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.4852195249416214,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "271.75730323869993 -74.49685534591185 3334.4853935226 2438.9937106918237",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 0.30709387016249456,
+          "unitsPerPx": 3.256333392111914,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 952.58,
+              "y": -45.65,
+              "w": 11.85,
+              "h": 16.43,
+              "cx": 958.51,
+              "cy": -37.43
+            },
+            "anchorScreen": {
+              "x": 958.51,
+              "y": -32.66
+            },
+            "world": {
+              "x": 2611.456,
+              "y": -363.211
+            },
+            "regionKey": "region-5731",
+            "selected": "0",
+            "marching": null,
+            "status": null,
+            "moving": null,
+            "transform": "translate(2611.456184878082 -363.2110922028535)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 9.66,
+            "screenH": 10.31
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 9.75,
+            "screenH": 10.79
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-2",
+          "at": "2026-10-31T03:34:38.520Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 2.39,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.5502719697692415,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "829.8301724475032 333.7029288702929 2218.3396551049937 1622.5941422594142",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 0.46160650974283424,
+          "unitsPerPx": 2.1663473194384704,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 1049.96,
+              "y": -282.57,
+              "w": 13.44,
+              "h": 18.63,
+              "cx": 1056.68,
+              "cy": -273.26
+            },
+            "anchorScreen": {
+              "x": 1056.68,
+              "y": -267.85
+            },
+            "world": {
+              "x": 2599.042,
+              "y": -367.867
+            },
+            "regionKey": "region-5731",
+            "selected": "0",
+            "marching": null,
+            "status": null,
+            "moving": null,
+            "transform": "translate(2599.04158216127 -367.86656822165776)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 14.52,
+            "screenH": 15.5
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 14.66,
+            "screenH": 16.22
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-3",
+          "at": "2026-10-31T03:34:39.431Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 3.59,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.6152126024316711,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1200.5833181475023 604.8885793871866 1476.8333637049957 1080.2228412256268",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 0.6933754464190143,
+          "unitsPerPx": 1.4422200817431599,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 1195.38,
+              "y": -637.48,
+              "w": 15.02,
+              "h": 20.83,
+              "cx": 1202.89,
+              "cy": -627.07
+            },
+            "anchorScreen": {
+              "x": 1202.89,
+              "y": -621.02
+            },
+            "world": {
+              "x": 2589.288,
+              "y": -371.524
+            },
+            "regionKey": "region-5731",
+            "selected": "0",
+            "marching": null,
+            "status": null,
+            "moving": null,
+            "transform": "translate(2589.2877185803645 -371.52426706449734)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 21.81,
+            "screenH": 23.28
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 22.02,
+            "screenH": 24.36
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-4",
+          "at": "2026-10-31T03:34:40.336Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 5.39,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.6800789098700183,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1447.1788705286704 785.2597402597403 983.6422589426595 719.4805194805195",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 1.041028866042711,
+          "unitsPerPx": 0.960588143498691,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 1412.87,
+              "y": -1169.37,
+              "w": 16.6,
+              "h": 23.03,
+              "cx": 1421.17,
+              "cy": -1157.85
+            },
+            "anchorScreen": {
+              "x": 1421.17,
+              "y": -1151.17
+            },
+            "world": {
+              "x": 2581.8,
+              "y": -374.332
+            },
+            "regionKey": "region-5731",
+            "selected": "0",
+            "marching": null,
+            "status": null,
+            "moving": null,
+            "transform": "translate(2581.799839146644 -374.3322218521426)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 32.75,
+            "screenH": 34.96
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 33.06,
+            "screenH": 36.57
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-5",
+          "at": "2026-10-31T03:34:41.432Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 8.08,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.7446983421507372,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1610.9163505135562 905.0247524752475 656.1672989728879 479.9504950495049",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 1.5605776211566842,
+          "unitsPerPx": 0.6407883779032109,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 1737.25,
+              "y": -1963.76,
+              "w": 18.18,
+              "h": 25.22,
+              "cx": 1746.35,
+              "cy": -1951.15
+            },
+            "anchorScreen": {
+              "x": 1746.35,
+              "y": -1943.83
+            },
+            "world": {
+              "x": 2576.165,
+              "y": -376.445
+            },
+            "regionKey": "region-5731",
+            "selected": "0",
+            "marching": null,
+            "status": null,
+            "moving": null,
+            "transform": "translate(2576.1652249139825 -376.44520218939067)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 49.1,
+            "screenH": 52.4
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 49.56,
+            "screenH": 54.82
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-6",
+          "at": "2026-10-31T03:34:42.332Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 12.12,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.8094165153282556,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1720.2775670090373 985.016501650165 437.4448659819253 319.96699669967",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 2.3408664861705155,
+          "unitsPerPx": 0.427192251935474,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 2223.79,
+              "y": -3156.35,
+              "w": 19.76,
+              "h": 27.41,
+              "cx": 2233.67,
+              "cy": -3142.65
+            },
+            "anchorScreen": {
+              "x": 2233.67,
+              "y": -3134.69
+            },
+            "world": {
+              "x": 2571.96,
+              "y": -378.022
+            },
+            "regionKey": "region-5731",
+            "selected": "0",
+            "marching": null,
+            "status": null,
+            "moving": null,
+            "transform": "translate(2571.959862393754 -378.0222131344763)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 73.64,
+            "screenH": 78.61
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 74.35,
+            "screenH": 82.23
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-7",
+          "at": "2026-10-31T03:34:43.233Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 18.18,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.8741346885057741,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1793.1850446726917 1038.3443344334432 291.6299106546169 213.31133113311333",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 3.5112997387401945,
+          "unitsPerPx": 0.2847948346236493,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 2952.96,
+              "y": -4944.76,
+              "w": 21.34,
+              "h": 29.6,
+              "cx": 2963.63,
+              "cy": -4929.96
+            },
+            "anchorScreen": {
+              "x": 2963.63,
+              "y": -4921.37
+            },
+            "world": {
+              "x": 2568.861,
+              "y": -379.184
+            },
+            "regionKey": "region-5731",
+            "selected": "0",
+            "marching": null,
+            "status": null,
+            "moving": null,
+            "transform": "translate(2568.8613849574326 -379.18414217309686)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 110.47,
+            "screenH": 117.91
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 111.52,
+            "screenH": 123.35
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-8",
+          "at": "2026-10-31T03:34:44.365Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 27.27,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.9388528616832925,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1841.7900297817944 1073.896222955629 194.41994043641122 142.2075540887422",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 5.266949608110292,
+          "unitsPerPx": 0.18986322308243284,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 4046.07,
+              "y": -7626.89,
+              "w": 22.92,
+              "h": 31.79,
+              "cx": 4057.53,
+              "cy": -7611
+            },
+            "anchorScreen": {
+              "x": 4057.53,
+              "y": -7601.77
+            },
+            "world": {
+              "x": 2566.599,
+              "y": -380.032
+            },
+            "regionKey": "region-5731",
+            "selected": "0",
+            "marching": null,
+            "status": null,
+            "moving": null,
+            "transform": "translate(2566.5991317179946 -380.03248713788616)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 165.7,
+            "screenH": 176.86
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 167.28,
+            "screenH": 185.03
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-9",
+          "at": "2026-10-31T03:34:45.265Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 40,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 1,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1872.7271028037383 1096.525 132.54579439252336 96.95",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 7.725632012137781,
+          "unitsPerPx": 0.1294392523364486,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 5576.33,
+              "y": -11382.63,
+              "w": 24.41,
+              "h": 33.86,
+              "cx": 5588.53,
+              "cy": -11365.7
+            },
+            "anchorScreen": {
+              "x": 5588.53,
+              "y": -11355.87
+            },
+            "world": {
+              "x": 2565.037,
+              "y": -380.618
+            },
+            "regionKey": "region-5731",
+            "selected": "0",
+            "marching": null,
+            "status": null,
+            "moving": null,
+            "transform": "translate(2565.0370716225416 -380.61825967368105)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 243.05,
+            "screenH": 259.43
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 245.37,
+            "screenH": 271.4
+          },
+          "overlay": true
+        }
+      ]
+    },
+    "stationary-max-centered": {
+      "at": "2026-10-31T03:34:52.703Z",
+      "viewport": {
+        "w": 1264,
+        "h": 805,
+        "dpr": 1
+      },
+      "map": {
+        "zoom": 40,
+        "fitZoom": 1.056675749318801,
+        "markerScale": 1,
+        "size": {
+          "w": 1024,
+          "h": 749
+        },
+        "viewBox": "2498.6975617881135 -429.07647094726565 132.54579439252336 96.95",
+        "pan": {
+          "x": 2564.970458984375,
+          "y": -380.6014709472656
+        },
+        "selectedUnit": null
+      },
+      "mapScale": 7.725632012137781,
+      "unitsPerPx": 0.1294392523364486,
+      "container": {
+        "x": 240,
+        "y": 56,
+        "w": 1024,
+        "h": 749
+      },
+      "marker": {
+        "rect": {
+          "x": 740.31,
+          "y": 403.61,
+          "w": 24.41,
+          "h": 33.86,
+          "cx": 752.52,
+          "cy": 420.54
+        },
+        "anchorScreen": {
+          "x": 752.52,
+          "y": 430.37
+        },
+        "world": {
+          "x": 2565.037,
+          "y": -380.618
+        },
+        "regionKey": "region-5731",
+        "selected": "0",
+        "marching": null,
+        "status": null,
+        "moving": null,
+        "transform": "translate(2565.0370716225416 -380.61825967368105)"
+      },
+      "selectionRings": 0,
+      "scoutRegionShape": {
+        "worldW": 31.46,
+        "worldH": 33.58,
+        "screenW": 243.05,
+        "screenH": 259.43
+      },
+      "armyRegionShape": {
+        "worldW": 31.76,
+        "worldH": 35.13,
+        "screenW": 245.37,
+        "screenH": 271.4
+      },
+      "overlay": true
+    },
+    "idle-scout-zoom": {
+      "lastLabel": "step-9",
+      "steps": 10,
+      "rows": [
+        {
+          "label": "fit",
+          "at": "2026-10-31T03:35:15.111Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 1.056675749318801,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.42,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "-569.7316421895862 -690 5017.463284379172 3670",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": "stationary:66688c5d-6492-445d-8155-50de2d533b27"
+          },
+          "mapScale": 0.20408719346049045,
+          "unitsPerPx": 4.8998664886515355,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 839.33,
+              "y": 97.82,
+              "w": 12.3,
+              "h": 16.17,
+              "cx": 845.48,
+              "cy": 105.9
+            },
+            "anchorScreen": {
+              "x": 845.85,
+              "y": 112.29
+            },
+            "world": {
+              "x": 2398.867,
+              "y": -414.209
+            },
+            "regionKey": "region-4720",
+            "selected": "0",
+            "marching": null,
+            "status": "IDLE",
+            "moving": "0",
+            "transform": "translate(2398.8674041601907 -414.20908386565833) scale(2.778224299065421)"
+          },
+          "selectionRings": 1,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 6.42,
+            "screenH": 6.85
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 6.48,
+            "screenH": 7.17
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-1",
+          "at": "2026-10-31T03:35:16.223Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 1.59,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.4852195249416214,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "271.75730323869993 -74.49685534591185 3334.4853935226 2438.9937106918237",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": "stationary:66688c5d-6492-445d-8155-50de2d533b27"
+          },
+          "mapScale": 0.30709387016249456,
+          "unitsPerPx": 3.256333392111914,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 885.69,
+              "y": -65.04,
+              "w": 14.21,
+              "h": 18.68,
+              "cx": 892.8,
+              "cy": -55.7
+            },
+            "anchorScreen": {
+              "x": 893.22,
+              "y": -48.32
+            },
+            "world": {
+              "x": 2398.867,
+              "y": -414.209
+            },
+            "regionKey": "region-4720",
+            "selected": "0",
+            "marching": null,
+            "status": "IDLE",
+            "moving": "0",
+            "transform": "translate(2398.8674041601907 -414.20908386565833) scale(2.1330493311223107)"
+          },
+          "selectionRings": 1,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 9.66,
+            "screenH": 10.31
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 9.75,
+            "screenH": 10.79
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-2",
+          "at": "2026-10-31T03:35:17.146Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 2.39,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.5502719697692415,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "829.8301724475032 333.7029288702929 2218.3396551049937 1622.5941422594142",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": "stationary:66688c5d-6492-445d-8155-50de2d533b27"
+          },
+          "mapScale": 0.46160650974283424,
+          "unitsPerPx": 2.1663473194384704,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 955.73,
+              "y": -308.2,
+              "w": 16.12,
+              "h": 21.19,
+              "cx": 963.79,
+              "cy": -297.61
+            },
+            "anchorScreen": {
+              "x": 964.28,
+              "y": -289.24
+            },
+            "world": {
+              "x": 2398.867,
+              "y": -414.209
+            },
+            "regionKey": "region-4720",
+            "selected": "0",
+            "marching": null,
+            "status": "IDLE",
+            "moving": "0",
+            "transform": "translate(2398.8674041601907 -414.20908386565833) scale(1.6093082790068267)"
+          },
+          "selectionRings": 1,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 14.52,
+            "screenH": 15.5
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 14.66,
+            "screenH": 16.22
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-3",
+          "at": "2026-10-31T03:35:18.045Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 3.59,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.6152126024316711,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1200.5833181475023 604.8885793871866 1476.8333637049957 1080.2228412256268",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": "stationary:66688c5d-6492-445d-8155-50de2d533b27"
+          },
+          "mapScale": 0.6933754464190143,
+          "unitsPerPx": 1.4422200817431599,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 1061.31,
+              "y": -671.81,
+              "w": 18.02,
+              "h": 23.69,
+              "cx": 1070.32,
+              "cy": -659.97
+            },
+            "anchorScreen": {
+              "x": 1070.86,
+              "y": -650.62
+            },
+            "world": {
+              "x": 2398.867,
+              "y": -414.209
+            },
+            "regionKey": "region-4720",
+            "selected": "0",
+            "marching": null,
+            "status": "IDLE",
+            "moving": "0",
+            "transform": "translate(2398.8674041601907 -414.20908386565833) scale(1.197817159187376)"
+          },
+          "selectionRings": 1,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 21.81,
+            "screenH": 23.28
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 22.02,
+            "screenH": 24.36
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-4",
+          "at": "2026-10-31T03:35:18.958Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 5.39,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.6800789098700183,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1447.1788705286704 785.2597402597403 983.6422589426595 719.4805194805195",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": "stationary:66688c5d-6492-445d-8155-50de2d533b27"
+          },
+          "mapScale": 1.041028866042711,
+          "unitsPerPx": 0.960588143498691,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 1220.18,
+              "y": -1216.11,
+              "w": 19.92,
+              "h": 26.18,
+              "cx": 1230.14,
+              "cy": -1203.02
+            },
+            "anchorScreen": {
+              "x": 1230.74,
+              "y": -1192.68
+            },
+            "world": {
+              "x": 2398.867,
+              "y": -414.209
+            },
+            "regionKey": "region-4720",
+            "selected": "0",
+            "marching": null,
+            "status": "IDLE",
+            "moving": "0",
+            "transform": "translate(2398.8674041601907 -414.20908386565833) scale(0.8819222455772836)"
+          },
+          "selectionRings": 1,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 32.75,
+            "screenH": 34.96
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 33.06,
+            "screenH": 36.57
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-5",
+          "at": "2026-10-31T03:35:20.068Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 8.08,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.7446983421507372,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1610.9163505135562 905.0247524752475 656.1672989728879 479.9504950495049",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": "stationary:66688c5d-6492-445d-8155-50de2d533b27"
+          },
+          "mapScale": 1.5605776211566842,
+          "unitsPerPx": 0.6407883779032109,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 1458.1,
+              "y": -2028.42,
+              "w": 21.81,
+              "h": 28.67,
+              "cx": 1469,
+              "cy": -2014.09
+            },
+            "anchorScreen": {
+              "x": 1469.66,
+              "y": -2002.77
+            },
+            "world": {
+              "x": 2398.867,
+              "y": -414.209
+            },
+            "regionKey": "region-4720",
+            "selected": "0",
+            "marching": null,
+            "status": "IDLE",
+            "moving": "0",
+            "transform": "translate(2398.8674041601907 -414.20908386565833) scale(0.6442119576368746)"
+          },
+          "selectionRings": 1,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 49.1,
+            "screenH": 52.4
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 49.56,
+            "screenH": 54.82
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-6",
+          "at": "2026-10-31T03:35:20.964Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 12.12,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.8094165153282556,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1720.2775670090373 985.016501650165 437.4448659819253 319.96699669967",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": "stationary:66688c5d-6492-445d-8155-50de2d533b27"
+          },
+          "mapScale": 2.3408664861705155,
+          "unitsPerPx": 0.427192251935474,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 1815.92,
+              "y": -3247.29,
+              "w": 23.71,
+              "h": 31.16,
+              "cx": 1827.78,
+              "cy": -3231.7
+            },
+            "anchorScreen": {
+              "x": 1828.49,
+              "y": -3219.4
+            },
+            "world": {
+              "x": 2398.867,
+              "y": -414.209
+            },
+            "regionKey": "region-4720",
+            "selected": "0",
+            "marching": null,
+            "status": "IDLE",
+            "moving": "0",
+            "transform": "translate(2398.8674041601907 -414.20908386565833) scale(0.4667982263147362)"
+          },
+          "selectionRings": 1,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 73.64,
+            "screenH": 78.61
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 74.35,
+            "screenH": 82.23
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-7",
+          "at": "2026-10-31T03:35:21.866Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 18.18,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.8741346885057741,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1793.1850446726917 1038.3443344334432 291.6299106546169 213.31133113311333",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": "stationary:66688c5d-6492-445d-8155-50de2d533b27"
+          },
+          "mapScale": 3.5112997387401945,
+          "unitsPerPx": 0.2847948346236493,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 2353.16,
+              "y": -5074.47,
+              "w": 25.6,
+              "h": 33.66,
+              "cx": 2365.96,
+              "cy": -5057.64
+            },
+            "anchorScreen": {
+              "x": 2366.73,
+              "y": -5044.35
+            },
+            "world": {
+              "x": 2398.867,
+              "y": -414.209
+            },
+            "regionKey": "region-4720",
+            "selected": "0",
+            "marching": null,
+            "status": "IDLE",
+            "moving": "0",
+            "transform": "translate(2398.8674041601907 -414.20908386565833) scale(0.33608120946992615)"
+          },
+          "selectionRings": 1,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 110.47,
+            "screenH": 117.91
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 111.52,
+            "screenH": 123.35
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-8",
+          "at": "2026-10-31T03:35:22.998Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 27.27,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.9388528616832925,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1841.7900297817944 1073.896222955629 194.41994043641122 142.2075540887422",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": "stationary:66688c5d-6492-445d-8155-50de2d533b27"
+          },
+          "mapScale": 5.266949608110292,
+          "unitsPerPx": 0.18986322308243284,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 3159.52,
+              "y": -7814.12,
+              "w": 27.5,
+              "h": 36.15,
+              "cx": 3173.27,
+              "cy": -7796.05
+            },
+            "anchorScreen": {
+              "x": 3174.1,
+              "y": -7781.78
+            },
+            "world": {
+              "x": 2398.867,
+              "y": -414.209
+            },
+            "regionKey": "region-4720",
+            "selected": "0",
+            "marching": null,
+            "status": "IDLE",
+            "moving": "0",
+            "transform": "translate(2398.8674041601907 -414.20908386565833) scale(0.24064240093112982)"
+          },
+          "selectionRings": 1,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 165.7,
+            "screenH": 176.86
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 167.28,
+            "screenH": 185.03
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-9",
+          "at": "2026-10-31T03:35:23.890Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 40,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 1,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1872.7271028037383 1096.525 132.54579439252336 96.95",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": "stationary:66688c5d-6492-445d-8155-50de2d533b27"
+          },
+          "mapScale": 7.725632012137781,
+          "unitsPerPx": 0.1294392523364486,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 4289.24,
+              "y": -11649.83,
+              "w": 29.29,
+              "h": 38.5,
+              "cx": 4303.89,
+              "cy": -11630.58
+            },
+            "anchorScreen": {
+              "x": 4304.77,
+              "y": -11615.38
+            },
+            "world": {
+              "x": 2398.867,
+              "y": -414.209
+            },
+            "regionKey": "region-4720",
+            "selected": "0",
+            "marching": null,
+            "status": "IDLE",
+            "moving": "0",
+            "transform": "translate(2398.8674041601907 -414.20908386565833) scale(0.17474299065420562)"
+          },
+          "selectionRings": 1,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 243.05,
+            "screenH": 259.43
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 245.37,
+            "screenH": 271.4
+          },
+          "overlay": true
+        }
+      ]
+    },
+    "idle-scout-max-centered": {
+      "at": "2026-10-31T03:35:31.349Z",
+      "viewport": {
+        "w": 1264,
+        "h": 805,
+        "dpr": 1
+      },
+      "map": {
+        "zoom": 40,
+        "fitZoom": 1.056675749318801,
+        "markerScale": 1,
+        "size": {
+          "w": 1024,
+          "h": 749
+        },
+        "viewBox": "2332.6299348349885 -462.7000671386719 132.54579439252336 96.95",
+        "pan": {
+          "x": 2398.90283203125,
+          "y": -414.2250671386719
+        },
+        "selectedUnit": "stationary:66688c5d-6492-445d-8155-50de2d533b27"
+      },
+      "mapScale": 7.725632012137781,
+      "unitsPerPx": 0.1294392523364486,
+      "container": {
+        "x": 240,
+        "y": 56,
+        "w": 1024,
+        "h": 749
+      },
+      "marker": {
+        "rect": {
+          "x": 736.2,
+          "y": 396.17,
+          "w": 29.29,
+          "h": 38.5,
+          "cx": 750.85,
+          "cy": 415.42
+        },
+        "anchorScreen": {
+          "x": 751.73,
+          "y": 430.62
+        },
+        "world": {
+          "x": 2398.867,
+          "y": -414.209
+        },
+        "regionKey": "region-4720",
+        "selected": "0",
+        "marching": null,
+        "status": "IDLE",
+        "moving": "0",
+        "transform": "translate(2398.8674041601907 -414.20908386565833) scale(0.17474299065420562)"
+      },
+      "selectionRings": 1,
+      "scoutRegionShape": {
+        "worldW": 31.46,
+        "worldH": 33.58,
+        "screenW": 243.05,
+        "screenH": 259.43
+      },
+      "armyRegionShape": {
+        "worldW": 31.76,
+        "worldH": 35.13,
+        "screenW": 245.37,
+        "screenH": 271.4
+      },
+      "overlay": true
+    },
+    "moving-zoom": {
+      "lastLabel": "step-9",
+      "steps": 10,
+      "rows": [
+        {
+          "label": "fit",
+          "at": "2026-10-31T03:35:42.056Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 1.056675749318801,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.42,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "-569.7316421895862 -690 5017.463284379172 3670",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 0.20408719346049045,
+          "unitsPerPx": 4.8998664886515355,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 873.85,
+              "y": 106.93,
+              "w": 12,
+              "h": 15.87,
+              "cx": 879.84,
+              "cy": 114.87
+            },
+            "anchorScreen": {
+              "x": 879.63,
+              "y": 119.23
+            },
+            "world": {
+              "x": 2564.392,
+              "y": -380.197
+            },
+            "regionKey": "region-6085",
+            "selected": "0",
+            "marching": "1",
+            "status": null,
+            "moving": null,
+            "transform": "translate(2564.3915372401975 -380.1972312124265)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 6.42,
+            "screenH": 6.85
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 6.48,
+            "screenH": 7.17
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-1",
+          "at": "2026-10-31T03:35:43.190Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 1.59,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.4852195249416214,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "271.75730323869993 -74.49685534591185 3334.4853935226 2438.9937106918237",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 0.30709387016249456,
+          "unitsPerPx": 3.256333392111914,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 937.37,
+              "y": -52.08,
+              "w": 13.86,
+              "h": 18.34,
+              "cx": 944.3,
+              "cy": -42.91
+            },
+            "anchorScreen": {
+              "x": 944.05,
+              "y": -37.88
+            },
+            "world": {
+              "x": 2564.392,
+              "y": -380.197
+            },
+            "regionKey": "region-6085",
+            "selected": "0",
+            "marching": "1",
+            "status": null,
+            "moving": null,
+            "transform": "translate(2564.3915372401975 -380.1972312124265)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 9.66,
+            "screenH": 10.31
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 9.75,
+            "screenH": 10.79
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-2",
+          "at": "2026-10-31T03:35:44.097Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 2.39,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.5502719697692415,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "829.8301724475032 333.7029288702929 2218.3396551049937 1622.5941422594142",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 0.46160650974283424,
+          "unitsPerPx": 2.1663473194384704,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 1033.1,
+              "y": -289.65,
+              "w": 15.72,
+              "h": 20.79,
+              "cx": 1040.96,
+              "cy": -279.25
+            },
+            "anchorScreen": {
+              "x": 1040.68,
+              "y": -273.54
+            },
+            "world": {
+              "x": 2564.392,
+              "y": -380.197
+            },
+            "regionKey": "region-6085",
+            "selected": "0",
+            "marching": "1",
+            "status": null,
+            "moving": null,
+            "transform": "translate(2564.3915372401975 -380.1972312124265)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 14.52,
+            "screenH": 15.5
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 14.66,
+            "screenH": 16.22
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-3",
+          "at": "2026-10-31T03:35:44.994Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 3.59,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.6152126024316711,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1200.5833181475023 604.8885793871866 1476.8333637049957 1080.2228412256268",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 0.6933754464190143,
+          "unitsPerPx": 1.4422200817431599,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 1177.15,
+              "y": -645.04,
+              "w": 17.57,
+              "h": 23.25,
+              "cx": 1185.94,
+              "cy": -633.42
+            },
+            "anchorScreen": {
+              "x": 1185.63,
+              "y": -627.03
+            },
+            "world": {
+              "x": 2564.392,
+              "y": -380.197
+            },
+            "regionKey": "region-6085",
+            "selected": "0",
+            "marching": "1",
+            "status": null,
+            "moving": null,
+            "transform": "translate(2564.3915372401975 -380.1972312124265)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 21.81,
+            "screenH": 23.28
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 22.02,
+            "screenH": 24.36
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-4",
+          "at": "2026-10-31T03:35:45.897Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 5.39,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.6800789098700183,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1447.1788705286704 785.2597402597403 983.6422589426595 719.4805194805195",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 1.041028866042711,
+          "unitsPerPx": 0.960588143498691,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 1393.68,
+              "y": -1177.18,
+              "w": 19.42,
+              "h": 25.7,
+              "cx": 1403.39,
+              "cy": -1164.33
+            },
+            "anchorScreen": {
+              "x": 1403.05,
+              "y": -1157.27
+            },
+            "world": {
+              "x": 2564.392,
+              "y": -380.197
+            },
+            "regionKey": "region-6085",
+            "selected": "0",
+            "marching": "1",
+            "status": null,
+            "moving": null,
+            "transform": "translate(2564.3915372401975 -380.1972312124265)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 32.75,
+            "screenH": 34.96
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 33.06,
+            "screenH": 36.57
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-5",
+          "at": "2026-10-31T03:35:47.011Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 8.08,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.7446983421507372,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1610.9163505135562 905.0247524752475 656.1672989728879 479.9504950495049",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 1.5605776211566842,
+          "unitsPerPx": 0.6407883779032109,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 1717.71,
+              "y": -1971.49,
+              "w": 21.27,
+              "h": 28.14,
+              "cx": 1728.34,
+              "cy": -1957.42
+            },
+            "anchorScreen": {
+              "x": 1727.97,
+              "y": -1949.69
+            },
+            "world": {
+              "x": 2564.392,
+              "y": -380.197
+            },
+            "regionKey": "region-6085",
+            "selected": "0",
+            "marching": "1",
+            "status": null,
+            "moving": null,
+            "transform": "translate(2564.3915372401975 -380.1972312124265)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 49.1,
+            "screenH": 52.4
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 49.56,
+            "screenH": 54.82
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-6",
+          "at": "2026-10-31T03:35:47.910Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 12.12,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.8094165153282556,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1720.2775670090373 985.016501650165 437.4448659819253 319.96699669967",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 2.3408664861705155,
+          "unitsPerPx": 0.427192251935474,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 2204.8,
+              "y": -3163.48,
+              "w": 23.12,
+              "h": 30.59,
+              "cx": 2216.36,
+              "cy": -3148.18
+            },
+            "anchorScreen": {
+              "x": 2215.96,
+              "y": -3139.78
+            },
+            "world": {
+              "x": 2564.392,
+              "y": -380.197
+            },
+            "regionKey": "region-6085",
+            "selected": "0",
+            "marching": "1",
+            "status": null,
+            "moving": null,
+            "transform": "translate(2564.3915372401975 -380.1972312124265)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 73.64,
+            "screenH": 78.61
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 74.35,
+            "screenH": 82.23
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-7",
+          "at": "2026-10-31T03:35:48.806Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 18.18,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.8741346885057741,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1793.1850446726917 1038.3443344334432 291.6299106546169 213.31133113311333",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 3.5112997387401945,
+          "unitsPerPx": 0.2847948346236493,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 2935.89,
+              "y": -4950.51,
+              "w": 24.97,
+              "h": 33.03,
+              "cx": 2948.37,
+              "cy": -4934
+            },
+            "anchorScreen": {
+              "x": 2947.94,
+              "y": -4924.92
+            },
+            "world": {
+              "x": 2564.392,
+              "y": -380.197
+            },
+            "regionKey": "region-6085",
+            "selected": "0",
+            "marching": "1",
+            "status": null,
+            "moving": null,
+            "transform": "translate(2564.3915372401975 -380.1972312124265)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 110.47,
+            "screenH": 117.91
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 111.52,
+            "screenH": 123.35
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-8",
+          "at": "2026-10-31T03:35:49.994Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 27.27,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.9388528616832925,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1841.7900297817944 1073.896222955629 194.41994043641122 142.2075540887422",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 5.266949608110292,
+          "unitsPerPx": 0.18986322308243284,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 4032.97,
+              "y": -7630.12,
+              "w": 26.81,
+              "h": 35.48,
+              "cx": 4046.37,
+              "cy": -7612.38
+            },
+            "anchorScreen": {
+              "x": 4045.91,
+              "y": -7602.64
+            },
+            "world": {
+              "x": 2564.392,
+              "y": -380.197
+            },
+            "regionKey": "region-6085",
+            "selected": "0",
+            "marching": "1",
+            "status": null,
+            "moving": null,
+            "transform": "translate(2564.3915372401975 -380.1972312124265)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 165.7,
+            "screenH": 176.86
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 167.28,
+            "screenH": 185.03
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-9",
+          "at": "2026-10-31T03:35:50.889Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 40,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 1,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1872.7271028037383 1096.525 132.54579439252336 96.95",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 7.725632012137781,
+          "unitsPerPx": 0.1294392523364486,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 5569.77,
+              "y": -11381.88,
+              "w": 28.56,
+              "h": 37.79,
+              "cx": 5584.05,
+              "cy": -11362.99
+            },
+            "anchorScreen": {
+              "x": 5583.55,
+              "y": -11352.61
+            },
+            "world": {
+              "x": 2564.392,
+              "y": -380.197
+            },
+            "regionKey": "region-6085",
+            "selected": "0",
+            "marching": "1",
+            "status": null,
+            "moving": null,
+            "transform": "translate(2564.3915372401975 -380.1972312124265)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 243.05,
+            "screenH": 259.43
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 245.37,
+            "screenH": 271.4
+          },
+          "overlay": true
+        }
+      ]
+    },
+    "moving-max-centered": {
+      "at": "2026-10-31T03:35:58.466Z",
+      "viewport": {
+        "w": 1264,
+        "h": 805,
+        "dpr": 1
+      },
+      "map": {
+        "zoom": 40,
+        "fitZoom": 1.056675749318801,
+        "markerScale": 1,
+        "size": {
+          "w": 1024,
+          "h": 749
+        },
+        "viewBox": "2498.1130891318635 -428.7838073730469 132.54579439252336 96.95",
+        "pan": {
+          "x": 2564.385986328125,
+          "y": -380.3088073730469
+        },
+        "selectedUnit": null
+      },
+      "mapScale": 7.725632012137781,
+      "unitsPerPx": 0.1294392523364486,
+      "container": {
+        "x": 240,
+        "y": 56,
+        "w": 1024,
+        "h": 749
+      },
+      "marker": {
+        "rect": {
+          "x": 738.26,
+          "y": 402.09,
+          "w": 28.56,
+          "h": 37.79,
+          "cx": 752.54,
+          "cy": 420.98
+        },
+        "anchorScreen": {
+          "x": 752.04,
+          "y": 431.36
+        },
+        "world": {
+          "x": 2564.392,
+          "y": -380.197
+        },
+        "regionKey": "region-6085",
+        "selected": "0",
+        "marching": "1",
+        "status": null,
+        "moving": null,
+        "transform": "translate(2564.3915372401975 -380.1972312124265)"
+      },
+      "selectionRings": 0,
+      "scoutRegionShape": {
+        "worldW": 31.46,
+        "worldH": 33.58,
+        "screenW": 243.05,
+        "screenH": 259.43
+      },
+      "armyRegionShape": {
+        "worldW": 31.76,
+        "worldH": 35.13,
+        "screenW": 245.37,
+        "screenH": 271.4
+      },
+      "overlay": true
+    },
+    "returning-zoom": {
+      "lastLabel": "step-9",
+      "steps": 10,
+      "rows": [
+        {
+          "label": "fit",
+          "at": "2026-10-31T03:36:13.696Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 1.056675749318801,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.42,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "-569.7316421895862 -690 5017.463284379172 3670",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 0.20408719346049045,
+          "unitsPerPx": 4.8998664886515355,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 841.64,
+              "y": 100.78,
+              "w": 12.33,
+              "h": 16.4,
+              "cx": 847.81,
+              "cy": 108.98
+            },
+            "anchorScreen": {
+              "x": 848.2,
+              "y": 115.35
+            },
+            "world": {
+              "x": 2410.381,
+              "y": -399.179
+            },
+            "regionKey": "region-5657",
+            "selected": "0",
+            "marching": null,
+            "status": "RETURNING",
+            "moving": "1",
+            "transform": "translate(2410.3805780484686 -399.17870129697286) scale(2.778224299065421)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 6.42,
+            "screenH": 6.85
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 6.48,
+            "screenH": 7.17
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-1",
+          "at": "2026-10-31T03:36:14.830Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 1.59,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.4852195249416214,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "271.75730323869993 -74.49685534591185 3334.4853935226 2438.9937106918237",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 0.30709387016249456,
+          "unitsPerPx": 3.256333392111914,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 889.18,
+              "y": -60.55,
+              "w": 14.24,
+              "h": 18.95,
+              "cx": 896.3,
+              "cy": -51.07
+            },
+            "anchorScreen": {
+              "x": 896.76,
+              "y": -43.71
+            },
+            "world": {
+              "x": 2410.381,
+              "y": -399.179
+            },
+            "regionKey": "region-5657",
+            "selected": "0",
+            "marching": null,
+            "status": "RETURNING",
+            "moving": "1",
+            "transform": "translate(2410.3805780484686 -399.17870129697286) scale(2.1330493311223107)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 9.66,
+            "screenH": 10.31
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 9.75,
+            "screenH": 10.79
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-2",
+          "at": "2026-10-31T03:36:15.737Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 2.39,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.5502719697692415,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "829.8301724475032 333.7029288702929 2218.3396551049937 1622.5941422594142",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 0.46160650974283424,
+          "unitsPerPx": 2.1663473194384704,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 961,
+              "y": -301.4,
+              "w": 16.15,
+              "h": 21.49,
+              "cx": 969.08,
+              "cy": -290.66
+            },
+            "anchorScreen": {
+              "x": 969.59,
+              "y": -282.3
+            },
+            "world": {
+              "x": 2410.381,
+              "y": -399.179
+            },
+            "regionKey": "region-5657",
+            "selected": "0",
+            "marching": null,
+            "status": "RETURNING",
+            "moving": "1",
+            "transform": "translate(2410.3805780484686 -399.17870129697286) scale(1.6093082790068267)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 14.52,
+            "screenH": 15.5
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 14.66,
+            "screenH": 16.22
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-3",
+          "at": "2026-10-31T03:36:16.642Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 3.59,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.6152126024316711,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1200.5833181475023 604.8885793871866 1476.8333637049957 1080.2228412256268",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 0.6933754464190143,
+          "unitsPerPx": 1.4422200817431599,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 1069.24,
+              "y": -661.55,
+              "w": 18.06,
+              "h": 24.03,
+              "cx": 1078.27,
+              "cy": -649.54
+            },
+            "anchorScreen": {
+              "x": 1078.84,
+              "y": -640.2
+            },
+            "world": {
+              "x": 2410.381,
+              "y": -399.179
+            },
+            "regionKey": "region-5657",
+            "selected": "0",
+            "marching": null,
+            "status": "RETURNING",
+            "moving": "1",
+            "transform": "translate(2410.3805780484686 -399.17870129697286) scale(1.197817159187376)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 21.81,
+            "screenH": 23.28
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 22.02,
+            "screenH": 24.36
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-4",
+          "at": "2026-10-31T03:36:17.544Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 5.39,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.6800789098700183,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1447.1788705286704 785.2597402597403 983.6422589426595 719.4805194805195",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 1.041028866042711,
+          "unitsPerPx": 0.960588143498691,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 1232.1,
+              "y": -1200.64,
+              "w": 19.97,
+              "h": 26.56,
+              "cx": 1242.08,
+              "cy": -1187.36
+            },
+            "anchorScreen": {
+              "x": 1242.72,
+              "y": -1177.03
+            },
+            "world": {
+              "x": 2410.381,
+              "y": -399.179
+            },
+            "regionKey": "region-5657",
+            "selected": "0",
+            "marching": null,
+            "status": "RETURNING",
+            "moving": "1",
+            "transform": "translate(2410.3805780484686 -399.17870129697286) scale(0.8819222455772836)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 32.75,
+            "screenH": 34.96
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 33.06,
+            "screenH": 36.57
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-5",
+          "at": "2026-10-31T03:36:18.633Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 8.08,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.7446983421507372,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1610.9163505135562 905.0247524752475 656.1672989728879 479.9504950495049",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 1.5605776211566842,
+          "unitsPerPx": 0.6407883779032109,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 1476,
+              "y": -2005.16,
+              "w": 21.86,
+              "h": 29.08,
+              "cx": 1486.93,
+              "cy": -1990.62
+            },
+            "anchorScreen": {
+              "x": 1487.63,
+              "y": -1979.31
+            },
+            "world": {
+              "x": 2410.381,
+              "y": -399.179
+            },
+            "regionKey": "region-5657",
+            "selected": "0",
+            "marching": null,
+            "status": "RETURNING",
+            "moving": "1",
+            "transform": "translate(2410.3805780484686 -399.17870129697286) scale(0.6442119576368746)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 49.1,
+            "screenH": 52.4
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 49.56,
+            "screenH": 54.82
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-6",
+          "at": "2026-10-31T03:36:19.534Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 12.12,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.8094165153282556,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1720.2775670090373 985.016501650165 437.4448659819253 319.96699669967",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 2.3408664861705155,
+          "unitsPerPx": 0.427192251935474,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 1842.8,
+              "y": -3212.31,
+              "w": 23.76,
+              "h": 31.61,
+              "cx": 1854.68,
+              "cy": -3196.5
+            },
+            "anchorScreen": {
+              "x": 1855.44,
+              "y": -3184.22
+            },
+            "world": {
+              "x": 2410.381,
+              "y": -399.179
+            },
+            "regionKey": "region-5657",
+            "selected": "0",
+            "marching": null,
+            "status": "RETURNING",
+            "moving": "1",
+            "transform": "translate(2410.3805780484686 -399.17870129697286) scale(0.4667982263147362)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 73.64,
+            "screenH": 78.61
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 74.35,
+            "screenH": 82.23
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-7",
+          "at": "2026-10-31T03:36:20.436Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 18.18,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.8741346885057741,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1793.1850446726917 1038.3443344334432 291.6299106546169 213.31133113311333",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 3.5112997387401945,
+          "unitsPerPx": 0.2847948346236493,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 2393.51,
+              "y": -5021.91,
+              "w": 25.66,
+              "h": 34.14,
+              "cx": 2406.34,
+              "cy": -5004.84
+            },
+            "anchorScreen": {
+              "x": 2407.16,
+              "y": -4991.57
+            },
+            "world": {
+              "x": 2410.381,
+              "y": -399.179
+            },
+            "regionKey": "region-5657",
+            "selected": "0",
+            "marching": null,
+            "status": "RETURNING",
+            "moving": "1",
+            "transform": "translate(2410.3805780484686 -399.17870129697286) scale(0.33608120946992615)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 110.47,
+            "screenH": 117.91
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 111.52,
+            "screenH": 123.35
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-8",
+          "at": "2026-10-31T03:36:21.567Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 27.27,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 0.9388528616832925,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1841.7900297817944 1073.896222955629 194.41994043641122 142.2075540887422",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 5.266949608110292,
+          "unitsPerPx": 0.18986322308243284,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 3220.08,
+              "y": -7735.2,
+              "w": 27.56,
+              "h": 36.67,
+              "cx": 3233.86,
+              "cy": -7716.86
+            },
+            "anchorScreen": {
+              "x": 3234.74,
+              "y": -7702.61
+            },
+            "world": {
+              "x": 2410.381,
+              "y": -399.179
+            },
+            "regionKey": "region-5657",
+            "selected": "0",
+            "marching": null,
+            "status": "RETURNING",
+            "moving": "1",
+            "transform": "translate(2410.3805780484686 -399.17870129697286) scale(0.24064240093112982)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 165.7,
+            "screenH": 176.86
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 167.28,
+            "screenH": 185.03
+          },
+          "overlay": true
+        },
+        {
+          "label": "step-9",
+          "at": "2026-10-31T03:36:22.478Z",
+          "viewport": {
+            "w": 1264,
+            "h": 805,
+            "dpr": 1
+          },
+          "map": {
+            "zoom": 40,
+            "fitZoom": 1.056675749318801,
+            "markerScale": 1,
+            "size": {
+              "w": 1024,
+              "h": 749
+            },
+            "viewBox": "1872.7271028037383 1096.525 132.54579439252336 96.95",
+            "pan": {
+              "x": 1939,
+              "y": 1145
+            },
+            "selectedUnit": null
+          },
+          "mapScale": 7.725632012137781,
+          "unitsPerPx": 0.1294392523364486,
+          "container": {
+            "x": 240,
+            "y": 56,
+            "w": 1024,
+            "h": 749
+          },
+          "marker": {
+            "rect": {
+              "x": 4378.1,
+              "y": -11533.96,
+              "w": 29.36,
+              "h": 39.05,
+              "cx": 4392.78,
+              "cy": -11514.44
+            },
+            "anchorScreen": {
+              "x": 4393.71,
+              "y": -11499.26
+            },
+            "world": {
+              "x": 2410.381,
+              "y": -399.179
+            },
+            "regionKey": "region-5657",
+            "selected": "0",
+            "marching": null,
+            "status": "RETURNING",
+            "moving": "1",
+            "transform": "translate(2410.3805780484686 -399.17870129697286) scale(0.17474299065420562)"
+          },
+          "selectionRings": 0,
+          "scoutRegionShape": {
+            "worldW": 31.46,
+            "worldH": 33.58,
+            "screenW": 243.05,
+            "screenH": 259.43
+          },
+          "armyRegionShape": {
+            "worldW": 31.76,
+            "worldH": 35.13,
+            "screenW": 245.37,
+            "screenH": 271.4
+          },
+          "overlay": true
+        }
+      ]
+    },
+    "returning-max-centered": {
+      "at": "2026-10-31T03:36:29.981Z",
+      "viewport": {
+        "w": 1264,
+        "h": 805,
+        "dpr": 1
+      },
+      "map": {
+        "zoom": 40,
+        "fitZoom": 1.056675749318801,
+        "markerScale": 1,
+        "size": {
+          "w": 1024,
+          "h": 749
+        },
+        "viewBox": "2344.0320344443635 -447.7887817382813 132.54579439252336 96.95",
+        "pan": {
+          "x": 2410.304931640625,
+          "y": -399.31378173828125
+        },
+        "selectedUnit": null
+      },
+      "mapScale": 7.725632012137781,
+      "unitsPerPx": 0.1294392523364486,
+      "container": {
+        "x": 240,
+        "y": 56,
+        "w": 1024,
+        "h": 749
+      },
+      "marker": {
+        "rect": {
+          "x": 736.97,
+          "y": 396.84,
+          "w": 29.36,
+          "h": 39.05,
+          "cx": 751.65,
+          "cy": 416.36
+        },
+        "anchorScreen": {
+          "x": 752.59,
+          "y": 431.54
+        },
+        "world": {
+          "x": 2410.381,
+          "y": -399.179
+        },
+        "regionKey": "region-5657",
+        "selected": "0",
+        "marching": null,
+        "status": "RETURNING",
+        "moving": "1",
+        "transform": "translate(2410.3805780484686 -399.17870129697286) scale(0.17474299065420562)"
+      },
+      "selectionRings": 0,
+      "scoutRegionShape": {
+        "worldW": 31.46,
+        "worldH": 33.58,
+        "screenW": 243.05,
+        "screenH": 259.43
+      },
+      "armyRegionShape": {
+        "worldW": 31.76,
+        "worldH": 35.13,
+        "screenW": 245.37,
+        "screenH": 271.4
+      },
+      "overlay": true
+    }
+  },
+  "checks": {
+    "fixture-idle-scout": {
+      "ok": true,
+      "detail": {
+        "regionKey": "region-4720",
+        "status": "IDLE"
+      }
+    },
+    "fixture-stationary-army": {
+      "ok": true,
+      "detail": {
+        "id": "66688c5d-6492-445d-8155-50de2d533b27",
+        "playerId": "81411dd8-be8b-4d86-ac5d-c87486b00035",
+        "regionKey": "region-5731",
+        "strength": 5
+      }
+    },
+    "stationary-visible-at-max": {
+      "ok": true,
+      "detail": {
+        "centered": {
+          "ok": true,
+          "method": "minimap",
+          "world": {
+            "x": 2565.0370716225416,
+            "y": -380.61825967368105
+          },
+          "centered": true,
+          "dx": -0.52,
+          "dy": 0.13
+        },
+        "rect": {
+          "x": 740.31,
+          "y": 403.61,
+          "w": 24.41,
+          "h": 33.86,
+          "cx": 752.52,
+          "cy": 420.54
+        },
+        "container": {
+          "x": 240,
+          "y": 56,
+          "w": 1024,
+          "h": 749
+        }
+      }
+    },
+    "select-stationary:66688c5d-6492-445d-8155-50de2d533b27": {
+      "ok": true,
+      "detail": {
+        "selected": "stationary:66688c5d-6492-445d-8155-50de2d533b27",
+        "expected": "stationary:66688c5d-6492-445d-8155-50de2d533b27",
+        "at": {
+          "x": 892.3608093261719,
+          "y": 119.73517608642578,
+          "w": 10.25469970703125,
+          "h": 14.221359252929688
+        },
+        "panel": {
+          "kind": "army",
+          "id": "66688c5d-6492-445d-8155-50de2d533b27",
+          "mode": null
+        }
+      }
+    },
+    "pan-keeps-world-fixed": {
+      "ok": true,
+      "detail": {
+        "before": {
+          "x": 2581.8,
+          "y": -374.332
+        },
+        "after": {
+          "x": 2581.8,
+          "y": -374.332
+        }
+      }
+    },
+    "pan-moves-screen-with-map": {
+      "ok": true,
+      "detail": {
+        "dx": -95,
+        "dy": 40
+      }
+    },
+    "resize-keeps-world-fixed": {
+      "ok": true,
+      "detail": {
+        "beforeWorld": {
+          "x": 2581.8,
+          "y": -374.332
+        },
+        "afterWorld": {
+          "x": 2579.447,
+          "y": -375.215
+        },
+        "beforeAnchor": {
+          "x": 2560.895,
+          "y": -382.171
+        },
+        "afterAnchor": {
+          "x": 2560.895,
+          "y": -382.172
+        }
+      }
+    },
+    "resize-keeps-marker-visible": {
+      "ok": true,
+      "detail": {
+        "centered": {
+          "ok": true,
+          "method": "minimap",
+          "world": {
+            "x": 2581.799839146644,
+            "y": -374.3322218521426
+          },
+          "centered": false,
+          "dx": 0.13,
+          "dy": 160.39
+        },
+        "rect": {
+          "x": 903.83,
+          "y": 273.27,
+          "w": 26.52,
+          "h": 29.58,
+          "cx": 917.09,
+          "cy": 288.07
+        },
+        "viewport": {
+          "w": 1600,
+          "h": 900,
+          "dpr": 1
+        }
+      }
+    },
+    "repeated-zoom-returns-to-fit": {
+      "ok": true,
+      "detail": {
+        "before": {
+          "x": 884.17,
+          "y": 109.69,
+          "w": 16.38,
+          "h": 18.27,
+          "cx": 892.36,
+          "cy": 118.82
+        },
+        "after": {
+          "x": 884.17,
+          "y": 109.69,
+          "w": 16.38,
+          "h": 18.27,
+          "cx": 892.36,
+          "cy": 118.82
+        }
+      }
+    },
+    "scout-visible-at-max": {
+      "ok": true,
+      "detail": {
+        "centered": {
+          "ok": true,
+          "method": "minimap",
+          "world": {
+            "x": 2398.8674041601907,
+            "y": -414.20908386565833
+          },
+          "centered": true,
+          "dx": 0.27,
+          "dy": -0.12
+        },
+        "rect": {
+          "x": 736.2,
+          "y": 396.17,
+          "w": 29.29,
+          "h": 38.5,
+          "cx": 750.85,
+          "cy": 415.42
+        },
+        "container": {
+          "x": 240,
+          "y": 56,
+          "w": 1024,
+          "h": 749
+        }
+      }
+    },
+    "select-scout": {
+      "ok": true,
+      "detail": {
+        "selected": "scout",
+        "expected": "scout",
+        "at": {
+          "x": 847.80859375,
+          "y": 108.9766960144043,
+          "w": 12.3299560546875,
+          "h": 16.40222930908203
+        },
+        "panel": {
+          "kind": "scout",
+          "id": "scout",
+          "mode": null
+        }
+      }
+    },
+    "idle-scout-world-anchor-fixed": {
+      "ok": true,
+      "detail": [
+        "2398.867,-414.209"
+      ]
+    },
+    "idle-scout-screen-projection": {
+      "ok": true,
+      "detail": [
+        {
+          "label": "fit",
+          "dx": 0,
+          "dy": 0
+        },
+        {
+          "label": "step-1",
+          "dx": 0,
+          "dy": 0
+        },
+        {
+          "label": "step-2",
+          "dx": 0,
+          "dy": 0
+        },
+        {
+          "label": "step-3",
+          "dx": 0,
+          "dy": 0
+        },
+        {
+          "label": "step-4",
+          "dx": 0.01,
+          "dy": 0
+        },
+        {
+          "label": "step-5",
+          "dx": 0,
+          "dy": 0
+        },
+        {
+          "label": "step-6",
+          "dx": 0,
+          "dy": 0
+        },
+        {
+          "label": "step-7",
+          "dx": 0,
+          "dy": 0
+        },
+        {
+          "label": "step-8",
+          "dx": 0,
+          "dy": -0.01
+        },
+        {
+          "label": "step-9",
+          "dx": 0.01,
+          "dy": -0.01
+        }
+      ]
+    },
+    "stationary-region-anchor-fixed": {
+      "ok": true,
+      "detail": {
+        "spread": {
+          "x": 0,
+          "y": 0.001
+        },
+        "anchors": [
+          {
+            "label": "fit",
+            "x": 2560.895,
+            "y": -382.171
+          },
+          {
+            "label": "step-1",
+            "x": 2560.895,
+            "y": -382.171
+          },
+          {
+            "label": "step-2",
+            "x": 2560.895,
+            "y": -382.172
+          },
+          {
+            "label": "step-3",
+            "x": 2560.895,
+            "y": -382.171
+          },
+          {
+            "label": "step-4",
+            "x": 2560.895,
+            "y": -382.171
+          },
+          {
+            "label": "step-5",
+            "x": 2560.895,
+            "y": -382.171
+          },
+          {
+            "label": "step-6",
+            "x": 2560.895,
+            "y": -382.171
+          },
+          {
+            "label": "step-7",
+            "x": 2560.895,
+            "y": -382.171
+          },
+          {
+            "label": "step-8",
+            "x": 2560.895,
+            "y": -382.171
+          },
+          {
+            "label": "step-9",
+            "x": 2560.895,
+            "y": -382.171
+          }
+        ]
+      }
+    },
+    "army-return-accepted": {
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "body": {
+          "success": true,
+          "data": {
+            "armyId": "66688c5d-6492-445d-8155-50de2d533b27",
+            "status": "LAUNCHED",
+            "attackId": "d6aaa8fd-7965-40c0-90f8-a06a7091f51d",
+            "fromRegion": "region-5731",
+            "toRegion": "region-6085",
+            "path": [
+              "region-5731",
+              "region-6085"
+            ],
+            "departsAt": "2026-10-31T03:35:35.627Z",
+            "arrivesAt": "2026-10-31T03:36:05.627Z"
+          }
+        }
+      }
+    },
+    "army-return-has-real-route": {
+      "ok": true,
+      "detail": {
+        "path": [
+          "region-5731",
+          "region-6085"
+        ],
+        "marchSeconds": 30
+      }
+    },
+    "moving-clock-settled": {
+      "ok": true,
+      "detail": {
+        "x": 2564.392,
+        "y": -380.197
+      }
+    },
+    "moving-visible-at-max": {
+      "ok": true,
+      "detail": {
+        "centered": {
+          "ok": true,
+          "method": "minimap",
+          "world": {
+            "x": 2564.3915372401975,
+            "y": -380.1972312124265
+          },
+          "centered": true,
+          "dx": -0.04,
+          "dy": -0.86
+        },
+        "rect": {
+          "x": 738.26,
+          "y": 402.09,
+          "w": 28.56,
+          "h": 37.79,
+          "cx": 752.54,
+          "cy": 420.98
+        },
+        "container": {
+          "x": 240,
+          "y": 56,
+          "w": 1024,
+          "h": 749
+        }
+      }
+    },
+    "select-marching:d6aaa8fd-7965-40c0-90f8-a06a7091f51d": {
+      "ok": true,
+      "detail": {
+        "selected": "marching:d6aaa8fd-7965-40c0-90f8-a06a7091f51d",
+        "expected": "marching:d6aaa8fd-7965-40c0-90f8-a06a7091f51d",
+        "at": {
+          "x": 879.84423828125,
+          "y": 114.8683967590332,
+          "w": 11.9954833984375,
+          "h": 15.871482849121094
+        },
+        "panel": {
+          "kind": "army",
+          "id": "d6aaa8fd-7965-40c0-90f8-a06a7091f51d",
+          "mode": null
+        }
+      }
+    },
+    "moving-world-frozen-stable": {
+      "ok": true,
+      "detail": [
+        "2564.392,-380.197"
+      ]
+    },
+    "scout-has-far-candidate": {
+      "ok": true,
+      "detail": {
+        "targetRegionKey": "region-4531",
+        "steps": 8,
+        "fromRegionKey": "region-5259"
+      }
+    },
+    "scout-launch-accepted": {
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "body": {
+          "success": true,
+          "data": {
+            "mission": {
+              "id": "bb8a3cd7-b946-4687-a8a3-7f58f6129c55",
+              "originRegionKey": "region-4720",
+              "targetRegionKey": "region-4531",
+              "route": [
+                "region-4720",
+                "region-5657",
+                "region-5753",
+                "region-7139",
+                "region-6341",
+                "region-4510",
+                "region-4524",
+                "region-5259",
+                "region-4531"
+              ],
+              "routeIndex": 0,
+              "startFraction": 0,
+              "status": "MOVING",
+              "departsAt": "2026-10-31T03:36:06.328Z",
+              "arrivesAt": "2026-10-31T03:37:26.328Z",
+              "discoveryEndsAt": "2026-10-31T03:37:31.328Z",
+              "completedAt": null,
+              "cancelledAt": null
+            }
+          }
+        },
+        "candidate": {
+          "targetRegionKey": "region-4531",
+          "steps": 8,
+          "fromRegionKey": "region-5259"
+        }
+      }
+    },
+    "scout-recall-returning": {
+      "ok": true,
+      "detail": {
+        "status": 200,
+        "returnSeconds": 79,
+        "mission": "RETURNING"
+      }
+    },
+    "returning-clock-settled": {
+      "ok": true,
+      "detail": {
+        "x": 2410.381,
+        "y": -399.179
+      }
+    },
+    "returning-visible-at-max": {
+      "ok": true,
+      "detail": {
+        "centered": {
+          "ok": true,
+          "method": "minimap",
+          "world": {
+            "x": 2410.3805780484686,
+            "y": -399.17870129697286
+          },
+          "centered": true,
+          "dx": -0.59,
+          "dy": -1.04
+        },
+        "rect": {
+          "x": 736.97,
+          "y": 396.84,
+          "w": 29.36,
+          "h": 39.05,
+          "cx": 751.65,
+          "cy": 416.36
+        },
+        "container": {
+          "x": 240,
+          "y": 56,
+          "w": 1024,
+          "h": 749
+        }
+      }
+    },
+    "returning-world-frozen-stable": {
+      "ok": true,
+      "detail": [
+        "2410.381,-399.179"
+      ]
+    },
+    "size-monotonic-zoom-in-stationary": {
+      "ok": true,
+      "detail": [
+        {
+          "label": "fit",
+          "zoom": 1.056675749318801,
+          "scale": 0.42,
+          "w": 10.25,
+          "h": 14.22
+        },
+        {
+          "label": "step-1",
+          "zoom": 1.59,
+          "scale": 0.4852195249416214,
+          "w": 11.85,
+          "h": 16.43
+        },
+        {
+          "label": "step-2",
+          "zoom": 2.39,
+          "scale": 0.5502719697692415,
+          "w": 13.44,
+          "h": 18.63
+        },
+        {
+          "label": "step-3",
+          "zoom": 3.59,
+          "scale": 0.6152126024316711,
+          "w": 15.02,
+          "h": 20.83
+        },
+        {
+          "label": "step-4",
+          "zoom": 5.39,
+          "scale": 0.6800789098700183,
+          "w": 16.6,
+          "h": 23.03
+        },
+        {
+          "label": "step-5",
+          "zoom": 8.08,
+          "scale": 0.7446983421507372,
+          "w": 18.18,
+          "h": 25.22
+        },
+        {
+          "label": "step-6",
+          "zoom": 12.12,
+          "scale": 0.8094165153282556,
+          "w": 19.76,
+          "h": 27.41
+        },
+        {
+          "label": "step-7",
+          "zoom": 18.18,
+          "scale": 0.8741346885057741,
+          "w": 21.34,
+          "h": 29.6
+        },
+        {
+          "label": "step-8",
+          "zoom": 27.27,
+          "scale": 0.9388528616832925,
+          "w": 22.92,
+          "h": 31.79
+        },
+        {
+          "label": "step-9",
+          "zoom": 40,
+          "scale": 1,
+          "w": 24.41,
+          "h": 33.86
+        }
+      ]
+    },
+    "size-non-increasing-on-zoom-out-stationary": {
+      "ok": true,
+      "detail": [
+        {
+          "label": "step-9",
+          "zoom": 40,
+          "scale": 1,
+          "w": 24.41,
+          "h": 33.86
+        },
+        {
+          "label": "step-8",
+          "zoom": 27.27,
+          "scale": 0.9388528616832925,
+          "w": 22.92,
+          "h": 31.79
+        },
+        {
+          "label": "step-7",
+          "zoom": 18.18,
+          "scale": 0.8741346885057741,
+          "w": 21.34,
+          "h": 29.6
+        },
+        {
+          "label": "step-6",
+          "zoom": 12.12,
+          "scale": 0.8094165153282556,
+          "w": 19.76,
+          "h": 27.41
+        },
+        {
+          "label": "step-5",
+          "zoom": 8.08,
+          "scale": 0.7446983421507372,
+          "w": 18.18,
+          "h": 25.22
+        },
+        {
+          "label": "step-4",
+          "zoom": 5.39,
+          "scale": 0.6800789098700183,
+          "w": 16.6,
+          "h": 23.03
+        },
+        {
+          "label": "step-3",
+          "zoom": 3.59,
+          "scale": 0.6152126024316711,
+          "w": 15.02,
+          "h": 20.83
+        },
+        {
+          "label": "step-2",
+          "zoom": 2.39,
+          "scale": 0.5502719697692415,
+          "w": 13.44,
+          "h": 18.63
+        },
+        {
+          "label": "step-1",
+          "zoom": 1.59,
+          "scale": 0.4852195249416214,
+          "w": 11.85,
+          "h": 16.43
+        },
+        {
+          "label": "fit",
+          "zoom": 1.056675749318801,
+          "scale": 0.42,
+          "w": 10.25,
+          "h": 14.22
+        }
+      ]
+    },
+    "fit-shrinks-to-42-percent-stationary": {
+      "ok": true,
+      "detail": {
+        "fit": {
+          "label": "fit",
+          "zoom": 1.056675749318801,
+          "scale": 0.42,
+          "w": 10.25,
+          "h": 14.22
+        },
+        "max": {
+          "label": "step-9",
+          "zoom": 40,
+          "scale": 1,
+          "w": 24.41,
+          "h": 33.86
+        },
+        "ratio": {
+          "w": 0.42,
+          "h": 0.42
+        }
+      }
+    },
+    "max-not-oversized-stationary": {
+      "ok": true,
+      "detail": {
+        "max": {
+          "label": "step-9",
+          "zoom": 40,
+          "scale": 1,
+          "w": 24.41,
+          "h": 33.86
+        },
+        "limit": {
+          "w": 26,
+          "h": 36
+        }
+      }
+    },
+    "size-monotonic-zoom-in-idle-scout": {
+      "ok": true,
+      "detail": [
+        {
+          "label": "fit",
+          "zoom": 1.056675749318801,
+          "scale": 0.42,
+          "w": 12.3,
+          "h": 16.17
+        },
+        {
+          "label": "step-1",
+          "zoom": 1.59,
+          "scale": 0.4852195249416214,
+          "w": 14.21,
+          "h": 18.68
+        },
+        {
+          "label": "step-2",
+          "zoom": 2.39,
+          "scale": 0.5502719697692415,
+          "w": 16.12,
+          "h": 21.19
+        },
+        {
+          "label": "step-3",
+          "zoom": 3.59,
+          "scale": 0.6152126024316711,
+          "w": 18.02,
+          "h": 23.69
+        },
+        {
+          "label": "step-4",
+          "zoom": 5.39,
+          "scale": 0.6800789098700183,
+          "w": 19.92,
+          "h": 26.18
+        },
+        {
+          "label": "step-5",
+          "zoom": 8.08,
+          "scale": 0.7446983421507372,
+          "w": 21.81,
+          "h": 28.67
+        },
+        {
+          "label": "step-6",
+          "zoom": 12.12,
+          "scale": 0.8094165153282556,
+          "w": 23.71,
+          "h": 31.16
+        },
+        {
+          "label": "step-7",
+          "zoom": 18.18,
+          "scale": 0.8741346885057741,
+          "w": 25.6,
+          "h": 33.66
+        },
+        {
+          "label": "step-8",
+          "zoom": 27.27,
+          "scale": 0.9388528616832925,
+          "w": 27.5,
+          "h": 36.15
+        },
+        {
+          "label": "step-9",
+          "zoom": 40,
+          "scale": 1,
+          "w": 29.29,
+          "h": 38.5
+        }
+      ]
+    },
+    "size-non-increasing-on-zoom-out-idle-scout": {
+      "ok": true,
+      "detail": [
+        {
+          "label": "step-9",
+          "zoom": 40,
+          "scale": 1,
+          "w": 29.29,
+          "h": 38.5
+        },
+        {
+          "label": "step-8",
+          "zoom": 27.27,
+          "scale": 0.9388528616832925,
+          "w": 27.5,
+          "h": 36.15
+        },
+        {
+          "label": "step-7",
+          "zoom": 18.18,
+          "scale": 0.8741346885057741,
+          "w": 25.6,
+          "h": 33.66
+        },
+        {
+          "label": "step-6",
+          "zoom": 12.12,
+          "scale": 0.8094165153282556,
+          "w": 23.71,
+          "h": 31.16
+        },
+        {
+          "label": "step-5",
+          "zoom": 8.08,
+          "scale": 0.7446983421507372,
+          "w": 21.81,
+          "h": 28.67
+        },
+        {
+          "label": "step-4",
+          "zoom": 5.39,
+          "scale": 0.6800789098700183,
+          "w": 19.92,
+          "h": 26.18
+        },
+        {
+          "label": "step-3",
+          "zoom": 3.59,
+          "scale": 0.6152126024316711,
+          "w": 18.02,
+          "h": 23.69
+        },
+        {
+          "label": "step-2",
+          "zoom": 2.39,
+          "scale": 0.5502719697692415,
+          "w": 16.12,
+          "h": 21.19
+        },
+        {
+          "label": "step-1",
+          "zoom": 1.59,
+          "scale": 0.4852195249416214,
+          "w": 14.21,
+          "h": 18.68
+        },
+        {
+          "label": "fit",
+          "zoom": 1.056675749318801,
+          "scale": 0.42,
+          "w": 12.3,
+          "h": 16.17
+        }
+      ]
+    },
+    "fit-shrinks-to-42-percent-idle-scout": {
+      "ok": true,
+      "detail": {
+        "fit": {
+          "label": "fit",
+          "zoom": 1.056675749318801,
+          "scale": 0.42,
+          "w": 12.3,
+          "h": 16.17
+        },
+        "max": {
+          "label": "step-9",
+          "zoom": 40,
+          "scale": 1,
+          "w": 29.29,
+          "h": 38.5
+        },
+        "ratio": {
+          "w": 0.42,
+          "h": 0.42
+        }
+      }
+    },
+    "max-not-oversized-idle-scout": {
+      "ok": true,
+      "detail": {
+        "max": {
+          "label": "step-9",
+          "zoom": 40,
+          "scale": 1,
+          "w": 29.29,
+          "h": 38.5
+        },
+        "limit": {
+          "w": 31,
+          "h": 41
+        }
+      }
+    },
+    "size-monotonic-zoom-in-moving": {
+      "ok": true,
+      "detail": [
+        {
+          "label": "fit",
+          "zoom": 1.056675749318801,
+          "scale": 0.42,
+          "w": 12,
+          "h": 15.87
+        },
+        {
+          "label": "step-1",
+          "zoom": 1.59,
+          "scale": 0.4852195249416214,
+          "w": 13.86,
+          "h": 18.34
+        },
+        {
+          "label": "step-2",
+          "zoom": 2.39,
+          "scale": 0.5502719697692415,
+          "w": 15.72,
+          "h": 20.79
+        },
+        {
+          "label": "step-3",
+          "zoom": 3.59,
+          "scale": 0.6152126024316711,
+          "w": 17.57,
+          "h": 23.25
+        },
+        {
+          "label": "step-4",
+          "zoom": 5.39,
+          "scale": 0.6800789098700183,
+          "w": 19.42,
+          "h": 25.7
+        },
+        {
+          "label": "step-5",
+          "zoom": 8.08,
+          "scale": 0.7446983421507372,
+          "w": 21.27,
+          "h": 28.14
+        },
+        {
+          "label": "step-6",
+          "zoom": 12.12,
+          "scale": 0.8094165153282556,
+          "w": 23.12,
+          "h": 30.59
+        },
+        {
+          "label": "step-7",
+          "zoom": 18.18,
+          "scale": 0.8741346885057741,
+          "w": 24.97,
+          "h": 33.03
+        },
+        {
+          "label": "step-8",
+          "zoom": 27.27,
+          "scale": 0.9388528616832925,
+          "w": 26.81,
+          "h": 35.48
+        },
+        {
+          "label": "step-9",
+          "zoom": 40,
+          "scale": 1,
+          "w": 28.56,
+          "h": 37.79
+        }
+      ]
+    },
+    "size-non-increasing-on-zoom-out-moving": {
+      "ok": true,
+      "detail": [
+        {
+          "label": "step-9",
+          "zoom": 40,
+          "scale": 1,
+          "w": 28.56,
+          "h": 37.79
+        },
+        {
+          "label": "step-8",
+          "zoom": 27.27,
+          "scale": 0.9388528616832925,
+          "w": 26.81,
+          "h": 35.48
+        },
+        {
+          "label": "step-7",
+          "zoom": 18.18,
+          "scale": 0.8741346885057741,
+          "w": 24.97,
+          "h": 33.03
+        },
+        {
+          "label": "step-6",
+          "zoom": 12.12,
+          "scale": 0.8094165153282556,
+          "w": 23.12,
+          "h": 30.59
+        },
+        {
+          "label": "step-5",
+          "zoom": 8.08,
+          "scale": 0.7446983421507372,
+          "w": 21.27,
+          "h": 28.14
+        },
+        {
+          "label": "step-4",
+          "zoom": 5.39,
+          "scale": 0.6800789098700183,
+          "w": 19.42,
+          "h": 25.7
+        },
+        {
+          "label": "step-3",
+          "zoom": 3.59,
+          "scale": 0.6152126024316711,
+          "w": 17.57,
+          "h": 23.25
+        },
+        {
+          "label": "step-2",
+          "zoom": 2.39,
+          "scale": 0.5502719697692415,
+          "w": 15.72,
+          "h": 20.79
+        },
+        {
+          "label": "step-1",
+          "zoom": 1.59,
+          "scale": 0.4852195249416214,
+          "w": 13.86,
+          "h": 18.34
+        },
+        {
+          "label": "fit",
+          "zoom": 1.056675749318801,
+          "scale": 0.42,
+          "w": 12,
+          "h": 15.87
+        }
+      ]
+    },
+    "fit-shrinks-to-42-percent-moving": {
+      "ok": true,
+      "detail": {
+        "fit": {
+          "label": "fit",
+          "zoom": 1.056675749318801,
+          "scale": 0.42,
+          "w": 12,
+          "h": 15.87
+        },
+        "max": {
+          "label": "step-9",
+          "zoom": 40,
+          "scale": 1,
+          "w": 28.56,
+          "h": 37.79
+        },
+        "ratio": {
+          "w": 0.42,
+          "h": 0.42
+        }
+      }
+    },
+    "max-not-oversized-moving": {
+      "ok": true,
+      "detail": {
+        "max": {
+          "label": "step-9",
+          "zoom": 40,
+          "scale": 1,
+          "w": 28.56,
+          "h": 37.79
+        },
+        "limit": {
+          "w": 31,
+          "h": 40
+        }
+      }
+    },
+    "size-monotonic-zoom-in-returning": {
+      "ok": true,
+      "detail": [
+        {
+          "label": "fit",
+          "zoom": 1.056675749318801,
+          "scale": 0.42,
+          "w": 12.33,
+          "h": 16.4
+        },
+        {
+          "label": "step-1",
+          "zoom": 1.59,
+          "scale": 0.4852195249416214,
+          "w": 14.24,
+          "h": 18.95
+        },
+        {
+          "label": "step-2",
+          "zoom": 2.39,
+          "scale": 0.5502719697692415,
+          "w": 16.15,
+          "h": 21.49
+        },
+        {
+          "label": "step-3",
+          "zoom": 3.59,
+          "scale": 0.6152126024316711,
+          "w": 18.06,
+          "h": 24.03
+        },
+        {
+          "label": "step-4",
+          "zoom": 5.39,
+          "scale": 0.6800789098700183,
+          "w": 19.97,
+          "h": 26.56
+        },
+        {
+          "label": "step-5",
+          "zoom": 8.08,
+          "scale": 0.7446983421507372,
+          "w": 21.86,
+          "h": 29.08
+        },
+        {
+          "label": "step-6",
+          "zoom": 12.12,
+          "scale": 0.8094165153282556,
+          "w": 23.76,
+          "h": 31.61
+        },
+        {
+          "label": "step-7",
+          "zoom": 18.18,
+          "scale": 0.8741346885057741,
+          "w": 25.66,
+          "h": 34.14
+        },
+        {
+          "label": "step-8",
+          "zoom": 27.27,
+          "scale": 0.9388528616832925,
+          "w": 27.56,
+          "h": 36.67
+        },
+        {
+          "label": "step-9",
+          "zoom": 40,
+          "scale": 1,
+          "w": 29.36,
+          "h": 39.05
+        }
+      ]
+    },
+    "size-non-increasing-on-zoom-out-returning": {
+      "ok": true,
+      "detail": [
+        {
+          "label": "step-9",
+          "zoom": 40,
+          "scale": 1,
+          "w": 29.36,
+          "h": 39.05
+        },
+        {
+          "label": "step-8",
+          "zoom": 27.27,
+          "scale": 0.9388528616832925,
+          "w": 27.56,
+          "h": 36.67
+        },
+        {
+          "label": "step-7",
+          "zoom": 18.18,
+          "scale": 0.8741346885057741,
+          "w": 25.66,
+          "h": 34.14
+        },
+        {
+          "label": "step-6",
+          "zoom": 12.12,
+          "scale": 0.8094165153282556,
+          "w": 23.76,
+          "h": 31.61
+        },
+        {
+          "label": "step-5",
+          "zoom": 8.08,
+          "scale": 0.7446983421507372,
+          "w": 21.86,
+          "h": 29.08
+        },
+        {
+          "label": "step-4",
+          "zoom": 5.39,
+          "scale": 0.6800789098700183,
+          "w": 19.97,
+          "h": 26.56
+        },
+        {
+          "label": "step-3",
+          "zoom": 3.59,
+          "scale": 0.6152126024316711,
+          "w": 18.06,
+          "h": 24.03
+        },
+        {
+          "label": "step-2",
+          "zoom": 2.39,
+          "scale": 0.5502719697692415,
+          "w": 16.15,
+          "h": 21.49
+        },
+        {
+          "label": "step-1",
+          "zoom": 1.59,
+          "scale": 0.4852195249416214,
+          "w": 14.24,
+          "h": 18.95
+        },
+        {
+          "label": "fit",
+          "zoom": 1.056675749318801,
+          "scale": 0.42,
+          "w": 12.33,
+          "h": 16.4
+        }
+      ]
+    },
+    "fit-shrinks-to-42-percent-returning": {
+      "ok": true,
+      "detail": {
+        "fit": {
+          "label": "fit",
+          "zoom": 1.056675749318801,
+          "scale": 0.42,
+          "w": 12.33,
+          "h": 16.4
+        },
+        "max": {
+          "label": "step-9",
+          "zoom": 40,
+          "scale": 1,
+          "w": 29.36,
+          "h": 39.05
+        },
+        "ratio": {
+          "w": 0.42,
+          "h": 0.42
+        }
+      }
+    },
+    "max-not-oversized-returning": {
+      "ok": true,
+      "detail": {
+        "max": {
+          "label": "step-9",
+          "zoom": 40,
+          "scale": 1,
+          "w": 29.36,
+          "h": 39.05
+        },
+        "limit": {
+          "w": 40,
+          "h": 44
+        }
+      }
+    }
+  },
+  "finishedAt": "2026-10-31T03:36:34.498Z"
+}

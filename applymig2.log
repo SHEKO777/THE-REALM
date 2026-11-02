@@ -1,0 +1,7 @@
+dev: DDL applied (5 statements)
+dev: ledger recorded
+dev: ledgerChecksumMatch=true
+test: DDL applied (5 statements)
+test: ledger recorded
+test: ledgerChecksumMatch=true
+APPLY_OK 20261013000000_phase_19_hero_warfare

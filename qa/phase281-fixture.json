@@ -1,0 +1,36 @@
+{
+  "base": "http://localhost:3003",
+  "email": "phase291browser@example.com",
+  "password": "Phase281!qa",
+  "displayName": "QaBrowser291",
+  "playerId": "81411dd8-be8b-4d86-ac5d-c87486b00035",
+  "worldId": "1955ea8c-ee41-40f7-9be3-56a974e112ef",
+  "capital": {
+    "regionKey": "region-6085",
+    "x": 106085,
+    "y": 0
+  },
+  "field": {
+    "regionKey": "region-5731",
+    "x": 105731,
+    "y": 0
+  },
+  "scout": {
+    "farRegionKey": "region-4720",
+    "route": [
+      "region-6085",
+      "region-6421",
+      "region-6341",
+      "region-7139",
+      "region-5753",
+      "region-5657",
+      "region-4720"
+    ]
+  },
+  "army": {
+    "id": "66688c5d-6492-445d-8155-50de2d533b27",
+    "regionKey": "region-5731"
+  },
+  "discoveredCount": 11,
+  "createdAt": "2026-10-31T03:34:27.186Z"
+}

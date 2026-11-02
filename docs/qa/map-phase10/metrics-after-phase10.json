@@ -1,0 +1,51 @@
+﻿{
+  "WORLD_W": 3878,
+  "WORLD_H": 2370,
+  "SCALE": 2,
+  "landBBox": [
+    132,
+    32,
+    3662,
+    2284
+  ],
+  "mainRingBBox": [
+    294,
+    32,
+    3662,
+    2246
+  ],
+  "voidBBox": [
+    1620,
+    814,
+    2266,
+    1452
+  ],
+  "voidCenter": [
+    1928,
+    1146
+  ],
+  "landArea": 4033228,
+  "regions": 4000,
+  "islands": 11,
+  "holes": 5,
+  "mainRingVerts": 1438,
+  "metrics": {
+    "count": 4000,
+    "unique": 4000,
+    "minArea": 116.72585000051185,
+    "maxArea": 2544.056199999526,
+    "meanArea": 1008.3068849595836,
+    "medianArea": 985.4896346572787,
+    "generationMs": 409,
+    "signature": "3543538630",
+    "emptyRegions": 0,
+    "triangulationError": 5.951733997972119e-16,
+    "seedSeparation": 21
+  },
+  "decorations": {
+    "branches": 24,
+    "ridge": 14,
+    "dots": 1,
+    "cracks": 8
+  }
+}

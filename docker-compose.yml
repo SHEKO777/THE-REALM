@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: the-realm-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: realm
+      POSTGRES_PASSWORD: realm_dev_password
+      POSTGRES_DB: the_realm
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:

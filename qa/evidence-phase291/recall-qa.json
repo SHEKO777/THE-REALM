@@ -1,0 +1,752 @@
+{
+  "startedAt": "2026-10-29T01:35:48.281Z",
+  "steps": [
+    {
+      "at": "2026-10-29T01:35:51.209Z",
+      "step": "0-state",
+      "data": {
+        "scout": {
+          "regionKey": "region-6254",
+          "status": "IDLE"
+        },
+        "hq": {
+          "regionKey": "region-4662",
+          "level": 1
+        },
+        "recall": {
+          "previousRegionKey": null,
+          "canReturnToPrevious": false,
+          "previousReason": "No previous region is recorded for this scout.",
+          "canReturnToHq": true,
+          "hqReason": null,
+          "returningTo": null
+        },
+        "discovered": 16
+      }
+    },
+    {
+      "at": "2026-10-29T01:35:52.370Z",
+      "step": "1-launch",
+      "data": {
+        "status": 200,
+        "body": {
+          "success": true,
+          "data": {
+            "mission": {
+              "id": "4a3b809d-7f89-434e-9f48-966c15cb1cb2",
+              "originRegionKey": "region-6254",
+              "targetRegionKey": "region-5265",
+              "route": [
+                "region-6254",
+                "region-5265"
+              ],
+              "routeIndex": 0,
+              "startFraction": 0,
+              "status": "MOVING",
+              "departsAt": "2026-10-29T01:35:52.147Z",
+              "arrivesAt": "2026-10-29T01:36:02.147Z",
+              "discoveryEndsAt": "2026-10-29T01:36:07.147Z",
+              "completedAt": null,
+              "cancelledAt": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "at": "2026-10-29T01:36:08.662Z",
+      "step": "1-complete",
+      "data": {
+        "scout": {
+          "regionKey": "region-5265",
+          "status": "IDLE"
+        },
+        "recall": {
+          "previousRegionKey": "region-6254",
+          "canReturnToPrevious": true,
+          "previousReason": null,
+          "canReturnToHq": true,
+          "hqReason": null,
+          "returningTo": null
+        },
+        "discovered": 17
+      }
+    },
+    {
+      "at": "2026-10-29T01:36:12.666Z",
+      "step": "1-ui-marker",
+      "data": {
+        "x": 606.426513671875,
+        "y": 684.0369262695312,
+        "w": 29.291259765625,
+        "h": 38.502685546875
+      }
+    },
+    {
+      "at": "2026-10-29T01:36:16.633Z",
+      "step": "2-zoom",
+      "data": {
+        "zoom": 40,
+        "fitZoom": 1.056675749318801,
+        "viewBox": "1163.7654085981828 2368.579267343437 132.54579439252336 96.95",
+        "pan": {
+          "x": 1230.0383057944446,
+          "y": 2417.054267343437
+        }
+      }
+    },
+    {
+      "at": "2026-10-29T01:36:16.634Z",
+      "step": "2-marker-at-zoom",
+      "data": {
+        "x": 735.64,
+        "y": 741.6,
+        "w": 32.4,
+        "h": 50.65,
+        "cx": 751.84,
+        "cy": 766.92,
+        "attrs": {
+          "data-testid": "scout-marker",
+          "data-region-key": "region-5265",
+          "data-status": "IDLE",
+          "data-moving": "0",
+          "data-walking": "0",
+          "data-heading": "0.000",
+          "data-selected": "1",
+          "data-hit-radius-px": "24",
+          "transform": "translate(1230.0181394624578 2461.781860234656) scale(0.17474299065420562)"
+        }
+      }
+    },
+    {
+      "at": "2026-10-29T01:36:17.638Z",
+      "step": "3-network",
+      "data": [
+        {
+          "url": "/api/world/scout/recall",
+          "method": "POST",
+          "body": "{\"destination\":\"previous\"}",
+          "at": 1793237776829,
+          "status": 200,
+          "json": {
+            "success": true,
+            "data": {
+              "id": "ae7c80c9-be28-468f-ad73-771f53e245d3",
+              "status": "RETURNING",
+              "regionKey": "region-5265",
+              "recalled": true,
+              "destination": "previous",
+              "targetRegionKey": "region-6254",
+              "mission": {
+                "id": "1cd45308-c650-4da3-a1fd-a7046f47d59a",
+                "originRegionKey": "region-5265",
+                "targetRegionKey": "region-6254",
+                "route": [
+                  "region-5265",
+                  "region-6254"
+                ],
+                "routeIndex": 0,
+                "startFraction": 0,
+                "status": "RETURNING",
+                "departsAt": "2026-10-29T01:36:16.835Z",
+                "arrivesAt": "2026-10-29T01:36:26.835Z",
+                "discoveryEndsAt": "2026-10-29T01:36:26.835Z",
+                "completedAt": null,
+                "cancelledAt": null
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-10-29T01:36:21.475Z",
+      "step": "3-movement",
+      "data": {
+        "sample0": {
+          "x": 718.69,
+          "y": 756.3,
+          "w": 33.96,
+          "h": 52.07,
+          "cx": 735.67,
+          "cy": 782.34,
+          "attrs": {
+            "data-testid": "scout-marker",
+            "data-region-key": "region-6254",
+            "data-status": "RETURNING",
+            "data-moving": "1",
+            "data-walking": "1",
+            "data-heading": "2.333",
+            "data-selected": "1",
+            "data-hit-radius-px": "24",
+            "transform": "translate(1228.0262707581705 2463.8691453470783) scale(0.17474299065420562)"
+          }
+        },
+        "sample1": {
+          "x": 700.03,
+          "y": 777.53,
+          "w": 34.68,
+          "h": 52.04,
+          "cx": 717.37,
+          "cy": 803.55,
+          "attrs": {
+            "data-testid": "scout-marker",
+            "data-region-key": "region-6254",
+            "data-status": "RETURNING",
+            "data-moving": "1",
+            "data-walking": "1",
+            "data-heading": "2.333",
+            "data-selected": "1",
+            "data-hit-radius-px": "24",
+            "transform": "translate(1225.408261508286 2466.612564991007) scale(0.17474299065420562)"
+          }
+        },
+        "sample2": {
+          "x": 657.89,
+          "y": 821.56,
+          "w": 35.02,
+          "h": 52.17,
+          "cx": 675.4,
+          "cy": 847.64,
+          "attrs": {
+            "data-testid": "scout-marker",
+            "data-region-key": "region-6254",
+            "data-status": "RETURNING",
+            "data-moving": "1",
+            "data-walking": "1",
+            "data-heading": "2.333",
+            "data-selected": "1",
+            "data-hit-radius-px": "24",
+            "transform": "translate(1219.9540755710261 2472.328022582525) scale(0.17474299065420562)"
+          }
+        }
+      }
+    },
+    {
+      "at": "2026-10-29T01:36:28.356Z",
+      "step": "3-arrival",
+      "data": {
+        "scout": {
+          "regionKey": "region-6254",
+          "status": "IDLE"
+        },
+        "recall": {
+          "previousRegionKey": "region-5265",
+          "canReturnToPrevious": true,
+          "previousReason": null,
+          "canReturnToHq": true,
+          "hqReason": null,
+          "returningTo": null
+        },
+        "discovered": 17
+      }
+    },
+    {
+      "at": "2026-10-29T01:36:32.958Z",
+      "step": "4-network",
+      "data": {
+        "url": "/api/world/scout/recall",
+        "method": "POST",
+        "body": "{\"destination\":\"hq\"}",
+        "at": 1793237792243,
+        "status": 200,
+        "json": {
+          "success": true,
+          "data": {
+            "id": "ae7c80c9-be28-468f-ad73-771f53e245d3",
+            "status": "RETURNING",
+            "regionKey": "region-6254",
+            "recalled": true,
+            "destination": "hq",
+            "targetRegionKey": "region-4662",
+            "mission": {
+              "id": "1815b4fd-dd10-4aff-9956-1f640b2a8941",
+              "originRegionKey": "region-6254",
+              "targetRegionKey": "region-4662",
+              "route": [
+                "region-6254",
+                "region-5911",
+                "region-4024",
+                "region-4783",
+                "region-5569",
+                "region-7177",
+                "region-4662"
+              ],
+              "routeIndex": 0,
+              "startFraction": 0,
+              "status": "RETURNING",
+              "departsAt": "2026-10-29T01:36:32.247Z",
+              "arrivesAt": "2026-10-29T01:37:32.247Z",
+              "discoveryEndsAt": "2026-10-29T01:37:32.247Z",
+              "completedAt": null,
+              "cancelledAt": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "at": "2026-10-29T01:37:33.762Z",
+      "step": "4-arrival",
+      "data": {
+        "scout": {
+          "regionKey": "region-4662",
+          "status": "IDLE"
+        },
+        "recall": {
+          "previousRegionKey": "region-6254",
+          "canReturnToPrevious": true,
+          "previousReason": null,
+          "canReturnToHq": false,
+          "hqReason": "The scout is already at the Scout HQ.",
+          "returningTo": null
+        }
+      }
+    }
+  ],
+  "checks": {
+    "previous-unavailable-at-start": {
+      "ok": true,
+      "detail": {
+        "previousRegionKey": null,
+        "canReturnToPrevious": false,
+        "previousReason": "No previous region is recorded for this scout.",
+        "canReturnToHq": true,
+        "hqReason": null,
+        "returningTo": null
+      }
+    },
+    "camp-available-with-hq": {
+      "ok": true,
+      "detail": null
+    },
+    "panel-says-no-previous": {
+      "ok": true,
+      "detail": "IDLE\nCamp · region-4662\n\nStationed at region-6254\n\nIn the field and available for return.\n\nReturn to Previous Region\nReturn to Scout Camp\n\nNo previous region is recorded for this scout.\n\nPrevious means the region this scout actually occupied before its current one. The server validates the route; an unavailable previous region is explained, never replaced by the camp."
+    },
+    "both-buttons-exist": {
+      "ok": true,
+      "detail": {
+        "prev": {
+          "disabled": true,
+          "text": "Return to Previous Region",
+          "title": "No previous region is recorded for this scout."
+        },
+        "camp": {
+          "disabled": false,
+          "text": "Return to Scout Camp",
+          "title": ""
+        }
+      }
+    },
+    "previous-disabled-camp-enabled": {
+      "ok": true,
+      "detail": {
+        "prev": {
+          "disabled": true,
+          "text": "Return to Previous Region",
+          "title": "No previous region is recorded for this scout."
+        },
+        "camp": {
+          "disabled": false,
+          "text": "Return to Scout Camp",
+          "title": ""
+        }
+      }
+    },
+    "missing-destination-400-validation": {
+      "ok": true,
+      "detail": {
+        "status": 400,
+        "body": {
+          "success": false,
+          "error": {
+            "code": "VALIDATION",
+            "message": "Choose a return destination (hq or previous)."
+          }
+        }
+      }
+    },
+    "previous-no-history-409": {
+      "ok": true,
+      "detail": {
+        "status": 409,
+        "body": {
+          "success": false,
+          "error": {
+            "code": "NO_PREVIOUS_REGION",
+            "message": "No previous region is recorded for this scout."
+          }
+        }
+      }
+    },
+    "launch-real-mission": {
+      "ok": true,
+      "detail": {
+        "id": "4a3b809d-7f89-434e-9f48-966c15cb1cb2",
+        "originRegionKey": "region-6254",
+        "targetRegionKey": "region-5265",
+        "route": [
+          "region-6254",
+          "region-5265"
+        ],
+        "routeIndex": 0,
+        "startFraction": 0,
+        "status": "MOVING",
+        "departsAt": "2026-10-29T01:35:52.147Z",
+        "arrivesAt": "2026-10-29T01:36:02.147Z",
+        "discoveryEndsAt": "2026-10-29T01:36:07.147Z",
+        "completedAt": null,
+        "cancelledAt": null
+      }
+    },
+    "real-mission-arrived": {
+      "ok": true,
+      "detail": {
+        "regionKey": "region-5265",
+        "status": "IDLE"
+      }
+    },
+    "previous-is-actual-field-region": {
+      "ok": true,
+      "detail": {
+        "previousRegionKey": "region-6254",
+        "canReturnToPrevious": true,
+        "previousReason": null,
+        "canReturnToHq": true,
+        "hqReason": null,
+        "returningTo": null
+      }
+    },
+    "previous-not-camp": {
+      "ok": true,
+      "detail": {
+        "previous": "region-6254",
+        "camp": "region-4662"
+      }
+    },
+    "both-destinations-offered": {
+      "ok": true,
+      "detail": {
+        "previousRegionKey": "region-6254",
+        "canReturnToPrevious": true,
+        "previousReason": null,
+        "canReturnToHq": true,
+        "hqReason": null,
+        "returningTo": null
+      }
+    },
+    "mission-discovered-exactly-target": {
+      "ok": true,
+      "detail": {
+        "before": 16,
+        "after": 17
+      }
+    },
+    "panel-shows-previous-badge": {
+      "ok": true,
+      "detail": "IDLE\nCamp · region-4662\nPrevious · region-6254\n\nStationed at region-5265\n\nIn the field. Last occupied region: region-6254.\n\nReturn to Previous Region\nReturn to Scout Camp\n\nPrevious means the region this scout actually occupied before its current one. The server validates the route; an unavailable previous region is explained, never replaced by the camp."
+    },
+    "panel-both-buttons-enabled": {
+      "ok": true,
+      "detail": null
+    },
+    "reached-high-zoom": {
+      "ok": true,
+      "detail": {
+        "zoom": 40,
+        "fitZoom": 1.056675749318801,
+        "viewBox": "1163.7654085981828 2368.579267343437 132.54579439252336 96.95",
+        "pan": {
+          "x": 1230.0383057944446,
+          "y": 2417.054267343437
+        }
+      }
+    },
+    "clicked-return-previous": {
+      "ok": true,
+      "detail": {
+        "x": 1028,
+        "y": 257.28125,
+        "disabled": false,
+        "w": 168,
+        "h": 34,
+        "text": "Return to Previous Region",
+        "clicked": true
+      }
+    },
+    "request-body-explicit-previous": {
+      "ok": true,
+      "detail": "{\"destination\":\"previous\"}"
+    },
+    "ack-destination-previous": {
+      "ok": true,
+      "detail": {
+        "id": "ae7c80c9-be28-468f-ad73-771f53e245d3",
+        "status": "RETURNING",
+        "regionKey": "region-5265",
+        "recalled": true,
+        "destination": "previous",
+        "targetRegionKey": "region-6254",
+        "mission": {
+          "id": "1cd45308-c650-4da3-a1fd-a7046f47d59a",
+          "originRegionKey": "region-5265",
+          "targetRegionKey": "region-6254",
+          "route": [
+            "region-5265",
+            "region-6254"
+          ],
+          "routeIndex": 0,
+          "startFraction": 0,
+          "status": "RETURNING",
+          "departsAt": "2026-10-29T01:36:16.835Z",
+          "arrivesAt": "2026-10-29T01:36:26.835Z",
+          "discoveryEndsAt": "2026-10-29T01:36:26.835Z",
+          "completedAt": null,
+          "cancelledAt": null
+        }
+      }
+    },
+    "ack-returning-mission": {
+      "ok": true,
+      "detail": {
+        "id": "1cd45308-c650-4da3-a1fd-a7046f47d59a",
+        "originRegionKey": "region-5265",
+        "targetRegionKey": "region-6254",
+        "route": [
+          "region-5265",
+          "region-6254"
+        ],
+        "routeIndex": 0,
+        "startFraction": 0,
+        "status": "RETURNING",
+        "departsAt": "2026-10-29T01:36:16.835Z",
+        "arrivesAt": "2026-10-29T01:36:26.835Z",
+        "discoveryEndsAt": "2026-10-29T01:36:26.835Z",
+        "completedAt": null,
+        "cancelledAt": null
+      }
+    },
+    "ack-route-starts-at-field": {
+      "ok": true,
+      "detail": [
+        "region-5265",
+        "region-6254"
+      ]
+    },
+    "ack-route-ends-at-previous": {
+      "ok": true,
+      "detail": [
+        "region-5265",
+        "region-6254"
+      ]
+    },
+    "panel-returning-to-previous": {
+      "ok": true,
+      "detail": "RETURNING\nCamp · region-4662\nPrevious · region-6254\n\nReturning to previous region region-6254\n\nDeparture region-5265 · arrives 10/29/2026, 4:36:26 AM\n\nRoute: region-5265 → region-6254\n\nReturn to Previous Region\nReturn to Scout Camp\n\nThe scout is already returning to its previous region.\n\nThe scout is already returning to its previous region.\n\nThe scout is riding along known land. The server owns the route and arrival time.\n\nReturn ordered — the scout is riding to the chosen destination."
+    },
+    "marker-moves-over-time": {
+      "ok": true,
+      "detail": {
+        "d1": 28.013462834858437,
+        "d2": 88.86260687150694
+      }
+    },
+    "repeat-previous-idempotent": {
+      "ok": true,
+      "detail": {
+        "id": "ae7c80c9-be28-468f-ad73-771f53e245d3",
+        "status": "RETURNING",
+        "regionKey": "region-5265",
+        "recalled": false,
+        "destination": "previous",
+        "targetRegionKey": "region-6254",
+        "mission": {
+          "id": "1cd45308-c650-4da3-a1fd-a7046f47d59a",
+          "originRegionKey": "region-5265",
+          "targetRegionKey": "region-6254",
+          "route": [
+            "region-5265",
+            "region-6254"
+          ],
+          "routeIndex": 0,
+          "startFraction": 0,
+          "status": "RETURNING",
+          "departsAt": "2026-10-29T01:36:16.835Z",
+          "arrivesAt": "2026-10-29T01:36:26.835Z",
+          "discoveryEndsAt": "2026-10-29T01:36:26.835Z",
+          "completedAt": null,
+          "cancelledAt": null
+        }
+      }
+    },
+    "different-destination-409-locked": {
+      "ok": true,
+      "detail": {
+        "status": 409,
+        "body": {
+          "success": false,
+          "error": {
+            "code": "SCOUT_RETURN_LOCKED",
+            "message": "This scout is already returning to another region. Wait for that return to finish."
+          }
+        }
+      }
+    },
+    "return-persists-across-refresh": {
+      "ok": true,
+      "detail": {
+        "before": "1cd45308-c650-4da3-a1fd-a7046f47d59a",
+        "after": "1cd45308-c650-4da3-a1fd-a7046f47d59a"
+      }
+    },
+    "marker-visible-after-refresh": {
+      "ok": true,
+      "detail": {
+        "x": 588.01,
+        "y": 667.3,
+        "w": 33.57,
+        "h": 40.61,
+        "cx": 604.8,
+        "cy": 687.61,
+        "attrs": {
+          "data-testid": "scout-marker",
+          "data-region-key": "region-6254",
+          "data-status": "RETURNING",
+          "data-moving": "1",
+          "data-walking": "1",
+          "data-heading": "2.333",
+          "data-selected": "0",
+          "data-hit-radius-px": "24",
+          "transform": "translate(1212.9727175713335 2479.643808299668) scale(6.614819759679573)"
+        }
+      }
+    },
+    "arrived-at-previous": {
+      "ok": true,
+      "detail": {
+        "regionKey": "region-6254",
+        "status": "IDLE"
+      }
+    },
+    "return-granted-no-discovery": {
+      "ok": true,
+      "detail": {
+        "before": 17,
+        "after": 17
+      }
+    },
+    "new-previous-is-region-left": {
+      "ok": true,
+      "detail": {
+        "previousRegionKey": "region-5265",
+        "canReturnToPrevious": true,
+        "previousReason": null,
+        "canReturnToHq": true,
+        "hqReason": null,
+        "returningTo": null
+      }
+    },
+    "panel-previous-chain-after-arrival": {
+      "ok": true,
+      "detail": "IDLE\nCamp · region-4662\nPrevious · region-5265\n\nStationed at region-6254\n\nIn the field. Last occupied region: region-5265.\n\nReturn to Previous Region\nReturn to Scout Camp\n\nPrevious means the region this scout actually occupied before its current one. The server validates the route; an unavailable previous region is explained, never replaced by the camp."
+    },
+    "clicked-return-camp": {
+      "ok": true,
+      "detail": {
+        "x": 1016.953125,
+        "y": 295.28125,
+        "disabled": false,
+        "w": 145.90625,
+        "h": 34,
+        "text": "Return to Scout Camp",
+        "clicked": true
+      }
+    },
+    "camp-request-body": {
+      "ok": true,
+      "detail": "{\"destination\":\"hq\"}"
+    },
+    "camp-targets-hq": {
+      "ok": true,
+      "detail": {
+        "id": "ae7c80c9-be28-468f-ad73-771f53e245d3",
+        "status": "RETURNING",
+        "regionKey": "region-6254",
+        "recalled": true,
+        "destination": "hq",
+        "targetRegionKey": "region-4662",
+        "mission": {
+          "id": "1815b4fd-dd10-4aff-9956-1f640b2a8941",
+          "originRegionKey": "region-6254",
+          "targetRegionKey": "region-4662",
+          "route": [
+            "region-6254",
+            "region-5911",
+            "region-4024",
+            "region-4783",
+            "region-5569",
+            "region-7177",
+            "region-4662"
+          ],
+          "routeIndex": 0,
+          "startFraction": 0,
+          "status": "RETURNING",
+          "departsAt": "2026-10-29T01:36:32.247Z",
+          "arrivesAt": "2026-10-29T01:37:32.247Z",
+          "discoveryEndsAt": "2026-10-29T01:37:32.247Z",
+          "completedAt": null,
+          "cancelledAt": null
+        }
+      }
+    },
+    "camp-route-starts-at-field": {
+      "ok": true,
+      "detail": [
+        "region-6254",
+        "region-5911",
+        "region-4024",
+        "region-4783",
+        "region-5569",
+        "region-7177",
+        "region-4662"
+      ]
+    },
+    "camp-route-ends-at-hq": {
+      "ok": true,
+      "detail": [
+        "region-6254",
+        "region-5911",
+        "region-4024",
+        "region-4783",
+        "region-5569",
+        "region-7177",
+        "region-4662"
+      ]
+    },
+    "panel-returning-to-camp": {
+      "ok": true,
+      "detail": "RETURNING\nCamp · region-4662\n\nReturning to Scout camp region-4662\n\nDeparture region-6254 · arrives 10/29/2026, 4:37:32 AM\n\nRoute: region-6254 → region-5911 → region-4024 → region-4783 → region-5569 → region-7177 → region-4662\n\nReturn to Previous Region\nReturn to Scout Camp\n\nThe scout is already returning to the Scout camp.\n\nThe scout is already returning to the Scout camp.\n\nThe scout is riding alo"
+    },
+    "arrived-at-camp": {
+      "ok": true,
+      "detail": {
+        "regionKey": "region-4662",
+        "status": "IDLE"
+      }
+    },
+    "at-camp-camp-return-disabled": {
+      "ok": true,
+      "detail": {
+        "previousRegionKey": "region-6254",
+        "canReturnToPrevious": true,
+        "previousReason": null,
+        "canReturnToHq": false,
+        "hqReason": "The scout is already at the Scout HQ.",
+        "returningTo": null
+      }
+    }
+  },
+  "finishedAt": "2026-10-29T01:37:33.763Z",
+  "ok": true
+}

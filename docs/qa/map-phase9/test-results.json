@@ -1,0 +1,90 @@
+{
+  "phase": "Phase 9 — Version B map refinement (1,500 regions, sea, dots, Void)",
+  "date": "2026-10-16",
+  "environment": {
+    "webDevServer": "http://localhost:5173 (Vite, HMR)",
+    "apiDevServer": "http://localhost:3001 (the_realm DB) — untouched",
+    "browserTab": "tab_2134e7fd-3a11-48e9-9ccf-cfe53f7b90ba @ http://localhost:5173/map",
+    "account": "fortsheko@gmail.com (existing session; no account/DB changes)",
+    "gpu": "NVIDIA GTX 1650 (D3D11)"
+  },
+  "worldIntegrityBeforeAfter": {
+    "method": "same before-metrics.mjs run against (a) Phase 9 checkpoint build (pre-change) and (b) current build; both files saved next to this one",
+    "before": { "file": "metrics-before-phase9.json", "regions": 4000, "signature": "3543538630", "seedSeparation": 21, "decorations": { "branches": 24, "snow": 2, "snowDots": 1, "pinks": 6, "ridge": 14, "dots": 1, "cracks": 8 } },
+    "after": { "file": "metrics-after-phase9.json", "regions": 1500, "signature": "2106561866", "seedSeparation": 34, "decorations": { "branches": 24, "ridge": 14, "dots": 1, "cracks": 8 } },
+    "identicalBetween": {
+      "WORLD_W": 3878, "WORLD_H": 2370, "SCALE": 2,
+      "landBBox": [132, 32, 3662, 2284],
+      "mainRingBBox": [294, 32, 3662, 2246],
+      "voidBBox": [1620, 814, 2266, 1452],
+      "voidCenter": [1928, 1146],
+      "landArea": 4033228,
+      "islands": 11, "holes": 5, "mainRingVerts": 1438
+    },
+    "liveBrowserIdentical": { "worldSize": "3878x2370", "fitZoom": 1.203986664079451, "fitViewBox": "-110 -425.48295454545473 4098 3220.9659090909095" },
+    "conclusion": "MAP NOT RESIZED — world dimensions, coordinate system, scale, viewBox, fit zoom, coastline, landmass bbox, Void bounds/centre identical; reduction achieved purely by regenerating fewer subdivisions over the SAME traced rings (worldBTraced.ts SHA256 prefix E744A9AF4FD1 unchanged)"
+  },
+  "geometryValidation": { "file": "geometry-validation-after.json", "results": {
+    "regionCount": 1500, "uniqueIds": 1500, "emptyRegions": 0,
+    "coverage": "20,000 land samples: 20,000 covered exactly once; 0 uncovered; 0 double-covered",
+    "seaSamples": "4,000 samples, 0 wrongly covered by regions",
+    "voidSamples": "275 samples, 0 wrongly covered by regions",
+    "holeStructure": "OK — Void aligned (hole area/rim disc ratio 1.004), islet on land, 4 lakes strictly inside mainland",
+    "areaConservation": "sum 4,033,269 vs land 4,033,228 — delta 0.0010%",
+    "tinyRegions": "<50 units^2: 0 | >8000 units^2: 0",
+    "minArea": 648.8, "meanArea": 2688.8, "medianArea": 2627.2, "maxArea": 5695.8,
+    "generationMs": "217-220 (offline), 167-170 (live browser)",
+    "determinism": "identical signature 2106561866 across separate module loads/processes (offline twice + every live browser reload)"
+  }},
+  "liveVerification": {
+    "regionPaths": 1500, "uniqueRegionIds": 1500,
+    "layerStructure": ["sea overlay (aria-hidden, below)", "map svg (aria-label 'World map')", "void effects overlay (aria-hidden, pointer-events:none, above)"],
+    "allThreeViewBoxesMatched": true, "screenCTMsIdentical": true,
+    "animatedElements": { "count": 5, "list": ["p9-drift-a (sea)", "p9-drift-b (sea)", "p9-void-spin-rev", "p9-void-spin", "p9-void-breathe"], "allInDedicatedOverlays": true, "playState": "running" },
+    "whitePinkDotElements": { "before": 9, "after": 0 },
+    "totalSvgElements": { "phase8": 4062, "phase9": 1590 },
+    "console": { "errors": 0, "warnings": 0 }
+  },
+  "selectionTests": {
+    "landHitSweep": { "landSamples": 40582, "hitRegions": 40581, "hitVoidBoundaryTies": 1, "hitSea": 0, "hitNull": 0, "hitOther": 0, "distinctRegionsHit": 1500, "note": "the single void hit lies EXACTLY on the traced boundary (edge distance 0.00) — an elementFromPoint tie, not interception" },
+    "perRegionClickSelect": { "total": 1500, "pass": 1500, "fail": 0, "overlayDExactMatch": true, "durationMs": 30011 },
+    "behaviorSuite": {
+      "D1_landClickSelects": "PASS (region-911)",
+      "D2_voidCentreInert": "PASS — hit path[data-void], selection kept",
+      "D3_voidRimInsideInert": "PASS — world (2264,1146) inside hole, selection kept",
+      "D4_seaClickClears": "PASS — overlay removed",
+      "D5_dragNeverSelects": "PASS — 5-move drag kept prior selection, no new selection",
+      "D6_landOutsideVoidRimSelects": "PASS — region-199 at world (2266,1146) (15 units from rim, 2 units from boundary) — Void no longer intercepts clicks outside its real boundary",
+      "D7_zoomFloorAndCap": "PASS — floor = fitZoom 1.203986664079451 with zoom-out disabled; cap = 40 with zoom-in disabled; Reset → exact fit (viewBox string-equal)",
+      "D8_edgePanExact": "PASS — at zoom 40 drag pans to exact world edges: left/top viewBox x,y = 0,0; right/bottom x+w,y+h = 3878,2370 (±0.01)",
+      "D9_minimap": "PASS — click + drag pan deltas [0,0] (exact) at zoom 40",
+      "D10_resizeGuards": "PASS — 500x900: viewBox finite + aspect correct; 0x0: viewBox finite + positive; restore → exact fit",
+      "D11_pauseAndReducedMotion": "PASS — .p9-anim-paused sets animation-play-state: paused on all 5; @media (prefers-reduced-motion: reduce) rule present with animation: none",
+      "D12_overlaysStaySynced": "PASS — after zoom 40 + large pan, all three viewBoxes identical"
+    }
+  },
+  "performance": {
+    "finding": "CSS animation INSIDE the main map SVG forces full-map repaint per frame: measured 34.7ms/frame avg (~29fps) with animations in-map vs 16.7ms (60fps) paused — fixed by moving ALL animated content into two dedicated viewport-synced overlay SVGs (sea below map, void effects above map); will-change removed as it did not help",
+    "afterFrames_animationsRunning": { "frames": 180, "avgMs": 16.8, "p50": 16.7, "p95": 16.8, "max": 33.3, "approxFps": 60 },
+    "before_phase8": { "idleLongTasks_5_2s": 0, "interactionPaced_longTasks": 0, "interactionPaced_wallMs": 1370, "startupLongTasks": 3, "startupTotalMs": 579, "startupNote": "includes 345ms world generation" },
+    "after_phase9": { "idleLongTasks_5_2s": 0, "idleNote": "with all 5 animations running", "interactionPaced_longTasks": 0, "interactionPaced_wallMs": 1366, "interactionProtocol": "identical paced protocol to BEFORE (8x zoom-pair with 50ms sleeps, 6 drags with 40ms sleeps, reset)", "generationMs": "167-170" },
+    "note": "dense no-yield click bursts occasionally produce one-off long tasks (GC/clustering) in both builds; the fair comparison is the identical paced protocol, which shows 0 long tasks before and after"
+  },
+  "toolchain": {
+    "tsc_noEmit_apps_web": "exit 0",
+    "eslint_4_changed_files": "exit 0",
+    "npm_run_build_apps_web": "exit 0 (6.04s; MapPageB chunk 44.75 kB; known pre-existing >500kB warning for index-*.js at 592.47 kB — unchanged debt)",
+    "browserConsole": "0 errors, 0 warnings across all verification runs"
+  },
+  "checkpoints": {
+    "phase9PreChange": "E:\\down\\chrom\\checkpoint-map-phase9-20261016 (4 source files + RESTORE.md + PROGRESS_MAP_PHASE8.md; SHA256 round-trip verified)",
+    "phase7": "E:\\down\\chrom\\checkpoint-map-phase7-20261016 — exists, 140 files, untouched (re-verified this session)",
+    "versionA_rollback": "http://localhost:5173/map?map=a (App.tsx untouched, SHA256 identical to checkpoint 9E0D86594184)"
+  },
+  "limitations": [
+    "OS-level prefers-reduced-motion emulation tool not available in this toolset: verified the CSS media rule is present and that programmatic play-state toggling works; actual OS-level behavior not emulated",
+    "1 of 40,582 land sweep samples sits exactly on the traced Void boundary (edge distance 0.00) and resolves to the Void by elementFromPoint tie — geometric edge case only",
+    "Harness quirk (not app behavior): stray real input events occasionally interleave with dispatched events; mitigated with synchronous dispatch blocks and retries; documented where it affected intermediate readings",
+    "rivers/roads present in the reference are not traced (pre-existing, carried from Phase 8); 16 FAM-DIFF capitals, sub-150px land specks, empty rocks export, procedural per-cell nation colors — all pre-existing, out of Phase 9 scope"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "phase": "before",
+  "source": "pre-change checkpoint restored into apps/web/src/pages/map/unitArt.ts; measured in the integrated preview at http://localhost:5173/map",
+  "container": "1040x664",
+  "fit": {
+    "zoom": 1.056675749318801,
+    "markerScale": 0.42,
+    "pxPerUnit": 0.18093,
+    "regionPxWidth": 5.79,
+    "scout": { "w": 12.3, "h": 16.17, "worldH": 89.4 },
+    "army": { "w": 10.25, "h": 14.22, "worldH": 78.6 }
+  },
+  "ladder": [
+    { "zoom": 1.056675749318801, "markerScale": 0.42, "pxPerUnit": 0.18093, "regionPx": 5.79, "armyW": 10.25, "armyH": 14.22, "scoutW": 12.3, "scoutH": 16.17, "armyWorldH": 78.6, "scoutWorldH": 89.4 },
+    { "zoom": 2.39, "markerScale": 0.5503, "pxPerUnit": 0.40922, "regionPx": 13.1, "armyW": 13.44, "armyH": 18.63, "scoutW": 16.12, "scoutH": 21.19, "armyWorldH": 45.5, "scoutWorldH": 51.8 },
+    { "zoom": 3.59, "markerScale": 0.6152, "pxPerUnit": 0.61469, "regionPx": 19.67, "armyW": 15.02, "armyH": 20.83, "scoutW": 18.02, "scoutH": 23.69, "armyWorldH": 33.9, "scoutWorldH": 38.5 },
+    { "zoom": 40, "markerScale": 1, "pxPerUnit": 6.84889, "regionPx": 219.16, "armyW": 24.42, "armyH": 33.86, "scoutW": 29.29, "scoutH": 38.5, "armyWorldH": 4.9, "scoutWorldH": 5.6 }
+  ],
+  "note": "Army/scout absolute CSS size shrinks only 2.4x across a 38x map zoom-out while their WORLD footprint inflates 16x (4.9 -> 78.6 units) and the marker goes from 0.15 to 2.4 regions tall. That inflation is the user-reported growth."
+}

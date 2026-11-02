@@ -1,0 +1,160 @@
+{
+  "phase": 12,
+  "date": "2026-10-16",
+  "scope": "Version B only - extend the playable world boundary outward (add new land in the short radial directions) toward ~1650.4 wu from the Void centre while preserving every existing region, colour, island, lake, the Void and the visual style",
+  "objective": {
+    "referenceRadiusWu": 1650.4,
+    "referenceDescription": "the legacy world's own farthest 32-ray radius (bearing 101.25 deg); the target is an approximately equidistant boundary with no shrink/crop/stretch/regeneration of existing geography",
+    "stopCondition": "if the actual geometry prevented a 5-10% radial spread without substantial distortion, stop and report instead of forcing geometry - NOT triggered: measured spread 7.87%"
+  },
+  "checkpoint": {
+    "location": "E:\\down\\chrom\\checkpoint-map-phase12-20261016",
+    "createdBeforeEdits": true,
+    "hashVerified": true,
+    "contents": ["App.tsx", "MapPageB.tsx", "worldB.ts", "worldBTraced.ts", "PROGRESS_MAP_PHASE11.md", "RESTORE.md", "SHA256SUMS.txt"],
+    "appendOnly": true,
+    "sha256PrefixesBefore": {
+      "apps/web/src/App.tsx": "9E0D86594184F14E",
+      "apps/web/src/pages/MapPageB.tsx": "189215389B378E39",
+      "apps/web/src/pages/map/worldB.ts": "1A6FE8BB1B694020",
+      "apps/web/src/pages/map/worldBTraced.ts": "E744A9AF4FD14FAA"
+    },
+    "sha256PrefixesAfter": {
+      "App.tsx": "9E0D86594184F14E (IDENTICAL to checkpoint - untouched)",
+      "MapPageB.tsx": "BCDA8EE0CC4E5104 (changed - bounds/camera/sea/minimap + pan clamps)",
+      "worldB.ts": "B0CA241C08C0D385 (changed - extension build + lagoon notch)",
+      "worldBTraced.ts": "6BCBC3FA471490CE (changed - EXT_B chains appended)"
+    },
+    "rollback": "copy the checkpoint files back; map-level fallback /map?map=a (App.tsx MAP_DEFAULT untouched)"
+  },
+  "codeChange": {
+    "filesChanged": [
+      "apps/web/src/pages/map/worldB.ts",
+      "apps/web/src/pages/map/worldBTraced.ts",
+      "apps/web/src/pages/MapPageB.tsx"
+    ],
+    "notTouched": [
+      "apps/web/src/App.tsx (byte-identical to checkpoint)",
+      "all 4,000 legacy regions (byte-identical, see regionPreservation)",
+      "backend/DB/accounts/gameplay (none touched)",
+      "legacy worldBTraced rings (EXT_B appended only)"
+    ],
+    "newConstants": { "WORLD_MIN_Y": -580, "WORLD_MAX_Y": 2870, "WORLD_SPAN_H": 3450, "WORLD_H": "2370 (legacy value, informational only)" },
+    "extensionBuild": {
+      "chains": "EXT_B in worldBTraced.ts: north, south, west lobe, lagoon shore; each authored as ctrl points + wiggle + step (degrees) + taper in the traced style",
+      "splicing": "each chain replaces the legacy coast arc between two existing mainRing vertices (attachIdx below) and is walked in reversed interior order so the loop closes exactly at the attach vertices",
+      "seeding": "mulberry32(SEED ^ 0x9e3779b9), grid min separation 21 wu, seeded only inside the new polygons (extIsLand)",
+      "tiling": "same machinery as legacy: Voronoi cells via half-plane clipping, clipped to the extension triangle cover (clipToExt), shared edges cancelled, rings stitched, ear-clip triangulation; deterministic ids region-4000..region-7481"
+    },
+    "lagoon": "the southern lagoon is a NOTCH of the south land polygon boundary (single simple polygon: coast 455..593 + reversed shore ring 593->837 + coast 837..892 + reversed south chain interior 892->455; triangulate(southPoly, [])). The southern islet + SE rocks stay separate islands surrounded by the lagoon water."
+  },
+  "totals": {
+    "regions": 7482,
+    "uniqueIds": 7482,
+    "ids": "region-0 .. region-7481 (contiguous, stable seed order)",
+    "emptyRegions": 0,
+    "seedSeparationWu": 21,
+    "minArea": 116.7,
+    "maxArea": 2544.1,
+    "generationMs": 1868,
+    "legacyRegions": 4000,
+    "extensionRegions": 3482
+  },
+  "regionPreservation": {
+    "method": "FNV-1a (offset 2166136261, prime 16777619) over the first 4,000 regions' `id + ':' + d + ':' + color` (same accumulator formula as the module's own metrics.signature)",
+    "legacyFnV": 3543538630,
+    "baselineFnV": 3543538630,
+    "matchesCheckpointBaseline": true,
+    "measuredPreFixBuild": 3543538630,
+    "measuredPostFixBuild": 3543538630,
+    "verdict": "the 4,000 legacy regions are byte-identical (geometry, colours, ids, order) after the Phase 12 edits; all Phase 12 code runs after the legacy build and the legacy code path was not modified"
+  },
+  "extension": {
+    "count": 3482,
+    "areaW2": 3510683,
+    "triError": 3.1833890963742458e-15,
+    "polyArea": { "north": 1729744, "south": 1684413, "lobe": 96527, "lagoon": 581091 },
+    "triArea": { "north": 1729744, "south": 1684413, "lobe": 96527 },
+    "triAreaEqualsPolyAreaPerGroup": true,
+    "bbox": { "x0": 241.87, "y0": -526.29, "x1": 3471.37, "y1": 2824.88 },
+    "chainBoundsOk": true,
+    "attachIdx": { "north": [1200, 304], "south": [455, 892], "lobe": [945, 1048], "lagoon": [593, 837] },
+    "attachBearingsDeg": { "north": "302 -> 76 (through 0)", "south": "122 -> 250", "lobe": "266 -> 280", "lagoon": "226 -> 144 (direction -1)" },
+    "southAreaIdentity": "south polyArea (notch, 1,684,413) = old south (2,265,503) - lagoon (581,091) exactly"
+  },
+  "radialMeasurement": {
+    "method": "32 evenly spaced bearings (0..348.75, step 11.25) from the real Void centre (1928, 1146); ray-edge intersections against the actual playable boundary rings; land predicate at interval midpoints (inside coast and outside every water hole, or inside an island); farthest land interval end = playable radial extent; bearings = (math deg + 90) % 360",
+    "boundaryRingsBefore": "mainRing + holes[0..4] + islands (legacy world)",
+    "boundaryRingsAfter": "coastRing + all 6 holes (incl. lagoon) + islands",
+    "bearingsDeg": [0, 11.25, 22.5, 33.75, 45, 56.25, 67.5, 78.75, 90, 101.25, 112.5, 123.75, 135, 146.25, 157.5, 168.75, 180, 191.25, 202.5, 213.75, 225, 236.25, 247.5, 258.75, 270, 281.25, 292.5, 303.75, 315, 326.25, 337.5, 348.75],
+    "before": [1114.0, 1135.8, 1205.8, 1339.8, 1436.8, 877.3, 1001.6, 1574.2, 1608.0, 1650.4, 1566.0, 1317.6, 1016.3, 931.3, 632.6, 1105.4, 1104.0, 1052.5, 899.5, 812.1, 953.2, 1198.9, 1358.1, 1613.4, 1398.0, 1576.7, 1619.3, 1263.6, 1232.4, 1339.8, 1205.8, 1135.8],
+    "after": [1672.1, 1683.8, 1683.3, 1674.6, 1685.8, 1692.9, 1663.7, 1574.2, 1608.0, 1650.4, 1566.0, 1634.0, 1692.5, 1699.7, 1695.9, 1682.3, 1677.2, 1675.0, 1684.5, 1683.5, 1679.5, 1686.1, 1647.0, 1613.4, 1665.1, 1576.7, 1619.3, 1603.7, 1692.7, 1698.8, 1685.3, 1673.5],
+    "beforeStats": { "min": 632.6, "minBearingDeg": 157.5, "max": 1650.4, "maxBearingDeg": 101.25, "mean": 1227.4, "spreadPct": 61.67 },
+    "afterStats": { "min": 1566.0, "minBearingDeg": 112.5, "max": 1699.7, "maxBearingDeg": 146.25, "mean": 1660.0, "spreadPct": 7.87 },
+    "unchangedBearingsDeg": [78.75, 90, 101.25, 112.5, 258.75, 281.25, 292.5],
+    "unchangedNote": "7 bearings lie on the untouched 'E flank kept as traced' and the NW/W reaches of the legacy coast - identical by construction",
+    "beyondSamplingResidual": "the pre-existing W island's far corner (132, 1316): r = 1804.2 wu at bearing 264.6 deg sits between the sampled 258.75 and 270 bearings (untouched legacy island; measured, not in the 32-ray table)",
+    "verdict": "target band 5-10% reached (7.87%); mean radius 1660.0 wu ~ the 1650.4 reference; no forced geometry, stop condition not triggered"
+  },
+  "southernArchipelago": {
+    "requirement": "keep the southern islet and rocks as separate islands surrounded by water, preserving their existing geometry and identity",
+    "islandRings": "untouched (worldBTraced ISLANDS_B unchanged; only EXT_B appended)",
+    "isletBBox": [1920, 1938, 2128, 2284],
+    "boundaryIntersectionCheck": "for each of the 11 island rings: 0 segment intersections with coastRing and 0 with the lagoon ring",
+    "result": "all 11 islands (incl. the southern islet chain) remain separate, water-surrounded islands; lagoon water surrounds the islet and the SE rocks; visually confirmed in p12-after-south-lagoon.png and p12fix-z1.png"
+  },
+  "artifactFix": {
+    "symptom": "before the fix, straight thin brush-stroke-like lines crossed the lagoon water and adjacent cells (stray strokes over water visible in the pre-fix fit view)",
+    "diagnosis": "the first implementation subtracted the lagoon with a second reversed triangle set instead of making it part of the south boundary; the two triangulations subdivide the shared coast arc [593..837] differently -> T-junction slivers along the arc, rendered as stray region outlines (proved by p12-diag-z1-noregions.png: removing the region layer removes the strokes)",
+    "fix": "lagoon as a NOTCH of the south polygon boundary - one simple polygon, one triangulation, no cancellation; triArea now equals polyArea exactly per group",
+    "postFixScan": "water-row scans (rows y1950..2200, x1600..2400): zero thin region runs over water; only wide land runs (islet/rocks/south strip) remain",
+    "evidence": ["p12-diag-z1.png (pre-fix, artifact visible)", "p12fix-z1.png (post-fix, clean)", "p12-diag-z1-noregions.png (proves strokes were region outlines)", "p12fix-z2.png", "p12fix-monster.png"]
+  },
+  "interactions": {
+    "zoomButtons": { "zoomIn3": 3.59, "zoomOut6ClampedToFitZoom": 1.0567, "resetReturnsToFitZoom": 1.0567, "maxZoom": 40, "verdict": "zoom clamps exact" },
+    "panClampsZoomed": {
+      "zoom": 2.39,
+      "expected": { "loX": 1032.2, "hiX": 2845.8, "loY": 231.3, "hiY": 2058.7 },
+      "draggedTo": { "northClamp": 231.3, "southClamp": 2058.7, "westClamp": 1032.2, "eastClamp": 2845.8 },
+      "verdict": "all four clamps hit the exact expected world bounds (new WORLD_MIN_Y/-580..WORLD_MAX_Y/2870 included)"
+    },
+    "panAtFitZoom": { "band": { "x": [1543.3, 2334.7], "y": [1035.0, 1255.0] }, "note": "expected: at fit zoom the view (3670 tall) exceeds the world span (3450), so the clamp legitimately allows only the margin band" },
+    "minimapNavigate": { "target": [1928, 2700], "resultPan": [1928, 2058.7], "verdict": "x exact, y clamped to hiY - navigates the extended bounds" },
+    "selection": { "northExt": "region-5261 selected", "southExt": "region-5034 selected", "lobeExt": "region-6779 selected", "lagoonWaterAt1800x2100": "clears selection (null)", "goldHighlight": "visible on the selected ext region (p12-after-south-selected*.png)" }
+  },
+  "coverage": {
+    "method": "400 deterministic random land samples (uniform over 0..3878 x -580..2870; land predicate over coastRing/holes/islands), each point-in-region tested over all 7,482 region rings with bbox prefilter",
+    "samples": 400,
+    "exactlyOneRegion": 400,
+    "zeroRegions": 0,
+    "multipleRegions": 0,
+    "extRegionsHit": 175,
+    "legacyRegionsHit": 225,
+    "verdict": "no gaps, no overlaps; the extension tiling fully covers the new land and joins the legacy tiling cleanly"
+  },
+  "visualEvidence": [
+    "p12-after-fit.png / p12-before-fit.png / p12-diff-fit.png (fit 1272x1000; diff 269,289/1,272,000 px = 21.17%, bbox [172,43,1054,958])",
+    "p12-after-north.png (north band + gulf; gulf bay preserved)",
+    "p12-after-south-lagoon.png / p12-before-south-lagoon.png / p12-diff-south.png (south frame 1400x1006; diff 545,410/1,408,400 px = 38.73%)",
+    "p12-after-west-lobe.png (west lobe attach)",
+    "p12-after-nw-attach.png, p12-after-se-attach.png (attach zones, seamless)",
+    "p12-minimap-after.png (rounded silhouette; lagoon + islet + rocks + lakes + islands visible)",
+    "p12-after-south-selected.png, p12-after-south-selected-closeup.png (selection highlight on an ext region)",
+    "p12-prefix-fit.png (pre-fix fit view, artifact strokes over the lagoon water)",
+    "p12-diag-z1.png, p12-diag-z2.png, p12-diag-lagoon-closeup.png, p12-diag-z1-noregions.png (artifact diagnosis)",
+    "p12fix-z1.png, p12fix-z2.png, p12fix-monster.png (post-fix clean diagnostics)"
+  ],
+  "toolchain": {
+    "tsc": "exit 0",
+    "eslintChangedFiles": "exit 0 (worldB.ts, worldBTraced.ts, MapPageB.tsx)",
+    "productionBuild": "exit 0 (only the pre-existing 592.47 kB chunk-size warning)",
+    "console": "0 errors (React DevTools info message only)"
+  },
+  "environmentLimitations": [
+    "desktop window hidden in this QA session: browser screenshots are blocked and rAF never fires; all images are in-page canvas rasterisations of the map SVG clone over a flat #0f3d47 sea fill (var(--...) colours baked into attributes)",
+    "before frames are exact reconstructions (drop region-4000+ paths, swap the coast path to the legacy rings), not renders of the old build",
+    "no FPS measurement (page hidden); resize round-trip not re-tested (no resize code changed)",
+    "dense-vertex note: cells shadowing the authored chains can carry many vertices (e.g. region-5502: 365 vertices); they render as clean cell borders (p12fix-monster.png) - cosmetic robustness note only",
+    "generationMs 1868 in the final dev session (memoized once per session)"
+  ]
+}

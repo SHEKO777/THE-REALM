@@ -1,0 +1,32 @@
+{
+  "name": "the-realm",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,web -c blue,green \"npm run dev:server\" \"npm run dev:web\"",
+    "dev:server": "npm run dev --workspace=@the-realm/server",
+    "dev:web": "npm run dev --workspace=@the-realm/web",
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspace=@the-realm/server",
+    "lint": "eslint .",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:studio": "prisma studio"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "eslint": "^9.22.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "prettier": "^3.5.3",
+    "typescript": "~5.9.2",
+    "typescript-eslint": "^8.71.1"
+  },
+  "engines": {
+    "node": ">=20 <25"
+  }
+}

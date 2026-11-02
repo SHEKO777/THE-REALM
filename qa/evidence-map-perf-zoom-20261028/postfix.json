@@ -1,0 +1,1985 @@
+{
+  "login": 200,
+  "viewport": {
+    "w": 1200,
+    "h": 760
+  },
+  "loaded": {
+    "fogDetail": false,
+    "fogPathChars": 24937,
+    "count": 7482
+  },
+  "modes": {
+    "fit": {
+      "zoom": 1.0567,
+      "fit": 1.0567,
+      "ratio": 1,
+      "fogDetail": false,
+      "fogPathChars": 24937,
+      "fogRegions": 7466,
+      "discovered": 16,
+      "domFogChars": 24937,
+      "domFogSubpaths": 34,
+      "blankedBase": 7466,
+      "blankedStroke": 7466,
+      "stationary": null,
+      "scout": {
+        "x": 563.1,
+        "y": 629.5,
+        "w": 30,
+        "h": 39.9
+      },
+      "scoutInfo": {
+        "status": "RETURNING",
+        "moving": "1",
+        "region": "region-5911",
+        "testid": "scout-marker"
+      },
+      "moving": {
+        "x": 581.1,
+        "y": 664.2,
+        "w": 33,
+        "h": 36
+      },
+      "movingInfo": {
+        "status": null,
+        "moving": null,
+        "region": "region-4662",
+        "testid": "moving-army"
+      },
+      "start": {
+        "x": 590,
+        "y": 686.8,
+        "w": 10,
+        "h": 10
+      },
+      "end": {
+        "x": 585.1,
+        "y": 689.8,
+        "w": 14,
+        "h": 14
+      },
+      "crown": {
+        "x": 583.3,
+        "y": 688,
+        "w": 17.7,
+        "h": 17.7
+      },
+      "scoutStatus": "RETURNING",
+      "marches": 1,
+      "selected": null,
+      "samples": [
+        {
+          "zoom": 1.0567,
+          "fit": 1.0567,
+          "ratio": 1,
+          "fogDetail": false,
+          "fogPathChars": 24937,
+          "fogRegions": 7466,
+          "discovered": 16,
+          "domFogChars": 24937,
+          "domFogSubpaths": 34,
+          "blankedBase": 7466,
+          "blankedStroke": 7466,
+          "stationary": null,
+          "scout": {
+            "x": 563.1,
+            "y": 629.5,
+            "w": 30,
+            "h": 39.9
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "moving": "1",
+            "region": "region-5911",
+            "testid": "scout-marker"
+          },
+          "moving": {
+            "x": 581.1,
+            "y": 664.2,
+            "w": 33,
+            "h": 36
+          },
+          "movingInfo": {
+            "status": null,
+            "moving": null,
+            "region": "region-4662",
+            "testid": "moving-army"
+          },
+          "start": {
+            "x": 590,
+            "y": 686.8,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 585.1,
+            "y": 689.8,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 583.3,
+            "y": 688,
+            "w": 17.7,
+            "h": 17.7
+          },
+          "scoutStatus": "RETURNING",
+          "marches": 1,
+          "selected": null
+        },
+        {
+          "zoom": 1.0567,
+          "fit": 1.0567,
+          "ratio": 1,
+          "fogDetail": false,
+          "fogPathChars": 24937,
+          "fogRegions": 7466,
+          "discovered": 16,
+          "domFogChars": 24937,
+          "domFogSubpaths": 34,
+          "blankedBase": 7466,
+          "blankedStroke": 7466,
+          "stationary": null,
+          "scout": {
+            "x": 564.5,
+            "y": 630.7,
+            "w": 29.4,
+            "h": 39
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "moving": "1",
+            "region": "region-5911",
+            "testid": "scout-marker"
+          },
+          "moving": {
+            "x": 579.8,
+            "y": 664.5,
+            "w": 33,
+            "h": 35.7
+          },
+          "movingInfo": {
+            "status": null,
+            "moving": null,
+            "region": "region-4662",
+            "testid": "moving-army"
+          },
+          "start": {
+            "x": 590,
+            "y": 686.8,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 585.1,
+            "y": 689.8,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 583.3,
+            "y": 688,
+            "w": 17.7,
+            "h": 17.7
+          },
+          "scoutStatus": "RETURNING",
+          "marches": 1,
+          "selected": null
+        },
+        {
+          "zoom": 1.0567,
+          "fit": 1.0567,
+          "ratio": 1,
+          "fogDetail": false,
+          "fogPathChars": 24937,
+          "fogRegions": 7466,
+          "discovered": 16,
+          "domFogChars": 24937,
+          "domFogSubpaths": 34,
+          "blankedBase": 7466,
+          "blankedStroke": 7466,
+          "stationary": null,
+          "scout": {
+            "x": 564.3,
+            "y": 629.5,
+            "w": 34.3,
+            "h": 40.9
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "moving": "1",
+            "region": "region-5911",
+            "testid": "scout-marker"
+          },
+          "moving": {
+            "x": 579.9,
+            "y": 663.8,
+            "w": 29.8,
+            "h": 36.5
+          },
+          "movingInfo": {
+            "status": null,
+            "moving": null,
+            "region": "region-4662",
+            "testid": "moving-army"
+          },
+          "start": {
+            "x": 590,
+            "y": 686.8,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 585.1,
+            "y": 689.8,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 583.3,
+            "y": 688,
+            "w": 17.7,
+            "h": 17.7
+          },
+          "scoutStatus": "RETURNING",
+          "marches": 1,
+          "selected": null
+        },
+        {
+          "zoom": 1.0567,
+          "fit": 1.0567,
+          "ratio": 1,
+          "fogDetail": false,
+          "fogPathChars": 24937,
+          "fogRegions": 7466,
+          "discovered": 16,
+          "domFogChars": 24937,
+          "domFogSubpaths": 34,
+          "blankedBase": 7466,
+          "blankedStroke": 7466,
+          "stationary": null,
+          "scout": {
+            "x": 564.4,
+            "y": 629.7,
+            "w": 33.7,
+            "h": 40.2
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "moving": "1",
+            "region": "region-5911",
+            "testid": "scout-marker"
+          },
+          "moving": {
+            "x": 581.1,
+            "y": 664.4,
+            "w": 28.2,
+            "h": 35.8
+          },
+          "movingInfo": {
+            "status": null,
+            "moving": null,
+            "region": "region-4662",
+            "testid": "moving-army"
+          },
+          "start": {
+            "x": 590,
+            "y": 686.8,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 585.1,
+            "y": 689.8,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 583.3,
+            "y": 688,
+            "w": 17.7,
+            "h": 17.7
+          },
+          "scoutStatus": "RETURNING",
+          "marches": 1,
+          "selected": null
+        },
+        {
+          "zoom": 1.0567,
+          "fit": 1.0567,
+          "ratio": 1,
+          "fogDetail": false,
+          "fogPathChars": 24937,
+          "fogRegions": 7466,
+          "discovered": 16,
+          "domFogChars": 24937,
+          "domFogSubpaths": 34,
+          "blankedBase": 7466,
+          "blankedStroke": 7466,
+          "stationary": null,
+          "scout": {
+            "x": 563.5,
+            "y": 630.8,
+            "w": 30.4,
+            "h": 38.6
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "moving": "1",
+            "region": "region-5911",
+            "testid": "scout-marker"
+          },
+          "moving": {
+            "x": 581.1,
+            "y": 664.3,
+            "w": 28.6,
+            "h": 35.9
+          },
+          "movingInfo": {
+            "status": null,
+            "moving": null,
+            "region": "region-4662",
+            "testid": "moving-army"
+          },
+          "start": {
+            "x": 590,
+            "y": 686.8,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 585.1,
+            "y": 689.8,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 583.3,
+            "y": 688,
+            "w": 17.7,
+            "h": 17.7
+          },
+          "scoutStatus": "RETURNING",
+          "marches": 1,
+          "selected": null
+        }
+      ],
+      "medians": {
+        "stationary": {
+          "w": null,
+          "h": null
+        },
+        "scout": {
+          "w": 30.4,
+          "h": 39.9
+        },
+        "moving": {
+          "w": 29.8,
+          "h": 35.9
+        },
+        "start": {
+          "w": 10,
+          "h": 10
+        },
+        "end": {
+          "w": 14,
+          "h": 14
+        },
+        "crown": {
+          "w": 17.7,
+          "h": 17.7
+        }
+      }
+    },
+    "zoom3": {
+      "zoom": 3.59,
+      "fit": 1.0567,
+      "ratio": 3.397,
+      "fogDetail": false,
+      "fogPathChars": 24937,
+      "fogRegions": 7466,
+      "discovered": 16,
+      "domFogChars": 24937,
+      "domFogSubpaths": 34,
+      "blankedBase": 7466,
+      "blankedStroke": 7466,
+      "stationary": null,
+      "scout": {
+        "x": 227.1,
+        "y": 1246.6,
+        "w": 30.7,
+        "h": 40
+      },
+      "scoutInfo": {
+        "status": "RETURNING",
+        "moving": "1",
+        "region": "region-5911",
+        "testid": "scout-marker"
+      },
+      "moving": {
+        "x": 281.2,
+        "y": 1344.3,
+        "w": 31.7,
+        "h": 36.4
+      },
+      "movingInfo": {
+        "status": null,
+        "moving": null,
+        "region": "region-4662",
+        "testid": "moving-army"
+      },
+      "start": {
+        "x": 290.2,
+        "y": 1367,
+        "w": 10,
+        "h": 10
+      },
+      "end": {
+        "x": 278.6,
+        "y": 1382.3,
+        "w": 14,
+        "h": 14
+      },
+      "crown": {
+        "x": 271.4,
+        "y": 1375.1,
+        "w": 28.3,
+        "h": 28.3
+      },
+      "scoutStatus": "RETURNING",
+      "marches": 1,
+      "selected": null,
+      "samples": [
+        {
+          "zoom": 3.59,
+          "fit": 1.0567,
+          "ratio": 3.397,
+          "fogDetail": false,
+          "fogPathChars": 24937,
+          "fogRegions": 7466,
+          "discovered": 16,
+          "domFogChars": 24937,
+          "domFogSubpaths": 34,
+          "blankedBase": 7466,
+          "blankedStroke": 7466,
+          "stationary": null,
+          "scout": {
+            "x": 227.1,
+            "y": 1246.6,
+            "w": 30.7,
+            "h": 40
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "moving": "1",
+            "region": "region-5911",
+            "testid": "scout-marker"
+          },
+          "moving": {
+            "x": 281.2,
+            "y": 1344.3,
+            "w": 31.7,
+            "h": 36.4
+          },
+          "movingInfo": {
+            "status": null,
+            "moving": null,
+            "region": "region-4662",
+            "testid": "moving-army"
+          },
+          "start": {
+            "x": 290.2,
+            "y": 1367,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 278.6,
+            "y": 1382.3,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 271.4,
+            "y": 1375.1,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "scoutStatus": "RETURNING",
+          "marches": 1,
+          "selected": null
+        },
+        {
+          "zoom": 3.59,
+          "fit": 1.0567,
+          "ratio": 3.397,
+          "fogDetail": false,
+          "fogPathChars": 24937,
+          "fogRegions": 7466,
+          "discovered": 16,
+          "domFogChars": 24937,
+          "domFogSubpaths": 34,
+          "blankedBase": 7466,
+          "blankedStroke": 7466,
+          "stationary": null,
+          "scout": {
+            "x": 229,
+            "y": 1247.2,
+            "w": 29.3,
+            "h": 39.4
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "moving": "1",
+            "region": "region-5911",
+            "testid": "scout-marker"
+          },
+          "moving": {
+            "x": 280.7,
+            "y": 1345.3,
+            "w": 33.3,
+            "h": 35.4
+          },
+          "movingInfo": {
+            "status": null,
+            "moving": null,
+            "region": "region-4662",
+            "testid": "moving-army"
+          },
+          "start": {
+            "x": 290.2,
+            "y": 1367,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 278.6,
+            "y": 1382.3,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 271.4,
+            "y": 1375.1,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "scoutStatus": "RETURNING",
+          "marches": 1,
+          "selected": null
+        },
+        {
+          "zoom": 3.59,
+          "fit": 1.0567,
+          "ratio": 3.397,
+          "fogDetail": false,
+          "fogPathChars": 24937,
+          "fogRegions": 7466,
+          "discovered": 16,
+          "domFogChars": 24937,
+          "domFogSubpaths": 34,
+          "blankedBase": 7466,
+          "blankedStroke": 7466,
+          "stationary": null,
+          "scout": {
+            "x": 229.1,
+            "y": 1247.4,
+            "w": 31.9,
+            "h": 39.9
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "moving": "1",
+            "region": "region-5911",
+            "testid": "scout-marker"
+          },
+          "moving": {
+            "x": 279.5,
+            "y": 1344.5,
+            "w": 31.2,
+            "h": 36.3
+          },
+          "movingInfo": {
+            "status": null,
+            "moving": null,
+            "region": "region-4662",
+            "testid": "moving-army"
+          },
+          "start": {
+            "x": 290.2,
+            "y": 1367,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 278.6,
+            "y": 1382.3,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 271.4,
+            "y": 1375.1,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "scoutStatus": "RETURNING",
+          "marches": 1,
+          "selected": null
+        },
+        {
+          "zoom": 3.59,
+          "fit": 1.0567,
+          "ratio": 3.397,
+          "fogDetail": false,
+          "fogPathChars": 24937,
+          "fogRegions": 7466,
+          "discovered": 16,
+          "domFogChars": 24937,
+          "domFogSubpaths": 34,
+          "blankedBase": 7466,
+          "blankedStroke": 7466,
+          "stationary": null,
+          "scout": {
+            "x": 229.1,
+            "y": 1246.5,
+            "w": 34.6,
+            "h": 41
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "moving": "1",
+            "region": "region-5911",
+            "testid": "scout-marker"
+          },
+          "moving": {
+            "x": 280.5,
+            "y": 1344.3,
+            "w": 29.1,
+            "h": 36.4
+          },
+          "movingInfo": {
+            "status": null,
+            "moving": null,
+            "region": "region-4662",
+            "testid": "moving-army"
+          },
+          "start": {
+            "x": 290.2,
+            "y": 1367,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 278.6,
+            "y": 1382.3,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 271.4,
+            "y": 1375.1,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "scoutStatus": "RETURNING",
+          "marches": 1,
+          "selected": null
+        },
+        {
+          "zoom": 3.59,
+          "fit": 1.0567,
+          "ratio": 3.397,
+          "fogDetail": false,
+          "fogPathChars": 24937,
+          "fogRegions": 7466,
+          "discovered": 16,
+          "domFogChars": 24937,
+          "domFogSubpaths": 34,
+          "blankedBase": 7466,
+          "blankedStroke": 7466,
+          "stationary": null,
+          "scout": {
+            "x": 229.3,
+            "y": 1247.1,
+            "w": 32.8,
+            "h": 39.7
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "moving": "1",
+            "region": "region-5911",
+            "testid": "scout-marker"
+          },
+          "moving": {
+            "x": 281.2,
+            "y": 1345.2,
+            "w": 28.2,
+            "h": 35.5
+          },
+          "movingInfo": {
+            "status": null,
+            "moving": null,
+            "region": "region-4662",
+            "testid": "moving-army"
+          },
+          "start": {
+            "x": 290.2,
+            "y": 1367,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 278.6,
+            "y": 1382.3,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 271.4,
+            "y": 1375.1,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "scoutStatus": "RETURNING",
+          "marches": 1,
+          "selected": null
+        }
+      ],
+      "medians": {
+        "stationary": {
+          "w": null,
+          "h": null
+        },
+        "scout": {
+          "w": 31.9,
+          "h": 39.9
+        },
+        "moving": {
+          "w": 31.2,
+          "h": 36.3
+        },
+        "start": {
+          "w": 10,
+          "h": 10
+        },
+        "end": {
+          "w": 14,
+          "h": 14
+        },
+        "crown": {
+          "w": 28.3,
+          "h": 28.3
+        }
+      }
+    },
+    "zoom4": {
+      "zoom": 5.39,
+      "fit": 1.0567,
+      "ratio": 5.101,
+      "fogDetail": true,
+      "fogPathChars": 71632,
+      "fogRegions": 7466,
+      "discovered": 16,
+      "domFogChars": 71632,
+      "domFogSubpaths": 432,
+      "blankedBase": 7466,
+      "blankedStroke": 7466,
+      "stationary": null,
+      "scout": {
+        "x": -8.7,
+        "y": 1686.8,
+        "w": 29.4,
+        "h": 39
+      },
+      "scoutInfo": {
+        "status": "RETURNING",
+        "moving": "1",
+        "region": "region-5911",
+        "testid": "scout-marker"
+      },
+      "moving": {
+        "x": 66.7,
+        "y": 1828.5,
+        "w": 32.8,
+        "h": 35.8
+      },
+      "movingInfo": {
+        "status": null,
+        "moving": null,
+        "region": "region-4662",
+        "testid": "moving-army"
+      },
+      "start": {
+        "x": 77.2,
+        "y": 1850.4,
+        "w": 10,
+        "h": 10
+      },
+      "end": {
+        "x": 60.8,
+        "y": 1874.3,
+        "w": 14,
+        "h": 14
+      },
+      "crown": {
+        "x": 53.6,
+        "y": 1867.1,
+        "w": 28.3,
+        "h": 28.3
+      },
+      "scoutStatus": "RETURNING",
+      "marches": 1,
+      "selected": null,
+      "samples": [
+        {
+          "zoom": 5.39,
+          "fit": 1.0567,
+          "ratio": 5.101,
+          "fogDetail": true,
+          "fogPathChars": 71632,
+          "fogRegions": 7466,
+          "discovered": 16,
+          "domFogChars": 71632,
+          "domFogSubpaths": 432,
+          "blankedBase": 7466,
+          "blankedStroke": 7466,
+          "stationary": null,
+          "scout": {
+            "x": -8.7,
+            "y": 1686.8,
+            "w": 29.4,
+            "h": 39
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "moving": "1",
+            "region": "region-5911",
+            "testid": "scout-marker"
+          },
+          "moving": {
+            "x": 66.7,
+            "y": 1828.5,
+            "w": 32.8,
+            "h": 35.8
+          },
+          "movingInfo": {
+            "status": null,
+            "moving": null,
+            "region": "region-4662",
+            "testid": "moving-army"
+          },
+          "start": {
+            "x": 77.2,
+            "y": 1850.4,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 60.8,
+            "y": 1874.3,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 53.6,
+            "y": 1867.1,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "scoutStatus": "RETURNING",
+          "marches": 1,
+          "selected": null
+        },
+        {
+          "zoom": 5.39,
+          "fit": 1.0567,
+          "ratio": 5.101,
+          "fogDetail": true,
+          "fogPathChars": 71632,
+          "fogRegions": 7466,
+          "discovered": 16,
+          "domFogChars": 71632,
+          "domFogSubpaths": 432,
+          "blankedBase": 7466,
+          "blankedStroke": 7466,
+          "stationary": null,
+          "scout": {
+            "x": -8.9,
+            "y": 1685.6,
+            "w": 34,
+            "h": 40.8
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "moving": "1",
+            "region": "region-5911",
+            "testid": "scout-marker"
+          },
+          "moving": {
+            "x": 66.7,
+            "y": 1827.8,
+            "w": 30.1,
+            "h": 36.5
+          },
+          "movingInfo": {
+            "status": null,
+            "moving": null,
+            "region": "region-4662",
+            "testid": "moving-army"
+          },
+          "start": {
+            "x": 77.2,
+            "y": 1850.4,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 60.8,
+            "y": 1874.3,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 53.6,
+            "y": 1867.1,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "scoutStatus": "RETURNING",
+          "marches": 1,
+          "selected": null
+        },
+        {
+          "zoom": 5.39,
+          "fit": 1.0567,
+          "ratio": 5.101,
+          "fogDetail": true,
+          "fogPathChars": 71632,
+          "fogRegions": 7466,
+          "discovered": 16,
+          "domFogChars": 71632,
+          "domFogSubpaths": 432,
+          "blankedBase": 7466,
+          "blankedStroke": 7466,
+          "stationary": null,
+          "scout": {
+            "x": -8.7,
+            "y": 1685.5,
+            "w": 34.2,
+            "h": 40.6
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "moving": "1",
+            "region": "region-5911",
+            "testid": "scout-marker"
+          },
+          "moving": {
+            "x": 68,
+            "y": 1828.3,
+            "w": 28.2,
+            "h": 36
+          },
+          "movingInfo": {
+            "status": null,
+            "moving": null,
+            "region": "region-4662",
+            "testid": "moving-army"
+          },
+          "start": {
+            "x": 77.2,
+            "y": 1850.4,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 60.8,
+            "y": 1874.3,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 53.6,
+            "y": 1867.1,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "scoutStatus": "RETURNING",
+          "marches": 1,
+          "selected": null
+        },
+        {
+          "zoom": 5.39,
+          "fit": 1.0567,
+          "ratio": 5.101,
+          "fogDetail": true,
+          "fogPathChars": 71632,
+          "fogRegions": 7466,
+          "discovered": 16,
+          "domFogChars": 71632,
+          "domFogSubpaths": 432,
+          "blankedBase": 7466,
+          "blankedStroke": 7466,
+          "stationary": null,
+          "scout": {
+            "x": -9.3,
+            "y": 1686.7,
+            "w": 30.8,
+            "h": 38.7
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "moving": "1",
+            "region": "region-5911",
+            "testid": "scout-marker"
+          },
+          "moving": {
+            "x": 68,
+            "y": 1828.6,
+            "w": 28.5,
+            "h": 35.8
+          },
+          "movingInfo": {
+            "status": null,
+            "moving": null,
+            "region": "region-4662",
+            "testid": "moving-army"
+          },
+          "start": {
+            "x": 77.2,
+            "y": 1850.4,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 60.8,
+            "y": 1874.3,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 53.6,
+            "y": 1867.1,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "scoutStatus": "RETURNING",
+          "marches": 1,
+          "selected": null
+        },
+        {
+          "zoom": 5.39,
+          "fit": 1.0567,
+          "ratio": 5.101,
+          "fogDetail": true,
+          "fogPathChars": 71632,
+          "fogRegions": 7466,
+          "discovered": 16,
+          "domFogChars": 71632,
+          "domFogSubpaths": 432,
+          "blankedBase": 7466,
+          "blankedStroke": 7466,
+          "stationary": null,
+          "scout": {
+            "x": -10.8,
+            "y": 1685.8,
+            "w": 31,
+            "h": 39.8
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "moving": "1",
+            "region": "region-5911",
+            "testid": "scout-marker"
+          },
+          "moving": {
+            "x": 68,
+            "y": 1827.9,
+            "w": 30.3,
+            "h": 36.5
+          },
+          "movingInfo": {
+            "status": null,
+            "moving": null,
+            "region": "region-4662",
+            "testid": "moving-army"
+          },
+          "start": {
+            "x": 77.2,
+            "y": 1850.4,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 60.8,
+            "y": 1874.3,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 53.6,
+            "y": 1867.1,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "scoutStatus": "RETURNING",
+          "marches": 1,
+          "selected": null
+        }
+      ],
+      "medians": {
+        "stationary": {
+          "w": null,
+          "h": null
+        },
+        "scout": {
+          "w": 31,
+          "h": 39.8
+        },
+        "moving": {
+          "w": 30.1,
+          "h": 36
+        },
+        "start": {
+          "w": 10,
+          "h": 10
+        },
+        "end": {
+          "w": 14,
+          "h": 14
+        },
+        "crown": {
+          "w": 28.3,
+          "h": 28.3
+        }
+      }
+    },
+    "max": {
+      "zoom": 40,
+      "fit": 1.0567,
+      "ratio": 37.855,
+      "fogDetail": true,
+      "fogPathChars": 3491,
+      "fogRegions": 7466,
+      "discovered": 16,
+      "domFogChars": 3491,
+      "domFogSubpaths": 14,
+      "blankedBase": 7466,
+      "blankedStroke": 7466,
+      "stationary": null,
+      "scout": {
+        "x": 150.5,
+        "y": -613.1,
+        "w": 30.7,
+        "h": 40
+      },
+      "scoutInfo": {
+        "status": "RETURNING",
+        "moving": "1",
+        "region": "region-5911",
+        "testid": "scout-marker"
+      },
+      "moving": {
+        "x": 706.3,
+        "y": 390.1,
+        "w": 31.7,
+        "h": 36.4
+      },
+      "movingInfo": {
+        "status": null,
+        "moving": null,
+        "region": "region-4662",
+        "testid": "moving-army"
+      },
+      "start": {
+        "x": 717.8,
+        "y": 408.2,
+        "w": 10,
+        "h": 10
+      },
+      "end": {
+        "x": 608.7,
+        "y": 598.2,
+        "w": 14,
+        "h": 14
+      },
+      "crown": {
+        "x": 601.6,
+        "y": 591.1,
+        "w": 28.3,
+        "h": 28.3
+      },
+      "scoutStatus": "RETURNING",
+      "marches": 1,
+      "selected": null,
+      "samples": [
+        {
+          "zoom": 40,
+          "fit": 1.0567,
+          "ratio": 37.855,
+          "fogDetail": true,
+          "fogPathChars": 3491,
+          "fogRegions": 7466,
+          "discovered": 16,
+          "domFogChars": 3491,
+          "domFogSubpaths": 14,
+          "blankedBase": 7466,
+          "blankedStroke": 7466,
+          "stationary": null,
+          "scout": {
+            "x": 150.5,
+            "y": -613.1,
+            "w": 30.7,
+            "h": 40
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "moving": "1",
+            "region": "region-5911",
+            "testid": "scout-marker"
+          },
+          "moving": {
+            "x": 706.3,
+            "y": 390.1,
+            "w": 31.7,
+            "h": 36.4
+          },
+          "movingInfo": {
+            "status": null,
+            "moving": null,
+            "region": "region-4662",
+            "testid": "moving-army"
+          },
+          "start": {
+            "x": 717.8,
+            "y": 408.2,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 608.7,
+            "y": 598.2,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 601.6,
+            "y": 591.1,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "scoutStatus": "RETURNING",
+          "marches": 1,
+          "selected": null
+        },
+        {
+          "zoom": 40,
+          "fit": 1.0567,
+          "ratio": 37.855,
+          "fogDetail": true,
+          "fogPathChars": 3491,
+          "fogRegions": 7466,
+          "discovered": 16,
+          "domFogChars": 3491,
+          "domFogSubpaths": 14,
+          "blankedBase": 7466,
+          "blankedStroke": 7466,
+          "stationary": null,
+          "scout": {
+            "x": 152,
+            "y": -612.7,
+            "w": 29.6,
+            "h": 39.7
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "moving": "1",
+            "region": "region-5911",
+            "testid": "scout-marker"
+          },
+          "moving": {
+            "x": 706.3,
+            "y": 390.8,
+            "w": 33,
+            "h": 35.7
+          },
+          "movingInfo": {
+            "status": null,
+            "moving": null,
+            "region": "region-4662",
+            "testid": "moving-army"
+          },
+          "start": {
+            "x": 717.8,
+            "y": 408.2,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 608.7,
+            "y": 598.2,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 601.6,
+            "y": 591.1,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "scoutStatus": "RETURNING",
+          "marches": 1,
+          "selected": null
+        },
+        {
+          "zoom": 40,
+          "fit": 1.0567,
+          "ratio": 37.855,
+          "fogDetail": true,
+          "fogPathChars": 3491,
+          "fogRegions": 7466,
+          "discovered": 16,
+          "domFogChars": 3491,
+          "domFogSubpaths": 14,
+          "blankedBase": 7466,
+          "blankedStroke": 7466,
+          "stationary": null,
+          "scout": {
+            "x": 152.8,
+            "y": -611.7,
+            "w": 30.6,
+            "h": 39.4
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "moving": "1",
+            "region": "region-5911",
+            "testid": "scout-marker"
+          },
+          "moving": {
+            "x": 704.7,
+            "y": 390.5,
+            "w": 32.2,
+            "h": 36.1
+          },
+          "movingInfo": {
+            "status": null,
+            "moving": null,
+            "region": "region-4662",
+            "testid": "moving-army"
+          },
+          "start": {
+            "x": 717.8,
+            "y": 408.2,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 608.7,
+            "y": 598.2,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 601.6,
+            "y": 591.1,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "scoutStatus": "RETURNING",
+          "marches": 1,
+          "selected": null
+        },
+        {
+          "zoom": 40,
+          "fit": 1.0567,
+          "ratio": 37.855,
+          "fogDetail": true,
+          "fogPathChars": 3491,
+          "fogRegions": 7466,
+          "discovered": 16,
+          "domFogChars": 3491,
+          "domFogSubpaths": 14,
+          "blankedBase": 7466,
+          "blankedStroke": 7466,
+          "stationary": null,
+          "scout": {
+            "x": 152.8,
+            "y": -612.8,
+            "w": 34.6,
+            "h": 41
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "moving": "1",
+            "region": "region-5911",
+            "testid": "scout-marker"
+          },
+          "moving": {
+            "x": 705.4,
+            "y": 390.2,
+            "w": 29.3,
+            "h": 36.4
+          },
+          "movingInfo": {
+            "status": null,
+            "moving": null,
+            "region": "region-4662",
+            "testid": "moving-army"
+          },
+          "start": {
+            "x": 717.8,
+            "y": 408.2,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 608.7,
+            "y": 598.2,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 601.6,
+            "y": 591.1,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "scoutStatus": "RETURNING",
+          "marches": 1,
+          "selected": null
+        },
+        {
+          "zoom": 40,
+          "fit": 1.0567,
+          "ratio": 37.855,
+          "fogDetail": true,
+          "fogPathChars": 3491,
+          "fogRegions": 7466,
+          "discovered": 16,
+          "domFogChars": 3491,
+          "domFogSubpaths": 14,
+          "blankedBase": 7466,
+          "blankedStroke": 7466,
+          "stationary": null,
+          "scout": {
+            "x": 153.1,
+            "y": -612.2,
+            "w": 33.2,
+            "h": 39.9
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "moving": "1",
+            "region": "region-5911",
+            "testid": "scout-marker"
+          },
+          "moving": {
+            "x": 706.2,
+            "y": 391,
+            "w": 28.2,
+            "h": 35.6
+          },
+          "movingInfo": {
+            "status": null,
+            "moving": null,
+            "region": "region-4662",
+            "testid": "moving-army"
+          },
+          "start": {
+            "x": 717.8,
+            "y": 408.2,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 608.7,
+            "y": 598.2,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 601.6,
+            "y": 591.1,
+            "w": 28.3,
+            "h": 28.3
+          },
+          "scoutStatus": "RETURNING",
+          "marches": 1,
+          "selected": null
+        }
+      ],
+      "medians": {
+        "stationary": {
+          "w": null,
+          "h": null
+        },
+        "scout": {
+          "w": 30.7,
+          "h": 39.9
+        },
+        "moving": {
+          "w": 31.7,
+          "h": 36.1
+        },
+        "start": {
+          "w": 10,
+          "h": 10
+        },
+        "end": {
+          "w": 14,
+          "h": 14
+        },
+        "crown": {
+          "w": 28.3,
+          "h": 28.3
+        }
+      }
+    },
+    "resized": {
+      "zoom": 1.0567,
+      "fit": 1.0567,
+      "ratio": 1,
+      "fogDetail": false,
+      "fogPathChars": 24937,
+      "fogRegions": 7466,
+      "discovered": 16,
+      "domFogChars": 24937,
+      "domFogSubpaths": 34,
+      "blankedBase": 7466,
+      "blankedStroke": 7466,
+      "stationary": null,
+      "scout": {
+        "x": 500.6,
+        "y": 578.9,
+        "w": 30.4,
+        "h": 40.1
+      },
+      "scoutInfo": {
+        "status": "RETURNING",
+        "moving": "1",
+        "region": "region-5911",
+        "testid": "scout-marker"
+      },
+      "moving": {
+        "x": 516.6,
+        "y": 610,
+        "w": 32.5,
+        "h": 36.3
+      },
+      "movingInfo": {
+        "status": null,
+        "moving": null,
+        "region": "region-4662",
+        "testid": "moving-army"
+      },
+      "start": {
+        "x": 525.6,
+        "y": 632.6,
+        "w": 10,
+        "h": 10
+      },
+      "end": {
+        "x": 521,
+        "y": 635.2,
+        "w": 14,
+        "h": 14
+      },
+      "crown": {
+        "x": 519.2,
+        "y": 633.4,
+        "w": 17.7,
+        "h": 17.7
+      },
+      "scoutStatus": "RETURNING",
+      "marches": 1,
+      "selected": null,
+      "samples": [
+        {
+          "zoom": 1.0567,
+          "fit": 1.0567,
+          "ratio": 1,
+          "fogDetail": false,
+          "fogPathChars": 24937,
+          "fogRegions": 7466,
+          "discovered": 16,
+          "domFogChars": 24937,
+          "domFogSubpaths": 34,
+          "blankedBase": 7466,
+          "blankedStroke": 7466,
+          "stationary": null,
+          "scout": {
+            "x": 500.6,
+            "y": 578.9,
+            "w": 30.4,
+            "h": 40.1
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "moving": "1",
+            "region": "region-5911",
+            "testid": "scout-marker"
+          },
+          "moving": {
+            "x": 516.6,
+            "y": 610,
+            "w": 32.5,
+            "h": 36.3
+          },
+          "movingInfo": {
+            "status": null,
+            "moving": null,
+            "region": "region-4662",
+            "testid": "moving-army"
+          },
+          "start": {
+            "x": 525.6,
+            "y": 632.6,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 521,
+            "y": 635.2,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 519.2,
+            "y": 633.4,
+            "w": 17.7,
+            "h": 17.7
+          },
+          "scoutStatus": "RETURNING",
+          "marches": 1,
+          "selected": null
+        },
+        {
+          "zoom": 1.0567,
+          "fit": 1.0567,
+          "ratio": 1,
+          "fogDetail": false,
+          "fogPathChars": 24937,
+          "fogRegions": 7466,
+          "discovered": 16,
+          "domFogChars": 24937,
+          "domFogSubpaths": 34,
+          "blankedBase": 7466,
+          "blankedStroke": 7466,
+          "stationary": null,
+          "scout": {
+            "x": 502.5,
+            "y": 579.6,
+            "w": 29.2,
+            "h": 39.2
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "moving": "1",
+            "region": "region-5911",
+            "testid": "scout-marker"
+          },
+          "moving": {
+            "x": 516,
+            "y": 611,
+            "w": 33.3,
+            "h": 35.3
+          },
+          "movingInfo": {
+            "status": null,
+            "moving": null,
+            "region": "region-4662",
+            "testid": "moving-army"
+          },
+          "start": {
+            "x": 525.6,
+            "y": 632.6,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 521,
+            "y": 635.2,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 519.2,
+            "y": 633.4,
+            "w": 17.7,
+            "h": 17.7
+          },
+          "scoutStatus": "RETURNING",
+          "marches": 1,
+          "selected": null
+        },
+        {
+          "zoom": 1.0567,
+          "fit": 1.0567,
+          "ratio": 1,
+          "fogDetail": false,
+          "fogPathChars": 24937,
+          "fogRegions": 7466,
+          "discovered": 16,
+          "domFogChars": 24937,
+          "domFogSubpaths": 34,
+          "blankedBase": 7466,
+          "blankedStroke": 7466,
+          "stationary": null,
+          "scout": {
+            "x": 502.4,
+            "y": 579.6,
+            "w": 32.3,
+            "h": 40.1
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "moving": "1",
+            "region": "region-5911",
+            "testid": "scout-marker"
+          },
+          "moving": {
+            "x": 514.9,
+            "y": 610,
+            "w": 30.8,
+            "h": 36.3
+          },
+          "movingInfo": {
+            "status": null,
+            "moving": null,
+            "region": "region-4662",
+            "testid": "moving-army"
+          },
+          "start": {
+            "x": 525.6,
+            "y": 632.6,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 521,
+            "y": 635.2,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 519.2,
+            "y": 633.4,
+            "w": 17.7,
+            "h": 17.7
+          },
+          "scoutStatus": "RETURNING",
+          "marches": 1,
+          "selected": null
+        },
+        {
+          "zoom": 1.0567,
+          "fit": 1.0567,
+          "ratio": 1,
+          "fogDetail": false,
+          "fogPathChars": 24937,
+          "fogRegions": 7466,
+          "discovered": 16,
+          "domFogChars": 24937,
+          "domFogSubpaths": 34,
+          "blankedBase": 7466,
+          "blankedStroke": 7466,
+          "stationary": null,
+          "scout": {
+            "x": 502.4,
+            "y": 578.8,
+            "w": 34.7,
+            "h": 41
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "moving": "1",
+            "region": "region-5911",
+            "testid": "scout-marker"
+          },
+          "moving": {
+            "x": 516,
+            "y": 610,
+            "w": 28.9,
+            "h": 36.4
+          },
+          "movingInfo": {
+            "status": null,
+            "moving": null,
+            "region": "region-4662",
+            "testid": "moving-army"
+          },
+          "start": {
+            "x": 525.6,
+            "y": 632.6,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 521,
+            "y": 635.2,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 519.2,
+            "y": 633.4,
+            "w": 17.7,
+            "h": 17.7
+          },
+          "scoutStatus": "RETURNING",
+          "marches": 1,
+          "selected": null
+        },
+        {
+          "zoom": 1.0567,
+          "fit": 1.0567,
+          "ratio": 1,
+          "fogDetail": false,
+          "fogPathChars": 24937,
+          "fogRegions": 7466,
+          "discovered": 16,
+          "domFogChars": 24937,
+          "domFogSubpaths": 34,
+          "blankedBase": 7466,
+          "blankedStroke": 7466,
+          "stationary": null,
+          "scout": {
+            "x": 502.6,
+            "y": 579.5,
+            "w": 32.5,
+            "h": 39.5
+          },
+          "scoutInfo": {
+            "status": "RETURNING",
+            "moving": "1",
+            "region": "region-5911",
+            "testid": "scout-marker"
+          },
+          "moving": {
+            "x": 516.5,
+            "y": 610.9,
+            "w": 28.2,
+            "h": 35.4
+          },
+          "movingInfo": {
+            "status": null,
+            "moving": null,
+            "region": "region-4662",
+            "testid": "moving-army"
+          },
+          "start": {
+            "x": 525.6,
+            "y": 632.6,
+            "w": 10,
+            "h": 10
+          },
+          "end": {
+            "x": 521,
+            "y": 635.2,
+            "w": 14,
+            "h": 14
+          },
+          "crown": {
+            "x": 519.2,
+            "y": 633.4,
+            "w": 17.7,
+            "h": 17.7
+          },
+          "scoutStatus": "RETURNING",
+          "marches": 1,
+          "selected": null
+        }
+      ],
+      "medians": {
+        "stationary": {
+          "w": null,
+          "h": null
+        },
+        "scout": {
+          "w": 32.3,
+          "h": 40.1
+        },
+        "moving": {
+          "w": 30.8,
+          "h": 36.3
+        },
+        "start": {
+          "w": 10,
+          "h": 10
+        },
+        "end": {
+          "w": 14,
+          "h": 14
+        },
+        "crown": {
+          "w": 17.7,
+          "h": 17.7
+        }
+      }
+    }
+  },
+  "frames": {
+    "zoomOutFit": {
+      "frames": 183,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 33.4,
+      "over33": 3,
+      "over50": 0
+    },
+    "panFit": {
+      "frames": 91,
+      "p50": 16.7,
+      "p95": 16.9,
+      "max": 33.5,
+      "over33": 4,
+      "over50": 0
+    },
+    "panZoom3": {
+      "frames": 97,
+      "p50": 16.7,
+      "p95": 16.8,
+      "max": 33.4,
+      "over33": 2,
+      "over50": 0
+    },
+    "panZoom4": {
+      "frames": 84,
+      "p50": 16.7,
+      "p95": 33.3,
+      "max": 33.4,
+      "over33": 7,
+      "over50": 0
+    },
+    "panMax": {
+      "frames": 96,
+      "p50": 16.7,
+      "p95": 16.9,
+      "max": 33.3,
+      "over33": 3,
+      "over50": 0
+    }
+  },
+  "selection": {
+    "points": {
+      "hidden": {
+        "x": 620,
+        "y": 126,
+        "id": "region-5446",
+        "fill": "none",
+        "stroke": "none",
+        "pe": "all"
+      },
+      "discovered": null
+    },
+    "hiddenSelected": "region-5446",
+    "hiddenMatches": true
+  },
+  "frontierRegion": {
+    "id": "region-4862",
+    "dist": 0
+  }
+}

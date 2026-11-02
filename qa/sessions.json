@@ -1,0 +1,57 @@
+[
+ {
+  "email": "qa0@example.com",
+  "name": "QaPyre",
+  "nation": "pyre",
+  "sessionToken": "1fe529d21a947e2fb777dad771655a339ed477a18a0fefd06395e83cf7342aeb",
+  "capital": {
+   "x": 64,
+   "y": 20
+  },
+  "hero": "Kaela Ashborn"
+ },
+ {
+  "email": "qa1@example.com",
+  "name": "QaMistral",
+  "nation": "mistral",
+  "sessionToken": "d470502ef7fed1f45217005eec449c1fe7944c57ef28ca8c93c84bda90c154af",
+  "capital": {
+   "x": 105,
+   "y": 50
+  },
+  "hero": "Sefarina Tidecaller"
+ },
+ {
+  "email": "qa2@example.com",
+  "name": "QaBulwark",
+  "nation": "bulwark",
+  "sessionToken": "56c1091b2110121b8875207d75eb678a3c90fc1ae62da9215a16e67dfa54da1c",
+  "capital": {
+   "x": 89,
+   "y": 99
+  },
+  "hero": "Dunric Stonehelm"
+ },
+ {
+  "email": "qa3@example.com",
+  "name": "QaGilt",
+  "nation": "gilt",
+  "sessionToken": "7f20b5e73591b918c06027d509fbbbd357630c0e8eea33284d39407592707850",
+  "capital": {
+   "x": 38,
+   "y": 99
+  },
+  "hero": "Odette Coinwright"
+ },
+ {
+  "email": "qa4@example.com",
+  "name": "QaKeystone",
+  "nation": "keystone",
+  "sessionToken": "bb3b54de28cf1dc2109aee48924c8f9ddd15ecdfdf7e741e1a1502cc5976d977",
+  "capital": {
+   "x": 22,
+   "y": 50
+  },
+  "hero": "Bram Ironwright"
+ }
+]

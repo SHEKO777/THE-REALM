@@ -1,0 +1,126 @@
+{
+  "login": 200,
+  "rows": {
+    "baseline": {
+      "zoomOut": [
+        {
+          "frames": 117,
+          "p50": 16.7,
+          "p95": 66.5,
+          "max": 283.3,
+          "over33": 17,
+          "over50": 8
+        },
+        {
+          "frames": 117,
+          "p50": 16.7,
+          "p95": 66.5,
+          "max": 283.3,
+          "over33": 17,
+          "over50": 8
+        }
+      ],
+      "pan": [
+        {
+          "frames": 5,
+          "p50": 283.4,
+          "p95": 299.9,
+          "max": 299.9,
+          "over33": 5,
+          "over50": 5
+        },
+        {
+          "frames": 8,
+          "p50": 183.3,
+          "p95": 283.4,
+          "max": 283.4,
+          "over33": 7,
+          "over50": 7
+        }
+      ]
+    },
+    "blankHidden": {
+      "info": "{\"blanked\":7476,\"discovered\":6}",
+      "clickInfo": "{\"tag\":\"path\",\"id\":\"region-6640\",\"region\":null}",
+      "clickSelected": null,
+      "zoomOut": [
+        {
+          "frames": 128,
+          "p50": 16.7,
+          "p95": 50,
+          "max": 216.5,
+          "over33": 24,
+          "over50": 5
+        },
+        {
+          "frames": 127,
+          "p50": 16.7,
+          "p95": 50,
+          "max": 216.5,
+          "over33": 19,
+          "over50": 5
+        }
+      ],
+      "pan": [
+        {
+          "frames": 8,
+          "p50": 200,
+          "p95": 200.1,
+          "max": 200.1,
+          "over33": 8,
+          "over50": 6
+        },
+        {
+          "frames": 8,
+          "p50": 200,
+          "p95": 200.1,
+          "max": 200.1,
+          "over33": 8,
+          "over50": 6
+        }
+      ]
+    },
+    "silhouette": {
+      "info": {
+        "a": "{\"blanked\":7476,\"discovered\":6}",
+        "b": "{\"landChars\":21094,\"cutChars\":1373,\"fogChars\":22467,\"nodes\":2}"
+      },
+      "zoomOut": [
+        {
+          "frames": 183,
+          "p50": 16.7,
+          "p95": 16.8,
+          "max": 33.4,
+          "over33": 2,
+          "over50": 0
+        },
+        {
+          "frames": 183,
+          "p50": 16.7,
+          "p95": 16.9,
+          "max": 33.3,
+          "over33": 2,
+          "over50": 0
+        }
+      ],
+      "pan": [
+        {
+          "frames": 84,
+          "p50": 16.7,
+          "p95": 16.8,
+          "max": 33.3,
+          "over33": 1,
+          "over50": 0
+        },
+        {
+          "frames": 84,
+          "p50": 16.7,
+          "p95": 16.8,
+          "max": 16.9,
+          "over33": 0,
+          "over50": 0
+        }
+      ]
+    }
+  }
+}

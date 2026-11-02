@@ -1,0 +1,3 @@
+before: {"users":3,"players":2,"worlds":1,"tiles":16384,"ownedTiles":7,"capitals":2,"buildings":1,"resourceRows":10,"resourceSum":"8609.188998","armies":2,"armyUnits":3,"attacks":1,"inventoryItems":0,"landmarks":14,"migrations":10}
+world already 128x128; nothing to shrink
+SHRINK_OK

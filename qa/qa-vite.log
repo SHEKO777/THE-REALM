@@ -1,0 +1,310 @@
+
+  [32m[1mVITE[22m v6.4.4[39m  [2mready in [0m[1m2338[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5174[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m4:21:09 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/MapPageB.tsx[22m
+[2m4:21:11 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/MapPageB.tsx[22m
+[2m4:21:18 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/MapPageB.tsx[22m
+[2m4:21:21 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/MapPageB.tsx[22m
+[2m4:21:44 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:\down\chrom\كنترول شفت ان\apps\web\src\pages\map\UnitPanel.tsx, /src/index.css[22m
+[2m4:21:46 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:\down\chrom\كنترول شفت ان\apps\web\src\pages\map\UnitPanel.tsx, /src/index.css[22m
+[2m4:22:01 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:\down\chrom\كنترول شفت ان\apps\web\src\pages\map\UnitPanel.tsx, /src/index.css[22m
+[2m4:22:05 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:\down\chrom\كنترول شفت ان\apps\web\src\pages\map\UnitPanel.tsx, /src/index.css[22m
+[2m4:22:09 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/MapPageB.tsx, /src/index.css[22m
+[2m4:22:12 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/MapPageB.tsx, /src/index.css[22m
+[2m4:22:19 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/MapPageB.tsx, /src/index.css[22m
+[2m4:22:47 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/MapPageB.tsx, /@fs/E:\down\chrom\كنترول شفت ان\apps\web\src\pages\map\MapUnitMotionOverlay.tsx, /@fs/E:\down\chrom\كنترول شفت ان\apps\web\src\pages\map\MapLayerPanel.tsx, /@fs/E:\down\chrom\كنترول شفت ان\apps\web\src\pages\map\mapIcons.tsx, /@fs/E:\down\chrom\كنترول شفت ان\apps\web\src\pages\map\RegionInfoPanel.tsx, /@fs/E:\down\chrom\كنترول شفت ان\apps\web\src\pages\map\MapUnitLayers.tsx[22m
+[2m4:22:48 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [33mhmr invalidate [39m[2m/@fs/E:\down\chrom\كنترول شفت ان\apps\web\src\pages\map\mapIcons.tsx[22m Could not Fast Refresh ("BUILDING_ICON_SPECS" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+[2m4:22:48 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/MapPageB.tsx[22m
+[2m4:22:54 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/MapPageB.tsx, /@fs/E:\down\chrom\كنترول شفت ان\apps\web\src\pages\map\MapUnitMotionOverlay.tsx, /@fs/E:\down\chrom\كنترول شفت ان\apps\web\src\pages\map\MapLayerPanel.tsx, /@fs/E:\down\chrom\كنترول شفت ان\apps\web\src\pages\map\mapIcons.tsx, /@fs/E:\down\chrom\كنترول شفت ان\apps\web\src\pages\map\RegionInfoPanel.tsx, /@fs/E:\down\chrom\كنترول شفت ان\apps\web\src\pages\map\MapUnitLayers.tsx[22m
+[2m4:22:54 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [33mhmr invalidate [39m[2m/@fs/E:\down\chrom\كنترول شفت ان\apps\web\src\pages\map\mapIcons.tsx[22m Could not Fast Refresh ("BUILDING_ICON_SPECS" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+[2m4:22:54 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/MapPageB.tsx[22m
+[2m4:23:01 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:\down\chrom\كنترول شفت ان\apps\web\src\pages\map\MapUnitMotionOverlay.tsx, /src/index.css[22m
+[2m4:23:03 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/MapPageB.tsx, /src/index.css[22m
+[2m4:23:51 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:\down\chrom\كنترول شفت ان\apps\web\src\pages\map\FrontierPanel.tsx, /src/index.css[22m
+[2m4:23:55 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:\down\chrom\كنترول شفت ان\apps\web\src\pages\map\FrontierPanel.tsx, /src/index.css[22m
+[2m4:24:01 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:\down\chrom\كنترول شفت ان\apps\web\src\pages\map\FrontierPanel.tsx, /src/index.css[22m
+[2m4:24:04 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/MapPageB.tsx, /src/index.css[22m
+[2m4:24:29 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/pages/map/regionWorld.test.ts[22m
+[2m4:24:32 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/pages/map/mapUnits.test.tsx[22m
+[2m4:24:36 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/pages/map/frontierPanel.test.tsx[22m
+[2m4:24:38 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/pages/map/unitPanel.test.tsx[22m
+[2m4:24:53 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/pages/map/unitPanel.test.tsx[22m
+[2m4:24:56 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/pages/map/frontierPanel.test.tsx[22m
+[2m4:25:02 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/pages/map/frontierPanel.test.tsx[22m
+[2m4:25:05 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/pages/map/frontierPanel.test.tsx[22m
+[2m4:30:53 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/pages/map/regionWorld.test.ts[22m
+[2m4:31:00 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/pages/map/regionWorld.test.ts[22m
+[2m4:31:31 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2msrc/pages/map/regionWorld.test.ts[22m
+[2m4:32:29 AM[22m [31m[1m[vite][22m[39m [31mws proxy error:[39m
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:221:20)
+[2m4:32:29 AM[22m [31m[1m[vite][22m[39m [31mws proxy error:[39m
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:221:20)
+[2m4:32:30 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:31 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /socket.io/?EIO=4&transport=polling&t=vc66qccj[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:31 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /socket.io/?EIO=4&transport=polling&t=vc6b67qw[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:32 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:32 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/regionmap[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:32 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/attacks[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:33 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:34 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/regionmap[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:34 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /socket.io/?EIO=4&transport=polling&t=vc8ryz0f[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:35 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/attacks[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:35 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /socket.io/?EIO=4&transport=polling&t=vc94vdg6[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:35 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:36 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:38 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:39 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:39 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /socket.io/?EIO=4&transport=polling&t=vccn8adf[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:40 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /socket.io/?EIO=4&transport=polling&t=vcczxa0s[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:41 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:42 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:42 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/attacks[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:44 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:44 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /socket.io/?EIO=4&transport=polling&t=vcgij9c1[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:45 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:45 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/attacks[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:45 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /socket.io/?EIO=4&transport=polling&t=vcguxl28[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:47 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:48 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:49 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /socket.io/?EIO=4&transport=polling&t=vckdu618[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:50 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /socket.io/?EIO=4&transport=polling&t=vckpw7wu[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:50 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:51 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:52 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/regionmap[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:52 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/attacks[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:53 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:54 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:54 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/regionmap[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:54 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /socket.io/?EIO=4&transport=polling&t=vco99pag[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:55 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/attacks[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:55 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /socket.io/?EIO=4&transport=polling&t=vcokw0c3[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:56 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:57 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:59 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:32:59 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /socket.io/?EIO=4&transport=polling&t=vcs4kjbl[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:33:00 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:33:00 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /socket.io/?EIO=4&transport=polling&t=vcsfx25r[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:33:02 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:33:02 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/attacks[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:33:03 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:33:04 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /socket.io/?EIO=4&transport=polling&t=vcvzu9ki[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:33:05 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/attacks[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:33:05 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /socket.io/?EIO=4&transport=polling&t=vcwaxl0p[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:33:05 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:33:06 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:33:08 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:33:09 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:33:09 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /socket.io/?EIO=4&transport=polling&t=vczv5hag[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:33:10 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /socket.io/?EIO=4&transport=polling&t=vd05yk2i[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:33:11 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:33:12 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:37:52 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:\down\chrom\كنترول شفت ان\apps\web\src\pages\map\UnitPanel.tsx, /src/index.css[22m
+[2m4:37:59 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/@fs/E:\down\chrom\كنترول شفت ان\apps\web\src\pages\map\FrontierPanel.tsx, /src/index.css[22m
+[2m4:48:54 AM[22m [31m[1m[vite][22m[39m [31mws proxy error:[39m
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:221:20)
+[2m4:48:54 AM[22m [31m[1m[vite][22m[39m [31mws proxy error:[39m
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:221:20)
+[2m4:48:55 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:48:57 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:48:57 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /socket.io/?EIO=4&transport=polling&t=vxbc161t[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:48:57 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /socket.io/?EIO=4&transport=polling&t=vxbdgbxu[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)
+[2m4:48:58 AM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/world/scout[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1492:18)
+    at afterConnectMultiple (node:net:2161:7)

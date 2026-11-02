@@ -1,0 +1,12 @@
+before: {"users":3,"players":2,"worlds":1,"tiles":65536,"ownedTiles":7,"capitals":2,"buildings":1,"resourceRows":10,"resourceSum":"8609.188998","armies":2,"armyUnits":3,"attacks":1,"inventoryItems":0,"landmarks":29,"migrations":4}
+reconciled terrain on 1100 wilderness tiles
+relocated TEST_0: 1 tile(s) released outside -> 1 granted inside at (105,50) [capital]
+relocated 1 ruler(s), 1 tile(s) granted inside the new bounds
+army dd2830bd-1c04-4376-8684-202ec13c6909 moved to capital (105,50)
+moved 1 army/armies to their ruler's capital
+deleted 49152 tiles outside 128x128
+landmarks: removed 29 outside, seeded 14 for 128x128
+world size 256 -> 128
+after: {"users":3,"players":2,"worlds":1,"tiles":16384,"ownedTiles":7,"capitals":2,"buildings":1,"resourceRows":10,"resourceSum":"8609.188998","armies":2,"armyUnits":3,"attacks":1,"inventoryItems":0,"landmarks":14,"migrations":10}
+world is 128x128 = 16384 tiles, 14 landmarks
+SHRINK_OK

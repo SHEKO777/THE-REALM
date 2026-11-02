@@ -1,0 +1,4951 @@
+{
+  "startedAt": "2026-10-29T01:55:16.570Z",
+  "steps": [
+    {
+      "at": "2026-10-29T01:55:23.576Z",
+      "step": "markers-fit",
+      "data": {
+        "zoom": 1.056675749318801,
+        "fitZoom": 1.056675749318801,
+        "army": {
+          "w": 24.42,
+          "h": 33.86,
+          "cx": 712.71,
+          "cy": 107,
+          "anchor": {
+            "x": 712.71,
+            "y": 116.83
+          },
+          "title": "Your band — 5 troops",
+          "selected": "0",
+          "hit": "24",
+          "tier": "Band",
+          "soldiers": "4"
+        },
+        "scout": {
+          "w": 29.29,
+          "h": 38.5,
+          "cx": 717.41,
+          "cy": 76.67,
+          "anchor": {
+            "x": 718.29,
+            "y": 91.87
+          },
+          "title": "Frontier scout — idle, at rest",
+          "selected": "0",
+          "status": "IDLE",
+          "hit": "24"
+        }
+      }
+    },
+    {
+      "at": "2026-10-29T01:55:25.743Z",
+      "step": "markers-selected-scout",
+      "data": {
+        "selectedUnit": "scout",
+        "scout": {
+          "w": 32.4,
+          "h": 50.65,
+          "cx": 718.29,
+          "cy": 82.74,
+          "anchor": {
+            "x": 718.29,
+            "y": 91.87
+          },
+          "title": "Frontier scout — idle, at rest",
+          "selected": "1",
+          "status": "IDLE",
+          "hit": "24"
+        },
+        "rings": [
+          {
+            "x": 702.09,
+            "y": 75.67,
+            "w": 32.4,
+            "h": 32.4
+          }
+        ]
+      }
+    },
+    {
+      "at": "2026-10-29T01:55:26.986Z",
+      "step": "markers-selected-army",
+      "data": {
+        "selectedUnit": "stationary:a95f55a9-720c-47a9-8c79-1069180407a2",
+        "army": {
+          "w": 39,
+          "h": 43.5,
+          "cx": 712.71,
+          "cy": 104.83,
+          "anchor": {
+            "x": 712.71,
+            "y": 116.83
+          },
+          "title": "Your band — 5 troops",
+          "selected": "1",
+          "hit": "24",
+          "tier": "Band",
+          "soldiers": "4"
+        },
+        "rings": [
+          {
+            "x": 693.21,
+            "y": 83.08,
+            "w": 39,
+            "h": 43.5
+          }
+        ]
+      }
+    },
+    {
+      "at": "2026-10-29T01:55:32.399Z",
+      "step": "markers-intermediate",
+      "data": {
+        "zoom": 5.39,
+        "scale": 1024,
+        "army": {
+          "w": 24.42,
+          "h": 33.86,
+          "cx": 420.36,
+          "cy": -1228.56,
+          "anchor": {
+            "x": 420.36,
+            "y": -1218.73
+          },
+          "title": "Your band — 5 troops",
+          "selected": "0",
+          "hit": "24",
+          "tier": "Band",
+          "soldiers": "4"
+        },
+        "scout": {
+          "w": 29.29,
+          "h": 38.5,
+          "cx": 579.18,
+          "cy": -1312.03,
+          "anchor": {
+            "x": 580.06,
+            "y": -1296.83
+          },
+          "title": "Frontier scout — idle, at rest",
+          "selected": "0",
+          "status": "IDLE",
+          "hit": "24"
+        }
+      }
+    },
+    {
+      "at": "2026-10-29T01:55:33.507Z",
+      "step": "markers-high",
+      "data": {
+        "zoom": 27.27,
+        "army": {
+          "w": 24.42,
+          "h": 33.86,
+          "cx": -1055.78,
+          "cy": -7972.12,
+          "anchor": {
+            "x": -1055.78,
+            "y": -7962.29
+          },
+          "title": "Your band — 5 troops",
+          "selected": "0",
+          "hit": "24",
+          "tier": "Band",
+          "soldiers": "4"
+        },
+        "scout": {
+          "w": 29.29,
+          "h": 38.5,
+          "cx": -118.79,
+          "cy": -8323.9,
+          "anchor": {
+            "x": -117.91,
+            "y": -8308.7
+          },
+          "title": "Frontier scout — idle, at rest",
+          "selected": "0",
+          "status": "IDLE",
+          "hit": "24"
+        }
+      }
+    },
+    {
+      "at": "2026-10-29T01:55:40.448Z",
+      "step": "markers-max",
+      "data": {
+        "zoom": 40,
+        "army": {
+          "w": 24.42,
+          "h": 33.86,
+          "cx": -605.23,
+          "cy": 1056.63,
+          "anchor": {
+            "x": -605.23,
+            "y": 1066.46
+          },
+          "title": "Your band — 5 troops",
+          "selected": "0",
+          "hit": "24",
+          "tier": "Band",
+          "soldiers": "4"
+        },
+        "scout": {
+          "w": 29.29,
+          "h": 38.5,
+          "cx": 784.52,
+          "cy": 548.74,
+          "anchor": {
+            "x": 785.4,
+            "y": 563.94
+          },
+          "title": "Frontier scout — idle, at rest",
+          "selected": "0",
+          "status": "IDLE",
+          "hit": "24"
+        }
+      }
+    },
+    {
+      "at": "2026-10-29T01:55:44.912Z",
+      "step": "markers-moving-fit",
+      "data": {
+        "zoom": 1.056675749318801,
+        "moving": {
+          "w": 30.31,
+          "h": 39.18,
+          "cx": 680.55,
+          "cy": 93.59,
+          "anchor": {
+            "x": 680.56,
+            "y": 104.89
+          },
+          "title": "Your host",
+          "selected": "0",
+          "hit": "26",
+          "tier": "Band",
+          "soldiers": "4"
+        }
+      }
+    },
+    {
+      "at": "2026-10-29T01:55:47.284Z",
+      "step": "markers-moving-high",
+      "data": {
+        "zoom": 12.12,
+        "moving": {
+          "w": 32.42,
+          "h": 38.94,
+          "cx": 747.63,
+          "cy": 350.49,
+          "anchor": {
+            "x": 746.04,
+            "y": 361.68
+          },
+          "title": "Your host",
+          "selected": "0",
+          "hit": "26",
+          "tier": "Band",
+          "soldiers": "4"
+        }
+      }
+    },
+    {
+      "at": "2026-10-29T01:55:51.543Z",
+      "step": "viewport-min-1024x700",
+      "data": {
+        "container": {
+          "x": 240,
+          "y": 56,
+          "w": 784,
+          "h": 644,
+          "right": 1024,
+          "bottom": 700
+        },
+        "viewBox": {
+          "x": -294.913043478261,
+          "y": -690,
+          "w": 4467.826086956522,
+          "h": 3670
+        },
+        "coverage": {
+          "wPct": 86.8,
+          "hPct": 94,
+          "leftPx": 51.8,
+          "rightPx": 51.8,
+          "topPx": 19.3,
+          "bottomPx": 19.3
+        },
+        "edges": {
+          "left": {
+            "tag": "svg",
+            "id": null,
+            "svgLabel": "World map",
+            "fill": null
+          },
+          "right": {
+            "tag": "svg",
+            "id": null,
+            "svgLabel": "World map",
+            "fill": null
+          }
+        }
+      }
+    },
+    {
+      "at": "2026-10-29T01:55:52.617Z",
+      "step": "viewport-fit-1264x805",
+      "data": {
+        "container": {
+          "x": 240,
+          "y": 56,
+          "w": 1024,
+          "h": 749,
+          "right": 1264,
+          "bottom": 805
+        },
+        "viewBox": {
+          "x": -569.7316421895862,
+          "y": -690,
+          "w": 5017.463284379172,
+          "h": 3670
+        },
+        "coverage": {
+          "wPct": 77.3,
+          "hPct": 94,
+          "leftPx": 116.3,
+          "rightPx": 116.3,
+          "topPx": 22.5,
+          "bottomPx": 22.5
+        },
+        "edges": {
+          "left": {
+            "tag": "svg",
+            "id": null,
+            "svgLabel": "World map",
+            "fill": null
+          },
+          "right": {
+            "tag": "svg",
+            "id": null,
+            "svgLabel": "World map",
+            "fill": null
+          }
+        }
+      }
+    },
+    {
+      "at": "2026-10-29T01:55:53.807Z",
+      "step": "viewport-square-1000x1000",
+      "data": {
+        "container": {
+          "x": 0,
+          "y": 56,
+          "w": 1000,
+          "h": 886.5,
+          "right": 1000,
+          "bottom": 942.5
+        },
+        "viewBox": {
+          "x": -130.93795826283122,
+          "y": -690,
+          "w": 4139.875916525662,
+          "h": 3670
+        },
+        "coverage": {
+          "wPct": 93.7,
+          "hPct": 94,
+          "leftPx": 31.6,
+          "rightPx": 31.6,
+          "topPx": 26.6,
+          "bottomPx": 26.6
+        },
+        "edges": {
+          "left": {
+            "tag": "svg",
+            "id": null,
+            "svgLabel": "World map",
+            "fill": null
+          },
+          "right": {
+            "tag": "svg",
+            "id": null,
+            "svgLabel": "World map",
+            "fill": null
+          }
+        }
+      }
+    },
+    {
+      "at": "2026-10-29T01:55:54.926Z",
+      "step": "viewport-tall-900x1000",
+      "data": {
+        "container": {
+          "x": 0,
+          "y": 56,
+          "w": 900,
+          "h": 886.5,
+          "right": 900,
+          "bottom": 942.5
+        },
+        "viewBox": {
+          "x": -110,
+          "y": -873.2650000000003,
+          "w": 4098,
+          "h": 4036.5300000000007
+        },
+        "coverage": {
+          "wPct": 94.6,
+          "hPct": 85.5,
+          "leftPx": 24.2,
+          "rightPx": 24.2,
+          "topPx": 64.4,
+          "bottomPx": 64.4
+        },
+        "edges": {
+          "left": {
+            "tag": "svg",
+            "id": null,
+            "svgLabel": "World map",
+            "fill": null
+          },
+          "right": {
+            "tag": "svg",
+            "id": null,
+            "svgLabel": "World map",
+            "fill": null
+          }
+        }
+      }
+    },
+    {
+      "at": "2026-10-29T01:55:56.097Z",
+      "step": "viewport-wide-1600x900",
+      "data": {
+        "container": {
+          "x": 240,
+          "y": 56,
+          "w": 1360,
+          "h": 844,
+          "right": 1600,
+          "bottom": 900
+        },
+        "viewBox": {
+          "x": -1017.8720379146921,
+          "y": -690,
+          "w": 5913.744075829384,
+          "h": 3670
+        },
+        "coverage": {
+          "wPct": 65.6,
+          "hPct": 94,
+          "leftPx": 234.1,
+          "rightPx": 234.1,
+          "topPx": 25.3,
+          "bottomPx": 25.3
+        },
+        "edges": {
+          "left": {
+            "tag": "svg",
+            "id": null,
+            "svgLabel": "World map",
+            "fill": null
+          },
+          "right": {
+            "tag": "svg",
+            "id": null,
+            "svgLabel": "World map",
+            "fill": null
+          }
+        }
+      }
+    },
+    {
+      "at": "2026-10-29T01:55:57.276Z",
+      "step": "viewport-ultrawide-2200x900",
+      "data": {
+        "container": {
+          "x": 240,
+          "y": 56,
+          "w": 1960,
+          "h": 844,
+          "right": 2200,
+          "bottom": 900
+        },
+        "viewBox": {
+          "x": -2322.374407582939,
+          "y": -690,
+          "w": 8522.748815165878,
+          "h": 3670
+        },
+        "coverage": {
+          "wPct": 45.5,
+          "hPct": 94,
+          "leftPx": 534.1,
+          "rightPx": 534.1,
+          "topPx": 25.3,
+          "bottomPx": 25.3
+        },
+        "edges": {
+          "left": {
+            "tag": "svg",
+            "id": null,
+            "svgLabel": "World map",
+            "fill": null
+          },
+          "right": {
+            "tag": "svg",
+            "id": null,
+            "svgLabel": "World map",
+            "fill": null
+          }
+        }
+      }
+    },
+    {
+      "at": "2026-10-29T01:55:58.475Z",
+      "step": "viewport-verywide-2560x1080",
+      "data": {
+        "container": {
+          "x": 240,
+          "y": 56,
+          "w": 2320,
+          "h": 1024,
+          "right": 2560,
+          "bottom": 1080
+        },
+        "viewBox": {
+          "x": -2218.421875,
+          "y": -690,
+          "w": 8314.84375,
+          "h": 3670
+        },
+        "coverage": {
+          "wPct": 46.6,
+          "hPct": 94,
+          "leftPx": 619,
+          "rightPx": 619,
+          "topPx": 30.7,
+          "bottomPx": 30.7
+        },
+        "edges": {
+          "left": {
+            "tag": "svg",
+            "id": null,
+            "svgLabel": "World map",
+            "fill": null
+          },
+          "right": {
+            "tag": "svg",
+            "id": null,
+            "svgLabel": "World map",
+            "fill": null
+          }
+        }
+      }
+    },
+    {
+      "at": "2026-10-29T01:56:04.977Z",
+      "step": "resize-zoomed-before",
+      "data": {
+        "zoom": 12.12,
+        "viewBox": {
+          "x": 1550.7910535783694,
+          "y": -580,
+          "w": 437.4448659819253,
+          "h": 319.96699669967
+        },
+        "scout": {
+          "w": 29.29,
+          "h": 38.5,
+          "cx": 761.24,
+          "cy": 194.7,
+          "anchor": {
+            "x": 762.12,
+            "y": 209.9
+          },
+          "title": "Frontier scout — idle, at rest",
+          "selected": "0",
+          "status": "IDLE",
+          "hit": "24"
+        }
+      }
+    },
+    {
+      "at": "2026-10-29T01:56:06.079Z",
+      "step": "resize-zoomed-wide",
+      "data": {
+        "zoom": 12.12,
+        "viewBox": {
+          "x": 1397.9878268943598,
+          "y": -580,
+          "w": 743.0513193499446,
+          "h": 319.96699669967
+        },
+        "scout": {
+          "w": 29.29,
+          "h": 38.5,
+          "cx": 1230.52,
+          "cy": 214.22,
+          "anchor": {
+            "x": 1231.4,
+            "y": 229.43
+          },
+          "title": "Frontier scout — idle, at rest",
+          "selected": "0",
+          "status": "IDLE",
+          "hit": "24"
+        },
+        "edges": {
+          "left": {
+            "tag": "path",
+            "id": "region-5251",
+            "svgLabel": "World map",
+            "fill": "none"
+          },
+          "right": {
+            "tag": "path",
+            "id": "region-6438",
+            "svgLabel": "World map",
+            "fill": "none"
+          }
+        }
+      }
+    },
+    {
+      "at": "2026-10-29T01:56:07.243Z",
+      "step": "resize-zoomed-tall",
+      "data": {
+        "zoom": 12.12,
+        "viewBox": {
+          "x": 1607.0936912903119,
+          "y": -580,
+          "w": 324.8395905580406,
+          "h": 319.96699669967
+        },
+        "scout": {
+          "w": 29.29,
+          "h": 38.5,
+          "cx": 461.1,
+          "cy": 222.96,
+          "anchor": {
+            "x": 461.98,
+            "y": 238.16
+          },
+          "title": "Frontier scout — idle, at rest",
+          "selected": "0",
+          "status": "IDLE",
+          "hit": "24"
+        },
+        "edges": {
+          "left": {
+            "tag": "path",
+            "id": "region-4875",
+            "svgLabel": "World map",
+            "fill": "#454d40"
+          },
+          "right": {
+            "tag": "path",
+            "id": "region-5008",
+            "svgLabel": "World map",
+            "fill": "none"
+          }
+        }
+      }
+    },
+    {
+      "at": "2026-10-29T01:56:08.160Z",
+      "step": "resize-zoomed-back",
+      "data": {
+        "zoom": 12.12,
+        "viewBox": {
+          "x": 1550.7910535783694,
+          "y": -580,
+          "w": 437.4448659819253,
+          "h": 319.96699669967
+        }
+      }
+    }
+  ],
+  "checks": {
+    "fit-is-min-zoom": {
+      "ok": true,
+      "detail": {
+        "zoom": 1.056675749318801,
+        "fitZoom": 1.056675749318801,
+        "viewBox": "-569.7316421895862 -690 5017.463284379172 3670",
+        "pan": {
+          "x": 1939,
+          "y": 1145
+        },
+        "selectedUnit": null,
+        "armies": null,
+        "marches": null,
+        "scoutStatus": "IDLE",
+        "scoutRegion": "region-5188"
+      }
+    },
+    "fit-army-screen-size": {
+      "ok": true,
+      "detail": {
+        "w": 24.42,
+        "h": 33.86,
+        "cx": 712.71,
+        "cy": 107,
+        "anchor": {
+          "x": 712.71,
+          "y": 116.83
+        },
+        "title": "Your band — 5 troops",
+        "selected": "0",
+        "hit": "24",
+        "tier": "Band",
+        "soldiers": "4"
+      }
+    },
+    "fit-scout-screen-size": {
+      "ok": true,
+      "detail": {
+        "w": 29.29,
+        "h": 38.5,
+        "cx": 717.41,
+        "cy": 76.67,
+        "anchor": {
+          "x": 718.29,
+          "y": 91.87
+        },
+        "title": "Frontier scout — idle, at rest",
+        "selected": "0",
+        "status": "IDLE",
+        "hit": "24"
+      }
+    },
+    "army-hit-radius-24": {
+      "ok": true,
+      "detail": {
+        "data-testid": "stationary-army",
+        "data-army-id": "a95f55a9-720c-47a9-8c79-1069180407a2",
+        "data-owner-id": "070eb726-f12c-405a-ad95-757d30180d2b",
+        "data-region-key": "region-5474",
+        "data-mine": "1",
+        "data-strength": "5",
+        "data-tier": "1",
+        "data-tier-label": "Band",
+        "data-soldiers": "4",
+        "data-selected": "0",
+        "data-hit-radius-px": "24",
+        "transform": "translate(1746.4886854479394 -391.96121036286524)"
+      }
+    },
+    "scout-hit-radius-24": {
+      "ok": true,
+      "detail": {
+        "data-testid": "scout-marker",
+        "data-region-key": "region-5188",
+        "data-status": "IDLE",
+        "data-moving": "0",
+        "data-walking": "0",
+        "data-heading": "0.000",
+        "data-selected": "0",
+        "data-hit-radius-px": "24",
+        "transform": "translate(1773.8364647126475 -514.2530002221799) scale(6.614819759679573)"
+      }
+    },
+    "army-label-present": {
+      "ok": true,
+      "detail": "Your band — 5 troops"
+    },
+    "scout-label-present": {
+      "ok": true,
+      "detail": "Frontier scout — idle, at rest"
+    },
+    "zoom-out-clamped-at-fit": {
+      "ok": true,
+      "detail": {
+        "zoom": 1.056675749318801,
+        "fit": 1.056675749318801
+      }
+    },
+    "scout-selectable-at-fit": {
+      "ok": true,
+      "detail": "scout"
+    },
+    "scout-selection-ring-visible": {
+      "ok": true,
+      "detail": [
+        {
+          "x": 702.09,
+          "y": 75.67,
+          "w": 32.4,
+          "h": 32.4
+        }
+      ]
+    },
+    "selected-scout-bounded": {
+      "ok": true,
+      "detail": {
+        "w": 32.4,
+        "h": 50.65,
+        "cx": 718.29,
+        "cy": 82.74,
+        "anchor": {
+          "x": 718.29,
+          "y": 91.87
+        },
+        "title": "Frontier scout — idle, at rest",
+        "selected": "1",
+        "status": "IDLE",
+        "hit": "24"
+      }
+    },
+    "army-selectable-at-fit": {
+      "ok": true,
+      "detail": {
+        "selectedUnit": "stationary:a95f55a9-720c-47a9-8c79-1069180407a2",
+        "panel": false
+      }
+    },
+    "army-selection-ring-visible": {
+      "ok": true,
+      "detail": [
+        {
+          "x": 693.21,
+          "y": 83.08,
+          "w": 39,
+          "h": 43.5
+        }
+      ]
+    },
+    "scout-hit-area-20px-at-fit": {
+      "ok": true,
+      "detail": {
+        "selectedUnit": "scout",
+        "dx": -20
+      }
+    },
+    "intermediate-zoom-reached": {
+      "ok": true,
+      "detail": 5.39
+    },
+    "intermediate-army-screen-constant": {
+      "ok": true,
+      "detail": {
+        "fit": {
+          "w": 24.42,
+          "h": 33.86,
+          "cx": 712.71,
+          "cy": 107,
+          "anchor": {
+            "x": 712.71,
+            "y": 116.83
+          },
+          "title": "Your band — 5 troops",
+          "selected": "0",
+          "hit": "24",
+          "tier": "Band",
+          "soldiers": "4"
+        },
+        "mid": {
+          "w": 24.42,
+          "h": 33.86,
+          "cx": 420.36,
+          "cy": -1228.56,
+          "anchor": {
+            "x": 420.36,
+            "y": -1218.73
+          },
+          "title": "Your band — 5 troops",
+          "selected": "0",
+          "hit": "24",
+          "tier": "Band",
+          "soldiers": "4"
+        }
+      }
+    },
+    "intermediate-scout-screen-constant": {
+      "ok": true,
+      "detail": {
+        "fit": {
+          "w": 29.29,
+          "h": 38.5,
+          "cx": 717.41,
+          "cy": 76.67,
+          "anchor": {
+            "x": 718.29,
+            "y": 91.87
+          },
+          "title": "Frontier scout — idle, at rest",
+          "selected": "0",
+          "status": "IDLE",
+          "hit": "24"
+        },
+        "mid": {
+          "w": 29.29,
+          "h": 38.5,
+          "cx": 579.18,
+          "cy": -1312.03,
+          "anchor": {
+            "x": 580.06,
+            "y": -1296.83
+          },
+          "title": "Frontier scout — idle, at rest",
+          "selected": "0",
+          "status": "IDLE",
+          "hit": "24"
+        }
+      }
+    },
+    "high-zoom-reached": {
+      "ok": true,
+      "detail": 27.27
+    },
+    "high-army-screen-constant": {
+      "ok": true,
+      "detail": {
+        "fit": {
+          "w": 24.42,
+          "h": 33.86,
+          "cx": 712.71,
+          "cy": 107,
+          "anchor": {
+            "x": 712.71,
+            "y": 116.83
+          },
+          "title": "Your band — 5 troops",
+          "selected": "0",
+          "hit": "24",
+          "tier": "Band",
+          "soldiers": "4"
+        },
+        "high": {
+          "w": 24.42,
+          "h": 33.86,
+          "cx": -1055.78,
+          "cy": -7972.12,
+          "anchor": {
+            "x": -1055.78,
+            "y": -7962.29
+          },
+          "title": "Your band — 5 troops",
+          "selected": "0",
+          "hit": "24",
+          "tier": "Band",
+          "soldiers": "4"
+        }
+      }
+    },
+    "high-scout-screen-constant": {
+      "ok": true,
+      "detail": {
+        "fit": {
+          "w": 29.29,
+          "h": 38.5,
+          "cx": 717.41,
+          "cy": 76.67,
+          "anchor": {
+            "x": 718.29,
+            "y": 91.87
+          },
+          "title": "Frontier scout — idle, at rest",
+          "selected": "0",
+          "status": "IDLE",
+          "hit": "24"
+        },
+        "high": {
+          "w": 29.29,
+          "h": 38.5,
+          "cx": -118.79,
+          "cy": -8323.9,
+          "anchor": {
+            "x": -117.91,
+            "y": -8308.7
+          },
+          "title": "Frontier scout — idle, at rest",
+          "selected": "0",
+          "status": "IDLE",
+          "hit": "24"
+        }
+      }
+    },
+    "max-zoom-reached": {
+      "ok": true,
+      "detail": 40
+    },
+    "max-army-screen-constant": {
+      "ok": true,
+      "detail": {
+        "fit": {
+          "w": 24.42,
+          "h": 33.86,
+          "cx": 712.71,
+          "cy": 107,
+          "anchor": {
+            "x": 712.71,
+            "y": 116.83
+          },
+          "title": "Your band — 5 troops",
+          "selected": "0",
+          "hit": "24",
+          "tier": "Band",
+          "soldiers": "4"
+        },
+        "max": {
+          "w": 24.42,
+          "h": 33.86,
+          "cx": -605.23,
+          "cy": 1056.63,
+          "anchor": {
+            "x": -605.23,
+            "y": 1066.46
+          },
+          "title": "Your band — 5 troops",
+          "selected": "0",
+          "hit": "24",
+          "tier": "Band",
+          "soldiers": "4"
+        }
+      }
+    },
+    "max-scout-screen-constant": {
+      "ok": true,
+      "detail": {
+        "fit": {
+          "w": 29.29,
+          "h": 38.5,
+          "cx": 717.41,
+          "cy": 76.67,
+          "anchor": {
+            "x": 718.29,
+            "y": 91.87
+          },
+          "title": "Frontier scout — idle, at rest",
+          "selected": "0",
+          "status": "IDLE",
+          "hit": "24"
+        },
+        "max": {
+          "w": 29.29,
+          "h": 38.5,
+          "cx": 784.52,
+          "cy": 548.74,
+          "anchor": {
+            "x": 785.4,
+            "y": 563.94
+          },
+          "title": "Frontier scout — idle, at rest",
+          "selected": "0",
+          "status": "IDLE",
+          "hit": "24"
+        }
+      }
+    },
+    "marker-bounded-at-max": {
+      "ok": true,
+      "detail": {
+        "w": 29.29,
+        "h": 38.5,
+        "cx": 784.52,
+        "cy": 548.74,
+        "anchor": {
+          "x": 785.4,
+          "y": 563.94
+        },
+        "title": "Frontier scout — idle, at rest",
+        "selected": "0",
+        "status": "IDLE",
+        "hit": "24"
+      }
+    },
+    "moving-step-panel-ready": {
+      "ok": true,
+      "detail": "Stationed\nBand · tier 1\n\nYour host\n\nid a95f55a9-720c-47a9-8c79-1069180407a2\n\nPosition: region-5474\n\nDestination: none (standing)\n\nStatus: OK\n\nTroops: 5 · band · 10 atk / 15 def\n\nCapital: region-5781\n\n"
+    },
+    "moving-marker-visible": {
+      "ok": true,
+      "detail": {
+        "w": 30.31,
+        "h": 39.18,
+        "cx": 680.55,
+        "cy": 93.59,
+        "anchor": {
+          "x": 680.56,
+          "y": 104.89
+        },
+        "title": "Your host",
+        "selected": "0",
+        "hit": "26",
+        "tier": "Band",
+        "soldiers": "4"
+      }
+    },
+    "moving-marker-bounded-at-fit": {
+      "ok": true,
+      "detail": {
+        "w": 30.31,
+        "h": 39.18,
+        "cx": 680.55,
+        "cy": 93.59,
+        "anchor": {
+          "x": 680.56,
+          "y": 104.89
+        },
+        "title": "Your host",
+        "selected": "0",
+        "hit": "26",
+        "tier": "Band",
+        "soldiers": "4"
+      }
+    },
+    "moving-hit-radius-26": {
+      "ok": true,
+      "detail": {
+        "data-testid": "moving-army",
+        "data-march-id": "07cea831-01df-496c-ba96-a597b3213f4e",
+        "data-outgoing": "1",
+        "data-kind": "MOVE",
+        "data-region-key": "region-5781",
+        "data-tier": "1",
+        "data-tier-label": "Band",
+        "data-soldiers": "4",
+        "data-marching": "1",
+        "data-heading": "2.759",
+        "data-formation-width": "27.6",
+        "data-formation-height": "37.9",
+        "data-selected": "0",
+        "data-hit-radius-px": "26",
+        "transform": "translate(1588.930854140814 -450.4525626892037)"
+      }
+    },
+    "moving-marker-bounded-at-high": {
+      "ok": true,
+      "detail": {
+        "w": 32.42,
+        "h": 38.94,
+        "cx": 747.63,
+        "cy": 350.49,
+        "anchor": {
+          "x": 746.04,
+          "y": 361.68
+        },
+        "title": "Your host",
+        "selected": "0",
+        "hit": "26",
+        "tier": "Band",
+        "soldiers": "4"
+      }
+    },
+    "viewport-min-1024x700-containerFinite": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.21739,
+        "vbAspect": 1.21739,
+        "coverage": {
+          "wPct": 86.8,
+          "hPct": 94,
+          "leftPx": 51.8,
+          "rightPx": 51.8,
+          "topPx": 19.3,
+          "bottomPx": 19.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 784,
+          "h": 644,
+          "right": 1024,
+          "bottom": 700
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-min-1024x700-mapFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.21739,
+        "vbAspect": 1.21739,
+        "coverage": {
+          "wPct": 86.8,
+          "hPct": 94,
+          "leftPx": 51.8,
+          "rightPx": 51.8,
+          "topPx": 19.3,
+          "bottomPx": 19.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 784,
+          "h": 644,
+          "right": 1024,
+          "bottom": 700
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-min-1024x700-seaSvgFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.21739,
+        "vbAspect": 1.21739,
+        "coverage": {
+          "wPct": 86.8,
+          "hPct": 94,
+          "leftPx": 51.8,
+          "rightPx": 51.8,
+          "topPx": 19.3,
+          "bottomPx": 19.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 784,
+          "h": 644,
+          "right": 1024,
+          "bottom": 700
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-min-1024x700-seaBaseFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.21739,
+        "vbAspect": 1.21739,
+        "coverage": {
+          "wPct": 86.8,
+          "hPct": 94,
+          "leftPx": 51.8,
+          "rightPx": 51.8,
+          "topPx": 19.3,
+          "bottomPx": 19.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 784,
+          "h": 644,
+          "right": 1024,
+          "bottom": 700
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-min-1024x700-viewBoxAspectMatches": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.21739,
+        "vbAspect": 1.21739,
+        "coverage": {
+          "wPct": 86.8,
+          "hPct": 94,
+          "leftPx": 51.8,
+          "rightPx": 51.8,
+          "topPx": 19.3,
+          "bottomPx": 19.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 784,
+          "h": 644,
+          "right": 1024,
+          "bottom": 700
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-min-1024x700-seaViewBoxMatchesMap": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.21739,
+        "vbAspect": 1.21739,
+        "coverage": {
+          "wPct": 86.8,
+          "hPct": 94,
+          "leftPx": 51.8,
+          "rightPx": 51.8,
+          "topPx": 19.3,
+          "bottomPx": 19.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 784,
+          "h": 644,
+          "right": 1024,
+          "bottom": 700
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-min-1024x700-worldUndistorted": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.21739,
+        "vbAspect": 1.21739,
+        "coverage": {
+          "wPct": 86.8,
+          "hPct": 94,
+          "leftPx": 51.8,
+          "rightPx": 51.8,
+          "topPx": 19.3,
+          "bottomPx": 19.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 784,
+          "h": 644,
+          "right": 1024,
+          "bottom": 700
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-fit-1264x805-containerFinite": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.36716,
+        "vbAspect": 1.36716,
+        "coverage": {
+          "wPct": 77.3,
+          "hPct": 94,
+          "leftPx": 116.3,
+          "rightPx": 116.3,
+          "topPx": 22.5,
+          "bottomPx": 22.5
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1024,
+          "h": 749,
+          "right": 1264,
+          "bottom": 805
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-fit-1264x805-mapFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.36716,
+        "vbAspect": 1.36716,
+        "coverage": {
+          "wPct": 77.3,
+          "hPct": 94,
+          "leftPx": 116.3,
+          "rightPx": 116.3,
+          "topPx": 22.5,
+          "bottomPx": 22.5
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1024,
+          "h": 749,
+          "right": 1264,
+          "bottom": 805
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-fit-1264x805-seaSvgFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.36716,
+        "vbAspect": 1.36716,
+        "coverage": {
+          "wPct": 77.3,
+          "hPct": 94,
+          "leftPx": 116.3,
+          "rightPx": 116.3,
+          "topPx": 22.5,
+          "bottomPx": 22.5
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1024,
+          "h": 749,
+          "right": 1264,
+          "bottom": 805
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-fit-1264x805-seaBaseFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.36716,
+        "vbAspect": 1.36716,
+        "coverage": {
+          "wPct": 77.3,
+          "hPct": 94,
+          "leftPx": 116.3,
+          "rightPx": 116.3,
+          "topPx": 22.5,
+          "bottomPx": 22.5
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1024,
+          "h": 749,
+          "right": 1264,
+          "bottom": 805
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-fit-1264x805-viewBoxAspectMatches": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.36716,
+        "vbAspect": 1.36716,
+        "coverage": {
+          "wPct": 77.3,
+          "hPct": 94,
+          "leftPx": 116.3,
+          "rightPx": 116.3,
+          "topPx": 22.5,
+          "bottomPx": 22.5
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1024,
+          "h": 749,
+          "right": 1264,
+          "bottom": 805
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-fit-1264x805-seaViewBoxMatchesMap": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.36716,
+        "vbAspect": 1.36716,
+        "coverage": {
+          "wPct": 77.3,
+          "hPct": 94,
+          "leftPx": 116.3,
+          "rightPx": 116.3,
+          "topPx": 22.5,
+          "bottomPx": 22.5
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1024,
+          "h": 749,
+          "right": 1264,
+          "bottom": 805
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-fit-1264x805-worldUndistorted": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.36716,
+        "vbAspect": 1.36716,
+        "coverage": {
+          "wPct": 77.3,
+          "hPct": 94,
+          "leftPx": 116.3,
+          "rightPx": 116.3,
+          "topPx": 22.5,
+          "bottomPx": 22.5
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1024,
+          "h": 749,
+          "right": 1264,
+          "bottom": 805
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-square-1000x1000-containerFinite": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.12803,
+        "vbAspect": 1.12803,
+        "coverage": {
+          "wPct": 93.7,
+          "hPct": 94,
+          "leftPx": 31.6,
+          "rightPx": 31.6,
+          "topPx": 26.6,
+          "bottomPx": 26.6
+        },
+        "seaBase": {
+          "x": 0,
+          "y": 56,
+          "w": 1000,
+          "h": 886.5,
+          "right": 1000,
+          "bottom": 942.5
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-square-1000x1000-mapFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.12803,
+        "vbAspect": 1.12803,
+        "coverage": {
+          "wPct": 93.7,
+          "hPct": 94,
+          "leftPx": 31.6,
+          "rightPx": 31.6,
+          "topPx": 26.6,
+          "bottomPx": 26.6
+        },
+        "seaBase": {
+          "x": 0,
+          "y": 56,
+          "w": 1000,
+          "h": 886.5,
+          "right": 1000,
+          "bottom": 942.5
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-square-1000x1000-seaSvgFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.12803,
+        "vbAspect": 1.12803,
+        "coverage": {
+          "wPct": 93.7,
+          "hPct": 94,
+          "leftPx": 31.6,
+          "rightPx": 31.6,
+          "topPx": 26.6,
+          "bottomPx": 26.6
+        },
+        "seaBase": {
+          "x": 0,
+          "y": 56,
+          "w": 1000,
+          "h": 886.5,
+          "right": 1000,
+          "bottom": 942.5
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-square-1000x1000-seaBaseFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.12803,
+        "vbAspect": 1.12803,
+        "coverage": {
+          "wPct": 93.7,
+          "hPct": 94,
+          "leftPx": 31.6,
+          "rightPx": 31.6,
+          "topPx": 26.6,
+          "bottomPx": 26.6
+        },
+        "seaBase": {
+          "x": 0,
+          "y": 56,
+          "w": 1000,
+          "h": 886.5,
+          "right": 1000,
+          "bottom": 942.5
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-square-1000x1000-viewBoxAspectMatches": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.12803,
+        "vbAspect": 1.12803,
+        "coverage": {
+          "wPct": 93.7,
+          "hPct": 94,
+          "leftPx": 31.6,
+          "rightPx": 31.6,
+          "topPx": 26.6,
+          "bottomPx": 26.6
+        },
+        "seaBase": {
+          "x": 0,
+          "y": 56,
+          "w": 1000,
+          "h": 886.5,
+          "right": 1000,
+          "bottom": 942.5
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-square-1000x1000-seaViewBoxMatchesMap": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.12803,
+        "vbAspect": 1.12803,
+        "coverage": {
+          "wPct": 93.7,
+          "hPct": 94,
+          "leftPx": 31.6,
+          "rightPx": 31.6,
+          "topPx": 26.6,
+          "bottomPx": 26.6
+        },
+        "seaBase": {
+          "x": 0,
+          "y": 56,
+          "w": 1000,
+          "h": 886.5,
+          "right": 1000,
+          "bottom": 942.5
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-square-1000x1000-worldUndistorted": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.12803,
+        "vbAspect": 1.12803,
+        "coverage": {
+          "wPct": 93.7,
+          "hPct": 94,
+          "leftPx": 31.6,
+          "rightPx": 31.6,
+          "topPx": 26.6,
+          "bottomPx": 26.6
+        },
+        "seaBase": {
+          "x": 0,
+          "y": 56,
+          "w": 1000,
+          "h": 886.5,
+          "right": 1000,
+          "bottom": 942.5
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-tall-900x1000-containerFinite": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.01523,
+        "vbAspect": 1.01523,
+        "coverage": {
+          "wPct": 94.6,
+          "hPct": 85.5,
+          "leftPx": 24.2,
+          "rightPx": 24.2,
+          "topPx": 64.4,
+          "bottomPx": 64.4
+        },
+        "seaBase": {
+          "x": 0,
+          "y": 56,
+          "w": 900,
+          "h": 886.5,
+          "right": 900,
+          "bottom": 942.5
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-tall-900x1000-mapFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.01523,
+        "vbAspect": 1.01523,
+        "coverage": {
+          "wPct": 94.6,
+          "hPct": 85.5,
+          "leftPx": 24.2,
+          "rightPx": 24.2,
+          "topPx": 64.4,
+          "bottomPx": 64.4
+        },
+        "seaBase": {
+          "x": 0,
+          "y": 56,
+          "w": 900,
+          "h": 886.5,
+          "right": 900,
+          "bottom": 942.5
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-tall-900x1000-seaSvgFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.01523,
+        "vbAspect": 1.01523,
+        "coverage": {
+          "wPct": 94.6,
+          "hPct": 85.5,
+          "leftPx": 24.2,
+          "rightPx": 24.2,
+          "topPx": 64.4,
+          "bottomPx": 64.4
+        },
+        "seaBase": {
+          "x": 0,
+          "y": 56,
+          "w": 900,
+          "h": 886.5,
+          "right": 900,
+          "bottom": 942.5
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-tall-900x1000-seaBaseFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.01523,
+        "vbAspect": 1.01523,
+        "coverage": {
+          "wPct": 94.6,
+          "hPct": 85.5,
+          "leftPx": 24.2,
+          "rightPx": 24.2,
+          "topPx": 64.4,
+          "bottomPx": 64.4
+        },
+        "seaBase": {
+          "x": 0,
+          "y": 56,
+          "w": 900,
+          "h": 886.5,
+          "right": 900,
+          "bottom": 942.5
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-tall-900x1000-viewBoxAspectMatches": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.01523,
+        "vbAspect": 1.01523,
+        "coverage": {
+          "wPct": 94.6,
+          "hPct": 85.5,
+          "leftPx": 24.2,
+          "rightPx": 24.2,
+          "topPx": 64.4,
+          "bottomPx": 64.4
+        },
+        "seaBase": {
+          "x": 0,
+          "y": 56,
+          "w": 900,
+          "h": 886.5,
+          "right": 900,
+          "bottom": 942.5
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-tall-900x1000-seaViewBoxMatchesMap": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.01523,
+        "vbAspect": 1.01523,
+        "coverage": {
+          "wPct": 94.6,
+          "hPct": 85.5,
+          "leftPx": 24.2,
+          "rightPx": 24.2,
+          "topPx": 64.4,
+          "bottomPx": 64.4
+        },
+        "seaBase": {
+          "x": 0,
+          "y": 56,
+          "w": 900,
+          "h": 886.5,
+          "right": 900,
+          "bottom": 942.5
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-tall-900x1000-worldUndistorted": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.01523,
+        "vbAspect": 1.01523,
+        "coverage": {
+          "wPct": 94.6,
+          "hPct": 85.5,
+          "leftPx": 24.2,
+          "rightPx": 24.2,
+          "topPx": 64.4,
+          "bottomPx": 64.4
+        },
+        "seaBase": {
+          "x": 0,
+          "y": 56,
+          "w": 900,
+          "h": 886.5,
+          "right": 900,
+          "bottom": 942.5
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-wide-1600x900-containerFinite": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.61137,
+        "vbAspect": 1.61137,
+        "coverage": {
+          "wPct": 65.6,
+          "hPct": 94,
+          "leftPx": 234.1,
+          "rightPx": 234.1,
+          "topPx": 25.3,
+          "bottomPx": 25.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1360,
+          "h": 844,
+          "right": 1600,
+          "bottom": 900
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-wide-1600x900-mapFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.61137,
+        "vbAspect": 1.61137,
+        "coverage": {
+          "wPct": 65.6,
+          "hPct": 94,
+          "leftPx": 234.1,
+          "rightPx": 234.1,
+          "topPx": 25.3,
+          "bottomPx": 25.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1360,
+          "h": 844,
+          "right": 1600,
+          "bottom": 900
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-wide-1600x900-seaSvgFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.61137,
+        "vbAspect": 1.61137,
+        "coverage": {
+          "wPct": 65.6,
+          "hPct": 94,
+          "leftPx": 234.1,
+          "rightPx": 234.1,
+          "topPx": 25.3,
+          "bottomPx": 25.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1360,
+          "h": 844,
+          "right": 1600,
+          "bottom": 900
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-wide-1600x900-seaBaseFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.61137,
+        "vbAspect": 1.61137,
+        "coverage": {
+          "wPct": 65.6,
+          "hPct": 94,
+          "leftPx": 234.1,
+          "rightPx": 234.1,
+          "topPx": 25.3,
+          "bottomPx": 25.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1360,
+          "h": 844,
+          "right": 1600,
+          "bottom": 900
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-wide-1600x900-viewBoxAspectMatches": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.61137,
+        "vbAspect": 1.61137,
+        "coverage": {
+          "wPct": 65.6,
+          "hPct": 94,
+          "leftPx": 234.1,
+          "rightPx": 234.1,
+          "topPx": 25.3,
+          "bottomPx": 25.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1360,
+          "h": 844,
+          "right": 1600,
+          "bottom": 900
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-wide-1600x900-seaViewBoxMatchesMap": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.61137,
+        "vbAspect": 1.61137,
+        "coverage": {
+          "wPct": 65.6,
+          "hPct": 94,
+          "leftPx": 234.1,
+          "rightPx": 234.1,
+          "topPx": 25.3,
+          "bottomPx": 25.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1360,
+          "h": 844,
+          "right": 1600,
+          "bottom": 900
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-wide-1600x900-worldUndistorted": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.61137,
+        "vbAspect": 1.61137,
+        "coverage": {
+          "wPct": 65.6,
+          "hPct": 94,
+          "leftPx": 234.1,
+          "rightPx": 234.1,
+          "topPx": 25.3,
+          "bottomPx": 25.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1360,
+          "h": 844,
+          "right": 1600,
+          "bottom": 900
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-ultrawide-2200x900-containerFinite": {
+      "ok": true,
+      "detail": {
+        "aspect": 2.32227,
+        "vbAspect": 2.32227,
+        "coverage": {
+          "wPct": 45.5,
+          "hPct": 94,
+          "leftPx": 534.1,
+          "rightPx": 534.1,
+          "topPx": 25.3,
+          "bottomPx": 25.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1960,
+          "h": 844,
+          "right": 2200,
+          "bottom": 900
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-ultrawide-2200x900-mapFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 2.32227,
+        "vbAspect": 2.32227,
+        "coverage": {
+          "wPct": 45.5,
+          "hPct": 94,
+          "leftPx": 534.1,
+          "rightPx": 534.1,
+          "topPx": 25.3,
+          "bottomPx": 25.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1960,
+          "h": 844,
+          "right": 2200,
+          "bottom": 900
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-ultrawide-2200x900-seaSvgFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 2.32227,
+        "vbAspect": 2.32227,
+        "coverage": {
+          "wPct": 45.5,
+          "hPct": 94,
+          "leftPx": 534.1,
+          "rightPx": 534.1,
+          "topPx": 25.3,
+          "bottomPx": 25.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1960,
+          "h": 844,
+          "right": 2200,
+          "bottom": 900
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-ultrawide-2200x900-seaBaseFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 2.32227,
+        "vbAspect": 2.32227,
+        "coverage": {
+          "wPct": 45.5,
+          "hPct": 94,
+          "leftPx": 534.1,
+          "rightPx": 534.1,
+          "topPx": 25.3,
+          "bottomPx": 25.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1960,
+          "h": 844,
+          "right": 2200,
+          "bottom": 900
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-ultrawide-2200x900-viewBoxAspectMatches": {
+      "ok": true,
+      "detail": {
+        "aspect": 2.32227,
+        "vbAspect": 2.32227,
+        "coverage": {
+          "wPct": 45.5,
+          "hPct": 94,
+          "leftPx": 534.1,
+          "rightPx": 534.1,
+          "topPx": 25.3,
+          "bottomPx": 25.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1960,
+          "h": 844,
+          "right": 2200,
+          "bottom": 900
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-ultrawide-2200x900-seaViewBoxMatchesMap": {
+      "ok": true,
+      "detail": {
+        "aspect": 2.32227,
+        "vbAspect": 2.32227,
+        "coverage": {
+          "wPct": 45.5,
+          "hPct": 94,
+          "leftPx": 534.1,
+          "rightPx": 534.1,
+          "topPx": 25.3,
+          "bottomPx": 25.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1960,
+          "h": 844,
+          "right": 2200,
+          "bottom": 900
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-ultrawide-2200x900-worldUndistorted": {
+      "ok": true,
+      "detail": {
+        "aspect": 2.32227,
+        "vbAspect": 2.32227,
+        "coverage": {
+          "wPct": 45.5,
+          "hPct": 94,
+          "leftPx": 534.1,
+          "rightPx": 534.1,
+          "topPx": 25.3,
+          "bottomPx": 25.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1960,
+          "h": 844,
+          "right": 2200,
+          "bottom": 900
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-verywide-2560x1080-containerFinite": {
+      "ok": true,
+      "detail": {
+        "aspect": 2.26563,
+        "vbAspect": 2.26563,
+        "coverage": {
+          "wPct": 46.6,
+          "hPct": 94,
+          "leftPx": 619,
+          "rightPx": 619,
+          "topPx": 30.7,
+          "bottomPx": 30.7
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 2320,
+          "h": 1024,
+          "right": 2560,
+          "bottom": 1080
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-verywide-2560x1080-mapFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 2.26563,
+        "vbAspect": 2.26563,
+        "coverage": {
+          "wPct": 46.6,
+          "hPct": 94,
+          "leftPx": 619,
+          "rightPx": 619,
+          "topPx": 30.7,
+          "bottomPx": 30.7
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 2320,
+          "h": 1024,
+          "right": 2560,
+          "bottom": 1080
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-verywide-2560x1080-seaSvgFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 2.26563,
+        "vbAspect": 2.26563,
+        "coverage": {
+          "wPct": 46.6,
+          "hPct": 94,
+          "leftPx": 619,
+          "rightPx": 619,
+          "topPx": 30.7,
+          "bottomPx": 30.7
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 2320,
+          "h": 1024,
+          "right": 2560,
+          "bottom": 1080
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-verywide-2560x1080-seaBaseFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 2.26563,
+        "vbAspect": 2.26563,
+        "coverage": {
+          "wPct": 46.6,
+          "hPct": 94,
+          "leftPx": 619,
+          "rightPx": 619,
+          "topPx": 30.7,
+          "bottomPx": 30.7
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 2320,
+          "h": 1024,
+          "right": 2560,
+          "bottom": 1080
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-verywide-2560x1080-viewBoxAspectMatches": {
+      "ok": true,
+      "detail": {
+        "aspect": 2.26563,
+        "vbAspect": 2.26563,
+        "coverage": {
+          "wPct": 46.6,
+          "hPct": 94,
+          "leftPx": 619,
+          "rightPx": 619,
+          "topPx": 30.7,
+          "bottomPx": 30.7
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 2320,
+          "h": 1024,
+          "right": 2560,
+          "bottom": 1080
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-verywide-2560x1080-seaViewBoxMatchesMap": {
+      "ok": true,
+      "detail": {
+        "aspect": 2.26563,
+        "vbAspect": 2.26563,
+        "coverage": {
+          "wPct": 46.6,
+          "hPct": 94,
+          "leftPx": 619,
+          "rightPx": 619,
+          "topPx": 30.7,
+          "bottomPx": 30.7
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 2320,
+          "h": 1024,
+          "right": 2560,
+          "bottom": 1080
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "viewport-verywide-2560x1080-worldUndistorted": {
+      "ok": true,
+      "detail": {
+        "aspect": 2.26563,
+        "vbAspect": 2.26563,
+        "coverage": {
+          "wPct": 46.6,
+          "hPct": 94,
+          "leftPx": 619,
+          "rightPx": 619,
+          "topPx": 30.7,
+          "bottomPx": 30.7
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 2320,
+          "h": 1024,
+          "right": 2560,
+          "bottom": 1080
+        },
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        }
+      }
+    },
+    "resize-setup-zoomed": {
+      "ok": true,
+      "detail": 12.12
+    },
+    "viewport-resize-zoomed-2200x900-containerFinite": {
+      "ok": true,
+      "detail": {
+        "aspect": 2.32227,
+        "vbAspect": 2.32227,
+        "coverage": {
+          "wPct": 521.9,
+          "hPct": 1078.2,
+          "leftPx": -3687.6,
+          "rightPx": -4581.7,
+          "topPx": 0,
+          "bottomPx": -8256.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1960,
+          "h": 844,
+          "right": 2200,
+          "bottom": 900
+        },
+        "edgeLeft": {
+          "tag": "path",
+          "id": "region-5251",
+          "svgLabel": "World map",
+          "fill": "none"
+        },
+        "edgeRight": {
+          "tag": "path",
+          "id": "region-6438",
+          "svgLabel": "World map",
+          "fill": "none"
+        }
+      }
+    },
+    "viewport-resize-zoomed-2200x900-mapFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 2.32227,
+        "vbAspect": 2.32227,
+        "coverage": {
+          "wPct": 521.9,
+          "hPct": 1078.2,
+          "leftPx": -3687.6,
+          "rightPx": -4581.7,
+          "topPx": 0,
+          "bottomPx": -8256.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1960,
+          "h": 844,
+          "right": 2200,
+          "bottom": 900
+        },
+        "edgeLeft": {
+          "tag": "path",
+          "id": "region-5251",
+          "svgLabel": "World map",
+          "fill": "none"
+        },
+        "edgeRight": {
+          "tag": "path",
+          "id": "region-6438",
+          "svgLabel": "World map",
+          "fill": "none"
+        }
+      }
+    },
+    "viewport-resize-zoomed-2200x900-seaSvgFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 2.32227,
+        "vbAspect": 2.32227,
+        "coverage": {
+          "wPct": 521.9,
+          "hPct": 1078.2,
+          "leftPx": -3687.6,
+          "rightPx": -4581.7,
+          "topPx": 0,
+          "bottomPx": -8256.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1960,
+          "h": 844,
+          "right": 2200,
+          "bottom": 900
+        },
+        "edgeLeft": {
+          "tag": "path",
+          "id": "region-5251",
+          "svgLabel": "World map",
+          "fill": "none"
+        },
+        "edgeRight": {
+          "tag": "path",
+          "id": "region-6438",
+          "svgLabel": "World map",
+          "fill": "none"
+        }
+      }
+    },
+    "viewport-resize-zoomed-2200x900-seaBaseFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 2.32227,
+        "vbAspect": 2.32227,
+        "coverage": {
+          "wPct": 521.9,
+          "hPct": 1078.2,
+          "leftPx": -3687.6,
+          "rightPx": -4581.7,
+          "topPx": 0,
+          "bottomPx": -8256.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1960,
+          "h": 844,
+          "right": 2200,
+          "bottom": 900
+        },
+        "edgeLeft": {
+          "tag": "path",
+          "id": "region-5251",
+          "svgLabel": "World map",
+          "fill": "none"
+        },
+        "edgeRight": {
+          "tag": "path",
+          "id": "region-6438",
+          "svgLabel": "World map",
+          "fill": "none"
+        }
+      }
+    },
+    "viewport-resize-zoomed-2200x900-viewBoxAspectMatches": {
+      "ok": true,
+      "detail": {
+        "aspect": 2.32227,
+        "vbAspect": 2.32227,
+        "coverage": {
+          "wPct": 521.9,
+          "hPct": 1078.2,
+          "leftPx": -3687.6,
+          "rightPx": -4581.7,
+          "topPx": 0,
+          "bottomPx": -8256.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1960,
+          "h": 844,
+          "right": 2200,
+          "bottom": 900
+        },
+        "edgeLeft": {
+          "tag": "path",
+          "id": "region-5251",
+          "svgLabel": "World map",
+          "fill": "none"
+        },
+        "edgeRight": {
+          "tag": "path",
+          "id": "region-6438",
+          "svgLabel": "World map",
+          "fill": "none"
+        }
+      }
+    },
+    "viewport-resize-zoomed-2200x900-seaViewBoxMatchesMap": {
+      "ok": true,
+      "detail": {
+        "aspect": 2.32227,
+        "vbAspect": 2.32227,
+        "coverage": {
+          "wPct": 521.9,
+          "hPct": 1078.2,
+          "leftPx": -3687.6,
+          "rightPx": -4581.7,
+          "topPx": 0,
+          "bottomPx": -8256.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1960,
+          "h": 844,
+          "right": 2200,
+          "bottom": 900
+        },
+        "edgeLeft": {
+          "tag": "path",
+          "id": "region-5251",
+          "svgLabel": "World map",
+          "fill": "none"
+        },
+        "edgeRight": {
+          "tag": "path",
+          "id": "region-6438",
+          "svgLabel": "World map",
+          "fill": "none"
+        }
+      }
+    },
+    "viewport-resize-zoomed-2200x900-worldUndistorted": {
+      "ok": true,
+      "detail": {
+        "aspect": 2.32227,
+        "vbAspect": 2.32227,
+        "coverage": {
+          "wPct": 521.9,
+          "hPct": 1078.2,
+          "leftPx": -3687.6,
+          "rightPx": -4581.7,
+          "topPx": 0,
+          "bottomPx": -8256.3
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1960,
+          "h": 844,
+          "right": 2200,
+          "bottom": 900
+        },
+        "edgeLeft": {
+          "tag": "path",
+          "id": "region-5251",
+          "svgLabel": "World map",
+          "fill": "none"
+        },
+        "edgeRight": {
+          "tag": "path",
+          "id": "region-6438",
+          "svgLabel": "World map",
+          "fill": "none"
+        }
+      }
+    },
+    "resize-wide-preserves-zoom": {
+      "ok": true,
+      "detail": {
+        "before": 12.12,
+        "after": 12.12
+      }
+    },
+    "resize-wide-viewbox-aspect": {
+      "ok": true,
+      "detail": {
+        "aspect": 2.32227,
+        "vbAspect": 2.32227
+      }
+    },
+    "resize-wide-scout-still-visible": {
+      "ok": true,
+      "detail": {
+        "w": 29.29,
+        "h": 38.5,
+        "cx": 1230.52,
+        "cy": 214.22,
+        "anchor": {
+          "x": 1231.4,
+          "y": 229.43
+        },
+        "title": "Frontier scout — idle, at rest",
+        "selected": "0",
+        "status": "IDLE",
+        "hit": "24"
+      }
+    },
+    "viewport-resize-zoomed-900x1000-containerFinite": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.01523,
+        "vbAspect": 1.01523,
+        "coverage": {
+          "wPct": 1193.8,
+          "hPct": 1078.2,
+          "leftPx": -4452.6,
+          "rightPx": -5391.8,
+          "topPx": 0,
+          "bottomPx": -8672.1
+        },
+        "seaBase": {
+          "x": 0,
+          "y": 56,
+          "w": 900,
+          "h": 886.5,
+          "right": 900,
+          "bottom": 942.5
+        },
+        "edgeLeft": {
+          "tag": "path",
+          "id": "region-4875",
+          "svgLabel": "World map",
+          "fill": "#454d40"
+        },
+        "edgeRight": {
+          "tag": "path",
+          "id": "region-5008",
+          "svgLabel": "World map",
+          "fill": "none"
+        }
+      }
+    },
+    "viewport-resize-zoomed-900x1000-mapFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.01523,
+        "vbAspect": 1.01523,
+        "coverage": {
+          "wPct": 1193.8,
+          "hPct": 1078.2,
+          "leftPx": -4452.6,
+          "rightPx": -5391.8,
+          "topPx": 0,
+          "bottomPx": -8672.1
+        },
+        "seaBase": {
+          "x": 0,
+          "y": 56,
+          "w": 900,
+          "h": 886.5,
+          "right": 900,
+          "bottom": 942.5
+        },
+        "edgeLeft": {
+          "tag": "path",
+          "id": "region-4875",
+          "svgLabel": "World map",
+          "fill": "#454d40"
+        },
+        "edgeRight": {
+          "tag": "path",
+          "id": "region-5008",
+          "svgLabel": "World map",
+          "fill": "none"
+        }
+      }
+    },
+    "viewport-resize-zoomed-900x1000-seaSvgFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.01523,
+        "vbAspect": 1.01523,
+        "coverage": {
+          "wPct": 1193.8,
+          "hPct": 1078.2,
+          "leftPx": -4452.6,
+          "rightPx": -5391.8,
+          "topPx": 0,
+          "bottomPx": -8672.1
+        },
+        "seaBase": {
+          "x": 0,
+          "y": 56,
+          "w": 900,
+          "h": 886.5,
+          "right": 900,
+          "bottom": 942.5
+        },
+        "edgeLeft": {
+          "tag": "path",
+          "id": "region-4875",
+          "svgLabel": "World map",
+          "fill": "#454d40"
+        },
+        "edgeRight": {
+          "tag": "path",
+          "id": "region-5008",
+          "svgLabel": "World map",
+          "fill": "none"
+        }
+      }
+    },
+    "viewport-resize-zoomed-900x1000-seaBaseFillsContainer": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.01523,
+        "vbAspect": 1.01523,
+        "coverage": {
+          "wPct": 1193.8,
+          "hPct": 1078.2,
+          "leftPx": -4452.6,
+          "rightPx": -5391.8,
+          "topPx": 0,
+          "bottomPx": -8672.1
+        },
+        "seaBase": {
+          "x": 0,
+          "y": 56,
+          "w": 900,
+          "h": 886.5,
+          "right": 900,
+          "bottom": 942.5
+        },
+        "edgeLeft": {
+          "tag": "path",
+          "id": "region-4875",
+          "svgLabel": "World map",
+          "fill": "#454d40"
+        },
+        "edgeRight": {
+          "tag": "path",
+          "id": "region-5008",
+          "svgLabel": "World map",
+          "fill": "none"
+        }
+      }
+    },
+    "viewport-resize-zoomed-900x1000-viewBoxAspectMatches": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.01523,
+        "vbAspect": 1.01523,
+        "coverage": {
+          "wPct": 1193.8,
+          "hPct": 1078.2,
+          "leftPx": -4452.6,
+          "rightPx": -5391.8,
+          "topPx": 0,
+          "bottomPx": -8672.1
+        },
+        "seaBase": {
+          "x": 0,
+          "y": 56,
+          "w": 900,
+          "h": 886.5,
+          "right": 900,
+          "bottom": 942.5
+        },
+        "edgeLeft": {
+          "tag": "path",
+          "id": "region-4875",
+          "svgLabel": "World map",
+          "fill": "#454d40"
+        },
+        "edgeRight": {
+          "tag": "path",
+          "id": "region-5008",
+          "svgLabel": "World map",
+          "fill": "none"
+        }
+      }
+    },
+    "viewport-resize-zoomed-900x1000-seaViewBoxMatchesMap": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.01523,
+        "vbAspect": 1.01523,
+        "coverage": {
+          "wPct": 1193.8,
+          "hPct": 1078.2,
+          "leftPx": -4452.6,
+          "rightPx": -5391.8,
+          "topPx": 0,
+          "bottomPx": -8672.1
+        },
+        "seaBase": {
+          "x": 0,
+          "y": 56,
+          "w": 900,
+          "h": 886.5,
+          "right": 900,
+          "bottom": 942.5
+        },
+        "edgeLeft": {
+          "tag": "path",
+          "id": "region-4875",
+          "svgLabel": "World map",
+          "fill": "#454d40"
+        },
+        "edgeRight": {
+          "tag": "path",
+          "id": "region-5008",
+          "svgLabel": "World map",
+          "fill": "none"
+        }
+      }
+    },
+    "viewport-resize-zoomed-900x1000-worldUndistorted": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.01523,
+        "vbAspect": 1.01523,
+        "coverage": {
+          "wPct": 1193.8,
+          "hPct": 1078.2,
+          "leftPx": -4452.6,
+          "rightPx": -5391.8,
+          "topPx": 0,
+          "bottomPx": -8672.1
+        },
+        "seaBase": {
+          "x": 0,
+          "y": 56,
+          "w": 900,
+          "h": 886.5,
+          "right": 900,
+          "bottom": 942.5
+        },
+        "edgeLeft": {
+          "tag": "path",
+          "id": "region-4875",
+          "svgLabel": "World map",
+          "fill": "#454d40"
+        },
+        "edgeRight": {
+          "tag": "path",
+          "id": "region-5008",
+          "svgLabel": "World map",
+          "fill": "none"
+        }
+      }
+    },
+    "resize-tall-preserves-zoom": {
+      "ok": true,
+      "detail": {
+        "before": 12.12,
+        "after": 12.12
+      }
+    },
+    "resize-tall-viewbox-aspect": {
+      "ok": true,
+      "detail": {
+        "aspect": 1.01523,
+        "vbAspect": 1.01523
+      }
+    },
+    "resize-back-preserves-zoom": {
+      "ok": true,
+      "detail": {
+        "before": 12.12,
+        "after": 12.12
+      }
+    }
+  },
+  "viewports": {
+    "min-1024x700": {
+      "measure": {
+        "window": {
+          "w": 1024,
+          "h": 700,
+          "dpr": 1
+        },
+        "container": {
+          "x": 240,
+          "y": 56,
+          "w": 784,
+          "h": 644,
+          "right": 1024,
+          "bottom": 700
+        },
+        "mapSvg": {
+          "x": 240,
+          "y": 56,
+          "w": 784,
+          "h": 644,
+          "right": 1024,
+          "bottom": 700
+        },
+        "seaSvg": {
+          "x": 240,
+          "y": 56,
+          "w": 784,
+          "h": 644,
+          "right": 1024,
+          "bottom": 700
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 784,
+          "h": 644,
+          "right": 1024,
+          "bottom": 700
+        },
+        "seaBaseFill": "#0f3d47",
+        "viewBox": {
+          "x": -294.913043478261,
+          "y": -690,
+          "w": 4467.826086956522,
+          "h": 3670
+        },
+        "seaViewBox": {
+          "x": -294.913043478261,
+          "y": -690,
+          "w": 4467.826086956522,
+          "h": 3670
+        },
+        "mapB": {
+          "zoom": 1.056675749318801,
+          "fitZoom": 1.056675749318801,
+          "viewBox": "-294.913043478261 -690 4467.826086956522 3670",
+          "pan": {
+            "x": 1939,
+            "y": 1145
+          },
+          "selectedUnit": null,
+          "armies": null,
+          "marches": null,
+          "scoutStatus": "IDLE",
+          "scoutRegion": "region-5188"
+        },
+        "worldRect": {
+          "tl": {
+            "x": 291.75,
+            "y": 75.3
+          },
+          "br": {
+            "x": 972.25,
+            "y": 680.7
+          }
+        },
+        "worldScreen": {
+          "w": 680.5,
+          "h": 605.4
+        },
+        "worldAspect": 1.12405,
+        "coverage": {
+          "wPct": 86.8,
+          "hPct": 94,
+          "leftPx": 51.8,
+          "rightPx": 51.8,
+          "topPx": 19.3,
+          "bottomPx": 19.3
+        },
+        "aspect": 1.21739,
+        "vbAspect": 1.21739,
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "boxes": {
+          "army": null,
+          "moving": {
+            "x": 554.34,
+            "y": 67.75,
+            "w": 29.44,
+            "h": 39.08,
+            "cx": 569.07,
+            "cy": 87.29,
+            "anchor": {
+              "x": 569.31,
+              "y": 98.54
+            },
+            "attrs": {
+              "data-testid": "moving-army",
+              "data-march-id": "07cea831-01df-496c-ba96-a597b3213f4e",
+              "data-outgoing": "1",
+              "data-kind": "MOVE",
+              "data-region-key": "region-5781",
+              "data-tier": "1",
+              "data-tier-label": "Band",
+              "data-soldiers": "4",
+              "data-marching": "1",
+              "data-heading": "2.759",
+              "data-formation-width": "27.6",
+              "data-formation-height": "37.9",
+              "data-selected": "0",
+              "data-hit-radius-px": "26",
+              "transform": "translate(1581.7575397934204 -447.562491108116)"
+            },
+            "title": "Your host"
+          },
+          "scout": {
+            "x": 587.49,
+            "y": 52.39,
+            "w": 29.29,
+            "h": 38.5,
+            "cx": 602.14,
+            "cy": 71.64,
+            "anchor": {
+              "x": 603.02,
+              "y": 86.84
+            },
+            "attrs": {
+              "data-testid": "scout-marker",
+              "data-region-key": "region-5188",
+              "data-status": "IDLE",
+              "data-moving": "0",
+              "data-walking": "0",
+              "data-heading": "0.000",
+              "data-selected": "0",
+              "data-hit-radius-px": "24",
+              "transform": "translate(1773.8364647126475 -514.2530002221799) scale(7.69332298136646)"
+            },
+            "title": "Frontier scout — idle, at rest"
+          },
+          "rings": []
+        }
+      },
+      "checks": {
+        "containerFinite": true,
+        "mapFillsContainer": true,
+        "seaSvgFillsContainer": true,
+        "seaBaseFillsContainer": true,
+        "viewBoxAspectMatches": true,
+        "seaViewBoxMatchesMap": true,
+        "worldUndistorted": true
+      }
+    },
+    "fit-1264x805": {
+      "measure": {
+        "window": {
+          "w": 1264,
+          "h": 805,
+          "dpr": 1
+        },
+        "container": {
+          "x": 240,
+          "y": 56,
+          "w": 1024,
+          "h": 749,
+          "right": 1264,
+          "bottom": 805
+        },
+        "mapSvg": {
+          "x": 240,
+          "y": 56,
+          "w": 1024,
+          "h": 749,
+          "right": 1264,
+          "bottom": 805
+        },
+        "seaSvg": {
+          "x": 240,
+          "y": 56,
+          "w": 1024,
+          "h": 749,
+          "right": 1264,
+          "bottom": 805
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1024,
+          "h": 749,
+          "right": 1264,
+          "bottom": 805
+        },
+        "seaBaseFill": "#0f3d47",
+        "viewBox": {
+          "x": -569.7316421895862,
+          "y": -690,
+          "w": 5017.463284379172,
+          "h": 3670
+        },
+        "seaViewBox": {
+          "x": -569.7316421895862,
+          "y": -690,
+          "w": 5017.463284379172,
+          "h": 3670
+        },
+        "mapB": {
+          "zoom": 1.056675749318801,
+          "fitZoom": 1.056675749318801,
+          "viewBox": "-569.7316421895862 -690 5017.463284379172 3670",
+          "pan": {
+            "x": 1939,
+            "y": 1145
+          },
+          "selectedUnit": null,
+          "armies": null,
+          "marches": null,
+          "scoutStatus": "IDLE",
+          "scoutRegion": "region-5188"
+        },
+        "worldRect": {
+          "tl": {
+            "x": 356.27,
+            "y": 78.45
+          },
+          "br": {
+            "x": 1147.73,
+            "y": 782.55
+          }
+        },
+        "worldScreen": {
+          "w": 791.46,
+          "h": 704.1
+        },
+        "worldAspect": 1.12407,
+        "coverage": {
+          "wPct": 77.3,
+          "hPct": 94,
+          "leftPx": 116.3,
+          "rightPx": 116.3,
+          "topPx": 22.5,
+          "bottomPx": 22.5
+        },
+        "aspect": 1.36716,
+        "vbAspect": 1.36716,
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "boxes": {
+          "army": null,
+          "moving": {
+            "x": 665.35,
+            "y": 75.09,
+            "w": 27.64,
+            "h": 38.77,
+            "cx": 679.17,
+            "cy": 94.47,
+            "anchor": {
+              "x": 678.86,
+              "y": 105.57
+            },
+            "attrs": {
+              "data-testid": "moving-army",
+              "data-march-id": "07cea831-01df-496c-ba96-a597b3213f4e",
+              "data-outgoing": "1",
+              "data-kind": "MOVE",
+              "data-region-key": "region-5781",
+              "data-tier": "1",
+              "data-tier-label": "Band",
+              "data-soldiers": "4",
+              "data-marching": "1",
+              "data-heading": "2.759",
+              "data-formation-width": "27.6",
+              "data-formation-height": "37.9",
+              "data-selected": "0",
+              "data-hit-radius-px": "26",
+              "transform": "translate(1580.6019174427597 -447.0969000086087)"
+            },
+            "title": "Your host"
+          },
+          "scout": {
+            "x": 702.77,
+            "y": 57.41,
+            "w": 29.29,
+            "h": 38.5,
+            "cx": 717.41,
+            "cy": 76.67,
+            "anchor": {
+              "x": 718.29,
+              "y": 91.87
+            },
+            "attrs": {
+              "data-testid": "scout-marker",
+              "data-region-key": "region-5188",
+              "data-status": "IDLE",
+              "data-moving": "0",
+              "data-walking": "0",
+              "data-heading": "0.000",
+              "data-selected": "0",
+              "data-hit-radius-px": "24",
+              "transform": "translate(1773.8364647126475 -514.2530002221799) scale(6.614819759679573)"
+            },
+            "title": "Frontier scout — idle, at rest"
+          },
+          "rings": []
+        }
+      },
+      "checks": {
+        "containerFinite": true,
+        "mapFillsContainer": true,
+        "seaSvgFillsContainer": true,
+        "seaBaseFillsContainer": true,
+        "viewBoxAspectMatches": true,
+        "seaViewBoxMatchesMap": true,
+        "worldUndistorted": true
+      }
+    },
+    "square-1000x1000": {
+      "measure": {
+        "window": {
+          "w": 1000,
+          "h": 1000,
+          "dpr": 1
+        },
+        "container": {
+          "x": 0,
+          "y": 56,
+          "w": 1000,
+          "h": 886.5,
+          "right": 1000,
+          "bottom": 942.5
+        },
+        "mapSvg": {
+          "x": 0,
+          "y": 56,
+          "w": 1000,
+          "h": 886.5,
+          "right": 1000,
+          "bottom": 942.5
+        },
+        "seaSvg": {
+          "x": 0,
+          "y": 56,
+          "w": 1000,
+          "h": 886.5,
+          "right": 1000,
+          "bottom": 942.5
+        },
+        "seaBase": {
+          "x": 0,
+          "y": 56,
+          "w": 1000,
+          "h": 886.5,
+          "right": 1000,
+          "bottom": 942.5
+        },
+        "seaBaseFill": "#0f3d47",
+        "viewBox": {
+          "x": -130.93795826283122,
+          "y": -690,
+          "w": 4139.875916525662,
+          "h": 3670
+        },
+        "seaViewBox": {
+          "x": -130.93795826283122,
+          "y": -690,
+          "w": 4139.875916525662,
+          "h": 3670
+        },
+        "mapB": {
+          "zoom": 1.056675749318801,
+          "fitZoom": 1.056675749318801,
+          "viewBox": "-130.93795826283122 -690 4139.875916525662 3670",
+          "pan": {
+            "x": 1939,
+            "y": 1145
+          },
+          "selectedUnit": null,
+          "armies": null,
+          "marches": null,
+          "scoutStatus": "IDLE",
+          "scoutRegion": "region-5188"
+        },
+        "worldRect": {
+          "tl": {
+            "x": 31.63,
+            "y": 82.57
+          },
+          "br": {
+            "x": 968.37,
+            "y": 915.93
+          }
+        },
+        "worldScreen": {
+          "w": 936.74,
+          "h": 833.36
+        },
+        "worldAspect": 1.12405,
+        "coverage": {
+          "wPct": 93.7,
+          "hPct": 94,
+          "leftPx": 31.6,
+          "rightPx": 31.6,
+          "topPx": 26.6,
+          "bottomPx": 26.6
+        },
+        "aspect": 1.12803,
+        "vbAspect": 1.12803,
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "boxes": {
+          "army": null,
+          "moving": {
+            "x": 398.89,
+            "y": 84.33,
+            "w": 32.58,
+            "h": 38.75,
+            "cx": 415.18,
+            "cy": 103.71,
+            "anchor": {
+              "x": 413.11,
+              "y": 114.8
+            },
+            "attrs": {
+              "data-testid": "moving-army",
+              "data-march-id": "07cea831-01df-496c-ba96-a597b3213f4e",
+              "data-outgoing": "1",
+              "data-kind": "MOVE",
+              "data-region-key": "region-5781",
+              "data-tier": "1",
+              "data-tier-label": "Band",
+              "data-soldiers": "4",
+              "data-marching": "1",
+              "data-heading": "2.759",
+              "data-formation-width": "27.6",
+              "data-formation-height": "37.9",
+              "data-selected": "0",
+              "data-hit-radius-px": "26",
+              "transform": "translate(1579.2825999936472 -446.56535744941516)"
+            },
+            "title": "Your host"
+          },
+          "scout": {
+            "x": 444.58,
+            "y": 64,
+            "w": 29.29,
+            "h": 38.5,
+            "cx": 459.22,
+            "cy": 83.25,
+            "anchor": {
+              "x": 460.1,
+              "y": 98.45
+            },
+            "attrs": {
+              "data-testid": "scout-marker",
+              "data-region-key": "region-5188",
+              "data-status": "IDLE",
+              "data-moving": "0",
+              "data-walking": "0",
+              "data-heading": "0.000",
+              "data-selected": "0",
+              "data-hit-radius-px": "24",
+              "transform": "translate(1773.8364647126475 -514.2530002221799) scale(5.588832487309645)"
+            },
+            "title": "Frontier scout — idle, at rest"
+          },
+          "rings": []
+        }
+      },
+      "checks": {
+        "containerFinite": true,
+        "mapFillsContainer": true,
+        "seaSvgFillsContainer": true,
+        "seaBaseFillsContainer": true,
+        "viewBoxAspectMatches": true,
+        "seaViewBoxMatchesMap": true,
+        "worldUndistorted": true
+      }
+    },
+    "tall-900x1000": {
+      "measure": {
+        "window": {
+          "w": 900,
+          "h": 1000,
+          "dpr": 1
+        },
+        "container": {
+          "x": 0,
+          "y": 56,
+          "w": 900,
+          "h": 886.5,
+          "right": 900,
+          "bottom": 942.5
+        },
+        "mapSvg": {
+          "x": 0,
+          "y": 56,
+          "w": 900,
+          "h": 886.5,
+          "right": 900,
+          "bottom": 942.5
+        },
+        "seaSvg": {
+          "x": 0,
+          "y": 56,
+          "w": 900,
+          "h": 886.5,
+          "right": 900,
+          "bottom": 942.5
+        },
+        "seaBase": {
+          "x": 0,
+          "y": 56,
+          "w": 900,
+          "h": 886.5,
+          "right": 900,
+          "bottom": 942.5
+        },
+        "seaBaseFill": "#0f3d47",
+        "viewBox": {
+          "x": -110,
+          "y": -873.2650000000003,
+          "w": 4098,
+          "h": 4036.5300000000007
+        },
+        "seaViewBox": {
+          "x": -110,
+          "y": -873.2650000000003,
+          "w": 4098,
+          "h": 4036.5300000000007
+        },
+        "mapB": {
+          "zoom": 0.9607261682682897,
+          "fitZoom": 0.9607261682682897,
+          "viewBox": "-110 -873.2650000000003 4098 4036.5300000000007",
+          "pan": {
+            "x": 1939,
+            "y": 1145
+          },
+          "selectedUnit": null,
+          "armies": null,
+          "marches": null,
+          "scoutStatus": "IDLE",
+          "scoutRegion": "region-5188"
+        },
+        "worldRect": {
+          "tl": {
+            "x": 24.16,
+            "y": 120.41
+          },
+          "br": {
+            "x": 875.84,
+            "y": 878.09
+          }
+        },
+        "worldScreen": {
+          "w": 851.68,
+          "h": 757.68
+        },
+        "worldAspect": 1.12406,
+        "coverage": {
+          "wPct": 94.6,
+          "hPct": 85.5,
+          "leftPx": 24.2,
+          "rightPx": 24.2,
+          "topPx": 64.4,
+          "bottomPx": 64.4
+        },
+        "aspect": 1.01523,
+        "vbAspect": 1.01523,
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "boxes": {
+          "army": null,
+          "moving": {
+            "x": 357.05,
+            "y": 119.64,
+            "w": 27.74,
+            "h": 38.46,
+            "cx": 370.92,
+            "cy": 138.87,
+            "anchor": {
+              "x": 370.74,
+              "y": 149.82
+            },
+            "attrs": {
+              "data-testid": "moving-army",
+              "data-march-id": "07cea831-01df-496c-ba96-a597b3213f4e",
+              "data-outgoing": "1",
+              "data-kind": "MOVE",
+              "data-region-key": "region-5781",
+              "data-tier": "1",
+              "data-tier-label": "Band",
+              "data-soldiers": "4",
+              "data-marching": "1",
+              "data-heading": "2.759",
+              "data-formation-width": "27.6",
+              "data-formation-height": "37.9",
+              "data-selected": "0",
+              "data-hit-radius-px": "26",
+              "transform": "translate(1578.0901191439973 -446.08491635236265)"
+            },
+            "title": "Your host"
+          },
+          "scout": {
+            "x": 398.2,
+            "y": 100.39,
+            "w": 29.29,
+            "h": 38.5,
+            "cx": 412.85,
+            "cy": 119.64,
+            "anchor": {
+              "x": 413.73,
+              "y": 134.85
+            },
+            "attrs": {
+              "data-testid": "scout-marker",
+              "data-region-key": "region-5188",
+              "data-status": "IDLE",
+              "data-moving": "0",
+              "data-walking": "0",
+              "data-heading": "0.000",
+              "data-selected": "0",
+              "data-hit-radius-px": "24",
+              "transform": "translate(1773.8364647126475 -514.2530002221799) scale(6.147000000000001)"
+            },
+            "title": "Frontier scout — idle, at rest"
+          },
+          "rings": []
+        }
+      },
+      "checks": {
+        "containerFinite": true,
+        "mapFillsContainer": true,
+        "seaSvgFillsContainer": true,
+        "seaBaseFillsContainer": true,
+        "viewBoxAspectMatches": true,
+        "seaViewBoxMatchesMap": true,
+        "worldUndistorted": true
+      }
+    },
+    "wide-1600x900": {
+      "measure": {
+        "window": {
+          "w": 1600,
+          "h": 900,
+          "dpr": 1
+        },
+        "container": {
+          "x": 240,
+          "y": 56,
+          "w": 1360,
+          "h": 844,
+          "right": 1600,
+          "bottom": 900
+        },
+        "mapSvg": {
+          "x": 240,
+          "y": 56,
+          "w": 1360,
+          "h": 844,
+          "right": 1600,
+          "bottom": 900
+        },
+        "seaSvg": {
+          "x": 240,
+          "y": 56,
+          "w": 1360,
+          "h": 844,
+          "right": 1600,
+          "bottom": 900
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1360,
+          "h": 844,
+          "right": 1600,
+          "bottom": 900
+        },
+        "seaBaseFill": "#0f3d47",
+        "viewBox": {
+          "x": -1017.8720379146921,
+          "y": -690,
+          "w": 5913.744075829384,
+          "h": 3670
+        },
+        "seaViewBox": {
+          "x": -1017.8720379146921,
+          "y": -690,
+          "w": 5913.744075829384,
+          "h": 3670
+        },
+        "mapB": {
+          "zoom": 1.056675749318801,
+          "fitZoom": 1.056675749318801,
+          "viewBox": "-1017.8720379146921 -690 5913.744075829384 3670",
+          "pan": {
+            "x": 1939,
+            "y": 1145
+          },
+          "selectedUnit": null,
+          "armies": null,
+          "marches": null,
+          "scoutStatus": "IDLE",
+          "scoutRegion": "region-5188"
+        },
+        "worldRect": {
+          "tl": {
+            "x": 474.08,
+            "y": 81.3
+          },
+          "br": {
+            "x": 1365.92,
+            "y": 874.7
+          }
+        },
+        "worldScreen": {
+          "w": 891.84,
+          "h": 793.4
+        },
+        "worldAspect": 1.12407,
+        "coverage": {
+          "wPct": 65.6,
+          "hPct": 94,
+          "leftPx": 234.1,
+          "rightPx": 234.1,
+          "topPx": 25.3,
+          "bottomPx": 25.3
+        },
+        "aspect": 1.61137,
+        "vbAspect": 1.61137,
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "boxes": {
+          "army": null,
+          "moving": {
+            "x": 823.2,
+            "y": 81.63,
+            "w": 30.72,
+            "h": 38.87,
+            "cx": 838.56,
+            "cy": 101.06,
+            "anchor": {
+              "x": 836.71,
+              "y": 112.21
+            },
+            "attrs": {
+              "data-testid": "moving-army",
+              "data-march-id": "07cea831-01df-496c-ba96-a597b3213f4e",
+              "data-outgoing": "1",
+              "data-kind": "MOVE",
+              "data-region-key": "region-5781",
+              "data-tier": "1",
+              "data-tier-label": "Band",
+              "data-soldiers": "4",
+              "data-marching": "1",
+              "data-heading": "2.759",
+              "data-formation-width": "27.6",
+              "data-formation-height": "37.9",
+              "data-selected": "0",
+              "data-hit-radius-px": "26",
+              "transform": "translate(1576.8260894433683 -445.575648789487)"
+            },
+            "title": "Your host"
+          },
+          "scout": {
+            "x": 866.49,
+            "y": 61.96,
+            "w": 29.29,
+            "h": 38.5,
+            "cx": 881.14,
+            "cy": 81.22,
+            "anchor": {
+              "x": 882.02,
+              "y": 96.42
+            },
+            "attrs": {
+              "data-testid": "scout-marker",
+              "data-region-key": "region-5188",
+              "data-status": "IDLE",
+              "data-moving": "0",
+              "data-walking": "0",
+              "data-heading": "0.000",
+              "data-selected": "0",
+              "data-hit-radius-px": "24",
+              "transform": "translate(1773.8364647126475 -514.2530002221799) scale(5.87026066350711)"
+            },
+            "title": "Frontier scout — idle, at rest"
+          },
+          "rings": []
+        }
+      },
+      "checks": {
+        "containerFinite": true,
+        "mapFillsContainer": true,
+        "seaSvgFillsContainer": true,
+        "seaBaseFillsContainer": true,
+        "viewBoxAspectMatches": true,
+        "seaViewBoxMatchesMap": true,
+        "worldUndistorted": true
+      }
+    },
+    "ultrawide-2200x900": {
+      "measure": {
+        "window": {
+          "w": 2200,
+          "h": 900,
+          "dpr": 1
+        },
+        "container": {
+          "x": 240,
+          "y": 56,
+          "w": 1960,
+          "h": 844,
+          "right": 2200,
+          "bottom": 900
+        },
+        "mapSvg": {
+          "x": 240,
+          "y": 56,
+          "w": 1960,
+          "h": 844,
+          "right": 2200,
+          "bottom": 900
+        },
+        "seaSvg": {
+          "x": 240,
+          "y": 56,
+          "w": 1960,
+          "h": 844,
+          "right": 2200,
+          "bottom": 900
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1960,
+          "h": 844,
+          "right": 2200,
+          "bottom": 900
+        },
+        "seaBaseFill": "#0f3d47",
+        "viewBox": {
+          "x": -2322.374407582939,
+          "y": -690,
+          "w": 8522.748815165878,
+          "h": 3670
+        },
+        "seaViewBox": {
+          "x": -2322.374407582939,
+          "y": -690,
+          "w": 8522.748815165878,
+          "h": 3670
+        },
+        "mapB": {
+          "zoom": 1.056675749318801,
+          "fitZoom": 1.056675749318801,
+          "viewBox": "-2322.374407582939 -690 8522.748815165878 3670",
+          "pan": {
+            "x": 1939,
+            "y": 1145
+          },
+          "selectedUnit": null,
+          "armies": null,
+          "marches": null,
+          "scoutStatus": "IDLE",
+          "scoutRegion": "region-5188"
+        },
+        "worldRect": {
+          "tl": {
+            "x": 774.08,
+            "y": 81.3
+          },
+          "br": {
+            "x": 1665.92,
+            "y": 874.7
+          }
+        },
+        "worldScreen": {
+          "w": 891.84,
+          "h": 793.4
+        },
+        "worldAspect": 1.12407,
+        "coverage": {
+          "wPct": 45.5,
+          "hPct": 94,
+          "leftPx": 534.1,
+          "rightPx": 534.1,
+          "topPx": 25.3,
+          "bottomPx": 25.3
+        },
+        "aspect": 2.32227,
+        "vbAspect": 2.32227,
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "boxes": {
+          "army": null,
+          "moving": {
+            "x": 1121.51,
+            "y": 81.57,
+            "w": 29.35,
+            "h": 39.04,
+            "cx": 1136.18,
+            "cy": 101.1,
+            "anchor": {
+              "x": 1136.41,
+              "y": 112.33
+            },
+            "attrs": {
+              "data-testid": "moving-army",
+              "data-march-id": "07cea831-01df-496c-ba96-a597b3213f4e",
+              "data-outgoing": "1",
+              "data-kind": "MOVE",
+              "data-region-key": "region-5781",
+              "data-tier": "1",
+              "data-tier-label": "Band",
+              "data-soldiers": "4",
+              "data-marching": "1",
+              "data-heading": "2.759",
+              "data-formation-width": "27.6",
+              "data-formation-height": "37.9",
+              "data-selected": "0",
+              "data-hit-radius-px": "26",
+              "transform": "translate(1575.5252012437504 -445.0515312290661)"
+            },
+            "title": "Your host"
+          },
+          "scout": {
+            "x": 1166.49,
+            "y": 61.96,
+            "w": 29.29,
+            "h": 38.5,
+            "cx": 1181.14,
+            "cy": 81.22,
+            "anchor": {
+              "x": 1182.02,
+              "y": 96.42
+            },
+            "attrs": {
+              "data-testid": "scout-marker",
+              "data-region-key": "region-5188",
+              "data-status": "IDLE",
+              "data-moving": "0",
+              "data-walking": "0",
+              "data-heading": "0.000",
+              "data-selected": "0",
+              "data-hit-radius-px": "24",
+              "transform": "translate(1773.8364647126475 -514.2530002221799) scale(5.87026066350711)"
+            },
+            "title": "Frontier scout — idle, at rest"
+          },
+          "rings": []
+        }
+      },
+      "checks": {
+        "containerFinite": true,
+        "mapFillsContainer": true,
+        "seaSvgFillsContainer": true,
+        "seaBaseFillsContainer": true,
+        "viewBoxAspectMatches": true,
+        "seaViewBoxMatchesMap": true,
+        "worldUndistorted": true
+      }
+    },
+    "verywide-2560x1080": {
+      "measure": {
+        "window": {
+          "w": 2560,
+          "h": 1080,
+          "dpr": 1
+        },
+        "container": {
+          "x": 240,
+          "y": 56,
+          "w": 2320,
+          "h": 1024,
+          "right": 2560,
+          "bottom": 1080
+        },
+        "mapSvg": {
+          "x": 240,
+          "y": 56,
+          "w": 2320,
+          "h": 1024,
+          "right": 2560,
+          "bottom": 1080
+        },
+        "seaSvg": {
+          "x": 240,
+          "y": 56,
+          "w": 2320,
+          "h": 1024,
+          "right": 2560,
+          "bottom": 1080
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 2320,
+          "h": 1024,
+          "right": 2560,
+          "bottom": 1080
+        },
+        "seaBaseFill": "#0f3d47",
+        "viewBox": {
+          "x": -2218.421875,
+          "y": -690,
+          "w": 8314.84375,
+          "h": 3670
+        },
+        "seaViewBox": {
+          "x": -2218.421875,
+          "y": -690,
+          "w": 8314.84375,
+          "h": 3670
+        },
+        "mapB": {
+          "zoom": 1.056675749318801,
+          "fitZoom": 1.056675749318801,
+          "viewBox": "-2218.421875 -690 8314.84375 3670",
+          "pan": {
+            "x": 1939,
+            "y": 1145
+          },
+          "selectedUnit": null,
+          "armies": null,
+          "marches": null,
+          "scoutStatus": "IDLE",
+          "scoutRegion": "region-5188"
+        },
+        "worldRect": {
+          "tl": {
+            "x": 858.98,
+            "y": 86.69
+          },
+          "br": {
+            "x": 1941.02,
+            "y": 1049.31
+          }
+        },
+        "worldScreen": {
+          "w": 1082.04,
+          "h": 962.62
+        },
+        "worldAspect": 1.12406,
+        "coverage": {
+          "wPct": 46.6,
+          "hPct": 94,
+          "leftPx": 619,
+          "rightPx": 619,
+          "topPx": 30.7,
+          "bottomPx": 30.7
+        },
+        "aspect": 2.26563,
+        "vbAspect": 2.26563,
+        "edgeLeft": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "edgeRight": {
+          "tag": "svg",
+          "id": null,
+          "svgLabel": "World map",
+          "fill": null
+        },
+        "boxes": {
+          "army": null,
+          "moving": {
+            "x": 1284.71,
+            "y": 93.69,
+            "w": 28.82,
+            "h": 39.08,
+            "cx": 1299.13,
+            "cy": 113.24,
+            "anchor": {
+              "x": 1298.22,
+              "y": 124.49
+            },
+            "attrs": {
+              "data-testid": "moving-army",
+              "data-march-id": "07cea831-01df-496c-ba96-a597b3213f4e",
+              "data-outgoing": "1",
+              "data-kind": "MOVE",
+              "data-region-key": "region-5781",
+              "data-tier": "1",
+              "data-tier-label": "Band",
+              "data-soldiers": "4",
+              "data-marching": "1",
+              "data-heading": "2.759",
+              "data-formation-width": "27.6",
+              "data-formation-height": "37.9",
+              "data-selected": "0",
+              "data-hit-radius-px": "26",
+              "transform": "translate(1574.2232289706326 -444.52697690401146)"
+            },
+            "title": "Your host"
+          },
+          "scout": {
+            "x": 1338.39,
+            "y": 70.58,
+            "w": 29.29,
+            "h": 38.5,
+            "cx": 1353.04,
+            "cy": 89.84,
+            "anchor": {
+              "x": 1353.92,
+              "y": 105.04
+            },
+            "attrs": {
+              "data-testid": "scout-marker",
+              "data-region-key": "region-5188",
+              "data-status": "IDLE",
+              "data-moving": "0",
+              "data-walking": "0",
+              "data-heading": "0.000",
+              "data-selected": "0",
+              "data-hit-radius-px": "24",
+              "transform": "translate(1773.8364647126475 -514.2530002221799) scale(4.83837890625)"
+            },
+            "title": "Frontier scout — idle, at rest"
+          },
+          "rings": []
+        }
+      },
+      "checks": {
+        "containerFinite": true,
+        "mapFillsContainer": true,
+        "seaSvgFillsContainer": true,
+        "seaBaseFillsContainer": true,
+        "viewBoxAspectMatches": true,
+        "seaViewBoxMatchesMap": true,
+        "worldUndistorted": true
+      }
+    },
+    "resize-zoomed-2200x900": {
+      "measure": {
+        "window": {
+          "w": 2200,
+          "h": 900,
+          "dpr": 1
+        },
+        "container": {
+          "x": 240,
+          "y": 56,
+          "w": 1960,
+          "h": 844,
+          "right": 2200,
+          "bottom": 900
+        },
+        "mapSvg": {
+          "x": 240,
+          "y": 56,
+          "w": 1960,
+          "h": 844,
+          "right": 2200,
+          "bottom": 900
+        },
+        "seaSvg": {
+          "x": 240,
+          "y": 56,
+          "w": 1960,
+          "h": 844,
+          "right": 2200,
+          "bottom": 900
+        },
+        "seaBase": {
+          "x": 240,
+          "y": 56,
+          "w": 1960,
+          "h": 844,
+          "right": 2200,
+          "bottom": 900
+        },
+        "seaBaseFill": "#0f3d47",
+        "viewBox": {
+          "x": 1397.9878268943598,
+          "y": -580,
+          "w": 743.0513193499446,
+          "h": 319.96699669967
+        },
+        "seaViewBox": {
+          "x": 1397.9878268943598,
+          "y": -580,
+          "w": 743.0513193499446,
+          "h": 319.96699669967
+        },
+        "mapB": {
+          "zoom": 12.12,
+          "fitZoom": 1.056675749318801,
+          "viewBox": "1397.9878268943598 -580 743.0513193499446 319.96699669967",
+          "pan": {
+            "x": 1769.5134865693321,
+            "y": -420.01650165016497
+          },
+          "selectedUnit": null,
+          "armies": null,
+          "marches": null,
+          "scoutStatus": "IDLE",
+          "scoutRegion": "region-5188"
+        },
+        "worldRect": {
+          "tl": {
+            "x": -3447.57,
+            "y": 56
+          },
+          "br": {
+            "x": 6781.71,
+            "y": 9156.31
+          }
+        },
+        "worldScreen": {
+          "w": 10229.28,
+          "h": 9100.31
+        },
+        "worldAspect": 1.12406,
+        "coverage": {
+          "wPct": 521.9,
+          "hPct": 1078.2,
+          "leftPx": -3687.6,
+          "rightPx": -4581.7,
+          "topPx": 0,
+          "bottomPx": -8256.3
+        },
+        "aspect": 2.32227,
+        "vbAspect": 2.32227,
+        "edgeLeft": {
+          "tag": "path",
+          "id": "region-5251",
+          "svgLabel": "World map",
+          "fill": "none"
+        },
+        "edgeRight": {
+          "tag": "path",
+          "id": "region-6438",
+          "svgLabel": "World map",
+          "fill": "none"
+        },
+        "boxes": {
+          "army": null,
+          "moving": {
+            "x": 669.67,
+            "y": 391.97,
+            "w": 32.31,
+            "h": 38.4,
+            "cx": 685.83,
+            "cy": 411.17,
+            "anchor": {
+              "x": 683.18,
+              "y": 422.09
+            },
+            "attrs": {
+              "data-testid": "moving-army",
+              "data-march-id": "07cea831-01df-496c-ba96-a597b3213f4e",
+              "data-outgoing": "1",
+              "data-kind": "MOVE",
+              "data-region-key": "region-5781",
+              "data-tier": "1",
+              "data-tier-label": "Band",
+              "data-soldiers": "4",
+              "data-marching": "1",
+              "data-heading": "2.759",
+              "data-formation-width": "27.6",
+              "data-formation-height": "37.9",
+              "data-selected": "0",
+              "data-hit-radius-px": "26",
+              "transform": "translate(1566.0005314755472 -441.2141171575175)"
+            },
+            "title": "Your host"
+          },
+          "scout": {
+            "x": 1215.88,
+            "y": 194.97,
+            "w": 29.29,
+            "h": 38.5,
+            "cx": 1230.52,
+            "cy": 214.22,
+            "anchor": {
+              "x": 1231.4,
+              "y": 229.43
+            },
+            "attrs": {
+              "data-testid": "scout-marker",
+              "data-region-key": "region-5188",
+              "data-status": "IDLE",
+              "data-moving": "0",
+              "data-walking": "0",
+              "data-heading": "0.000",
+              "data-selected": "0",
+              "data-hit-radius-px": "24",
+              "transform": "translate(1773.8364647126475 -514.2530002221799) scale(0.5117955515930741)"
+            },
+            "title": "Frontier scout — idle, at rest"
+          },
+          "rings": []
+        }
+      },
+      "checks": {
+        "containerFinite": true,
+        "mapFillsContainer": true,
+        "seaSvgFillsContainer": true,
+        "seaBaseFillsContainer": true,
+        "viewBoxAspectMatches": true,
+        "seaViewBoxMatchesMap": true,
+        "worldUndistorted": true
+      }
+    },
+    "resize-zoomed-900x1000": {
+      "measure": {
+        "window": {
+          "w": 900,
+          "h": 1000,
+          "dpr": 1
+        },
+        "container": {
+          "x": 0,
+          "y": 56,
+          "w": 900,
+          "h": 886.5,
+          "right": 900,
+          "bottom": 942.5
+        },
+        "mapSvg": {
+          "x": 0,
+          "y": 56,
+          "w": 900,
+          "h": 886.5,
+          "right": 900,
+          "bottom": 942.5
+        },
+        "seaSvg": {
+          "x": 0,
+          "y": 56,
+          "w": 900,
+          "h": 886.5,
+          "right": 900,
+          "bottom": 942.5
+        },
+        "seaBase": {
+          "x": 0,
+          "y": 56,
+          "w": 900,
+          "h": 886.5,
+          "right": 900,
+          "bottom": 942.5
+        },
+        "seaBaseFill": "#0f3d47",
+        "viewBox": {
+          "x": 1607.0936912903119,
+          "y": -580,
+          "w": 324.8395905580406,
+          "h": 319.96699669967
+        },
+        "seaViewBox": {
+          "x": 1607.0936912903119,
+          "y": -580,
+          "w": 324.8395905580406,
+          "h": 319.96699669967
+        },
+        "mapB": {
+          "zoom": 12.12,
+          "fitZoom": 0.9607261682682897,
+          "viewBox": "1607.0936912903119 -580 324.8395905580406 319.96699669967",
+          "pan": {
+            "x": 1769.5134865693321,
+            "y": -420.01650165016497
+          },
+          "selectedUnit": null,
+          "armies": null,
+          "marches": null,
+          "scoutStatus": "IDLE",
+          "scoutRegion": "region-5188"
+        },
+        "worldRect": {
+          "tl": {
+            "x": -4452.61,
+            "y": 56
+          },
+          "br": {
+            "x": 6291.77,
+            "y": 9614.56
+          }
+        },
+        "worldScreen": {
+          "w": 10744.38,
+          "h": 9558.56
+        },
+        "worldAspect": 1.12406,
+        "coverage": {
+          "wPct": 1193.8,
+          "hPct": 1078.2,
+          "leftPx": -4452.6,
+          "rightPx": -5391.8,
+          "topPx": 0,
+          "bottomPx": -8672.1
+        },
+        "aspect": 1.01523,
+        "vbAspect": 1.01523,
+        "edgeLeft": {
+          "tag": "path",
+          "id": "region-4875",
+          "svgLabel": "World map",
+          "fill": "#454d40"
+        },
+        "edgeRight": {
+          "tag": "path",
+          "id": "region-5008",
+          "svgLabel": "World map",
+          "fill": "none"
+        },
+        "boxes": {
+          "army": null,
+          "moving": {
+            "x": -130.91,
+            "y": 412.02,
+            "w": 27.46,
+            "h": 38.21,
+            "cx": -117.17,
+            "cy": 431.13,
+            "anchor": {
+              "x": -117.4,
+              "y": 441.95
+            },
+            "attrs": {
+              "data-testid": "moving-army",
+              "data-march-id": "07cea831-01df-496c-ba96-a597b3213f4e",
+              "data-outgoing": "1",
+              "data-kind": "MOVE",
+              "data-region-key": "region-5781",
+              "data-tier": "1",
+              "data-tier-label": "Band",
+              "data-soldiers": "4",
+              "data-marching": "1",
+              "data-heading": "2.759",
+              "data-formation-width": "27.6",
+              "data-formation-height": "37.9",
+              "data-selected": "0",
+              "data-hit-radius-px": "26",
+              "transform": "translate(1564.720240672423 -440.69829812513655)"
+            },
+            "title": "Your host"
+          },
+          "scout": {
+            "x": 446.45,
+            "y": 203.71,
+            "w": 29.29,
+            "h": 38.5,
+            "cx": 461.1,
+            "cy": 222.96,
+            "anchor": {
+              "x": 461.98,
+              "y": 238.16
+            },
+            "attrs": {
+              "data-testid": "scout-marker",
+              "data-region-key": "region-5188",
+              "data-status": "IDLE",
+              "data-moving": "0",
+              "data-walking": "0",
+              "data-heading": "0.000",
+              "data-selected": "0",
+              "data-hit-radius-px": "24",
+              "transform": "translate(1773.8364647126475 -514.2530002221799) scale(0.48725938583706097)"
+            },
+            "title": "Frontier scout — idle, at rest"
+          },
+          "rings": []
+        }
+      },
+      "checks": {
+        "containerFinite": true,
+        "mapFillsContainer": true,
+        "seaSvgFillsContainer": true,
+        "seaBaseFillsContainer": true,
+        "viewBoxAspectMatches": true,
+        "seaViewBoxMatchesMap": true,
+        "worldUndistorted": true
+      }
+    }
+  },
+  "finishedAt": "2026-10-29T01:56:08.162Z",
+  "ok": true
+}

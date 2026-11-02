@@ -1,0 +1,60 @@
+
+[1m[46m RUN [49m[22m [36mv3.2.7 [39m[90mE:/down/chrom/كنترول شفت ان/apps/server[39m
+
+{"level":30,"time":1791732079798,"pid":4268,"hostname":"SHEKO","reqId":"req-1","req":{"method":"GET","url":"/api/auth/csrf","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791732079810,"pid":4268,"hostname":"SHEKO","reqId":"req-1","res":{"statusCode":200},"responseTime":11.632699999999659,"msg":"request completed"}
+{"level":30,"time":1791732079811,"pid":4268,"hostname":"SHEKO","reqId":"req-2","req":{"method":"POST","url":"/api/auth/register","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791732079846,"pid":4268,"hostname":"SHEKO","reqId":"req-2","res":{"statusCode":201},"responseTime":34.49759999999969,"msg":"request completed"}
+{"level":30,"time":1791732079846,"pid":4268,"hostname":"SHEKO","reqId":"req-3","req":{"method":"POST","url":"/api/auth/login","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791732079878,"pid":4268,"hostname":"SHEKO","reqId":"req-3","res":{"statusCode":200},"responseTime":31.786599999999908,"msg":"request completed"}
+{"level":30,"time":1791732079879,"pid":4268,"hostname":"SHEKO","reqId":"req-4","req":{"method":"POST","url":"/api/players","host":"localhost:80","remoteAddress":"127.0.0.1"},"msg":"incoming request"}
+{"level":30,"time":1791732079905,"pid":4268,"hostname":"SHEKO","reqId":"req-4","res":{"statusCode":201},"responseTime":25.95550000000003,"msg":"request completed"}
+ [31m❯[39m tests/bosses.test.ts [2m([22m[2m5 tests[22m[2m | [22m[31m1 failed[39m[2m | [22m[33m4 skipped[39m[2m)[22m[33m 850[2mms[22m[39m
+   [2m[90m↓[39m[22m lair placement[2m > [22mscatters six deterministic lairs on holdable ground
+   [2m[90m↓[39m[22m lair placement[2m > [22mrecipes resolve to real craftable gear
+   [2m[90m↓[39m[22m blacksmith kills and recipe unlocks[2m > [22mlocked recipes fail, the kill unlocks contributors, then crafting works
+   [2m[90m↓[39m[22m blacksmith kills and recipe unlocks[2m > [22munexplored lairs stay hidden from detail, hit, and marker feeds
+[31m   [31m×[31m blacksmith kills and recipe unlocks[2m > [22ma commanding hero hits harder for the same army[39m[33m 849[2mms[22m[39m
+[31m     → 
+Invalid `prisma.user.findUniqueOrThrow()` invocation in
+E:\down\chrom\كنترول شفت ان\apps\server\tests\bosses.test.ts:178:36
+
+  175 const mk = async (email: string, name: string) => {
+  176   const ctx = await registerUser(app, email);
+  177   await app.inject({ method: "POST", url: "/api/players", headers: authed(ctx), payload: { displayName: name, classId: "pyre" } });
+→ 178   const me = await prisma.user.findUniqueOrThrow(
+An operation failed because it depends on one or more records that were required but not found. No record was found for a query.[39m
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m tests/bosses.test.ts[2m > [22mblacksmith kills and recipe unlocks[2m > [22ma commanding hero hits harder for the same army
+[31m[1mPrismaClientKnownRequestError[22m: 
+Invalid `prisma.user.findUniqueOrThrow()` invocation in
+E:\down\chrom\كنترول شفت ان\apps\server\tests\bosses.test.ts:178:36
+
+  175 const mk = async (email: string, name: string) => {
+  176   const ctx = await registerUser(app, email);
+  177   await app.inject({ method: "POST", url: "/api/players", headers: authed(ctx), payload: { displayName: name, classId: "pyre" } });
+→ 178   const me = await prisma.user.findUniqueOrThrow(
+An operation failed because it depends on one or more records that were required but not found. No record was found for a query.[39m
+[90m [2m❯[22m ei.handleRequestError ../../node_modules/@prisma/client/src/runtime/RequestHandler.ts:[2m228:13[22m[39m
+[90m [2m❯[22m ei.handleAndLogRequestError ../../node_modules/@prisma/client/src/runtime/RequestHandler.ts:[2m174:12[22m[39m
+[90m [2m❯[22m ei.request ../../node_modules/@prisma/client/src/runtime/RequestHandler.ts:[2m143:12[22m[39m
+[90m [2m❯[22m a ../../node_modules/@prisma/client/src/runtime/getPrismaClient.ts:[2m833:24[22m[39m
+[36m [2m❯[22m mk tests/bosses.test.ts:[2m178:18[22m[39m
+    [90m176| [39m      [35mconst[39m ctx [33m=[39m [35mawait[39m [34mregisterUser[39m(app[33m,[39m email)[33m;[39m
+    [90m177| [39m      await app.inject({ method: "POST", url: "/api/players", headers:…
+    [90m178| [39m      const me = await prisma.user.findUniqueOrThrow({ where: { email …
+    [90m   | [39m                 [31m^[39m
+    [90m179| [39m      const player = await prisma.player.findUniqueOrThrow({ where: { …
+    [90m180| [39m      await prisma.exploredTile.create({ data: { playerId: player.id, …
+[90m [2m❯[22m tests/bosses.test.ts:[2m184:15[22m[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[33m4 skipped[39m[90m (5)[39m
+[2m   Start at [22m 18:21:17
+[2m   Duration [22m 2.65s[2m (transform 687ms, setup 60ms, collect 1.33s, tests 850ms, environment 0ms, prepare 170ms)[22m
+

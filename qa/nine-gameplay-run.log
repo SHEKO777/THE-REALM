@@ -1,0 +1,26 @@
+api http://localhost:3001 -> {"status":"ok","db":"up","time":"2026-11-01T18:59:22.977Z"}
+running 9 accounts in parallel...
+
+=== summary (348517 ms wall clock, 9 accounts) ===
+RealmQA01 spawn  8 | army move 30000/60114ms path 2 | return 30000/60227ms | comp true | scout m2 disc+1 | prev region-6738 10000/10988ms tp=false | hq 10000/32550ms
+RealmQA02 spawn 10 | army move 30000/38110ms path 2 | return 30000/50395ms | comp true | scout m2 disc+1 | prev region-5693 10000/10972ms tp=false | hq 20000/20643ms
+RealmQA03 spawn  4 | army move 30000/38086ms path 2 | return 30000/50602ms | comp true | scout m2 disc+1 | prev region-5566 10000/10972ms tp=false | hq 20000/20701ms
+RealmQA04 spawn  9 | army move 30000/60113ms path 2 | return 30000/60250ms | comp true | scout m2 disc+1 | prev region-5770 10000/10989ms tp=false | hq 10000/32550ms
+RealmQA05 spawn  5 | army move 30000/39343ms path 2 | return 30000/60078ms | comp true | scout m2 disc+1 | prev region-6510 10000/28672ms tp=false | hq 10000/10937ms
+RealmQA06 spawn  3 | army move 30000/39326ms path 2 | return 30000/60129ms | comp true | scout m2 disc+1 | prev region-3585 10000/28671ms tp=false | hq 10000/10937ms
+RealmQA07 spawn  6 | army move 30000/39342ms path 2 | return 30000/60126ms | comp true | scout m2 disc+1 | prev region-7177 10000/28671ms tp=false | hq 10000/10937ms
+RealmQA08 spawn  2 | army move 30000/38310ms path 2 | return 30000/50340ms | comp true | scout m2 disc+1 | prev region-4281 10000/10973ms tp=false | hq 20000/20641ms
+RealmQA09 spawn  7 | army move 30000/38130ms path 2 | return 30000/50411ms | comp true | scout m2 disc+1 | prev region-5299 10000/10971ms tp=false | hq 20000/20642ms
+
+requests 1112, failed 29
+  GET /api/world/scout n=522 p50=12ms p95=28ms max=25027ms
+  GET /api/attacks n=383 p50=6ms p95=82ms max=26017ms
+  GET /api/army n=55 p50=13ms p95=34ms max=98ms
+  GET /api/players/me n=20 p50=6ms p95=75ms max=75ms
+  POST /api/world/scout/missions n=18 p50=152030ms p95=167064ms max=167064ms
+  POST /api/world/scout/recall n=18 p50=12ms p95=13ms max=13ms
+  GET /api/world/regionmap n=12 p50=25ms p95=184ms max=184ms
+  GET /api/auth/csrf n=9 p50=16ms p95=22ms max=22ms
+
+ALL CHECKS PASSED
+report: qa/nine-account-gameplay-report.json

@@ -1,0 +1,10 @@
+﻿import { connectPage, loginIfNeeded } from "./cdp.mjs";
+const page = await connectPage();
+await loginIfNeeded(page, "phase291browser@example.com", "Phase281!qa");
+const scout = await page.evaluate(`fetch('/api/world/scout',{credentials:'include'}).then(r=>r.json())`);
+const army = await page.evaluate(`fetch('/api/world/regionmap',{credentials:'include'}).then(r=>r.json())`);
+const econ = await page.evaluate(`fetch('/api/economy',{credentials:'include'}).then(r=>r.json())`);
+const count = (army.data?.regions||[]).filter(r=>r.mine).length;
+const disc = (scout.data?.discoveredRegionKeys||[]).length;
+console.log(JSON.stringify({scout:scout.data, ownedRegions:count, discovered:disc, economy:econ.data && {gold:econ.data.gold, food:econ.data.food, wood:econ.data.wood, stone:econ.data.stone}},null,2));
+await page.close();

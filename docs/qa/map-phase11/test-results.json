@@ -1,0 +1,168 @@
+{
+  "phase": 11,
+  "date": "2026-10-16",
+  "scope": "Version B only - remove the circular bullseye decoration drawn over the bottom-centre island (render layer only)",
+  "sourceOfTheGraphic": {
+    "file": "apps/web/src/pages/MapPageB.tsx",
+    "wrapper": "<g pointerEvents=\"none\"> decoration group of the main map SVG (drawn after the region layer)",
+    "elements": [
+      "4x path: d = ringPath(portalRing(ISLET_CX, ISLET_CY, r*SCALE, 120)), fill = ISLET_COLORS[i] = ['#3e3125','#7ba6b4','#25af48','#a39990'], stroke #171717 (w 1.5)  -> the concentric brown/blue/green/khaki discs",
+      "1x circle: cx/cy = ISLET_CX/CY, r = 4*SCALE, fill '#ccc2e5', stroke #171717 (w 1)  -> the lavender core dot"
+    ],
+    "constants": {
+      "ISLET_CX_CY": [2024, 2184],
+      "source": "ISLET_IMG = { cx: 1012, cy: 1092, r: [54, 37, 24, 10] } (worldB.ts) x SCALE 2",
+      "ringRadiiWorld": [108, 74, 48, 20],
+      "coreDotRadiusWorld": 8
+    },
+    "phase10Link": "same graphic identified in Phase 10 as the opaque 4-band bullseye that hid the selection highlight; Phase 11 removes the graphic itself (Phase 10 only fixed the highlight paint order)."
+  },
+  "codeChange": {
+    "filesChanged": ["apps/web/src/pages/MapPageB.tsx"],
+    "removed": [
+      "the islet-decoration JSX block (4 portalRing <path> discs + 1 <circle> core dot) inside the decoration group",
+      "constants ISLET_CX, ISLET_CY, ISLET_COLORS, ISLET_DOT",
+      "the now-unused ISLET_IMG import"
+    ],
+    "commentsUpdated": 3,
+    "untouched": [
+      "apps/web/src/pages/map/worldB.ts (ISLET_IMG export + decoration DATA intact; byte-identical to checkpoint)",
+      "apps/web/src/pages/map/worldBTraced.ts (byte-identical to checkpoint)",
+      "apps/web/src/App.tsx (byte-identical to checkpoint)",
+      "world dimensions, region generator, palette, all other decorations, sea/Void/animations/minimap, Version A, backend/DB/auth/gameplay"
+    ]
+  },
+  "checkpoint": {
+    "location": "E:\\down\\chrom\\checkpoint-map-phase11-20261016",
+    "createdBeforeEdits": true,
+    "hashVerified": true,
+    "sha256Prefixes": {
+      "apps/web/src/pages/MapPageB.tsx": "3F515D3104AD7E79",
+      "apps/web/src/pages/map/worldB.ts": "1A6FE8BB1B694020",
+      "apps/web/src/pages/map/worldBTraced.ts": "E744A9AF4FD14FAA",
+      "apps/web/src/App.tsx": "9E0D86594184F14E"
+    },
+    "postChangeHashCheck": {
+      "MapPageB.tsx": "189215389B378E39 (differs - the Phase 11 edit)",
+      "worldB.ts": "1A6FE8BB1B694020 (IDENTICAL to checkpoint)",
+      "worldBTraced.ts": "E744A9AF4FD14FAA (IDENTICAL to checkpoint)",
+      "App.tsx": "9E0D86594184F14E (IDENTICAL to checkpoint)"
+    },
+    "otherCheckpointsUntouched": [
+      "E:\\down\\chrom\\checkpoint-map-phase7-20261016",
+      "E:\\down\\chrom\\checkpoint-map-phase9-20261016",
+      "E:\\down\\chrom\\checkpoint-map-phase10-20261016"
+    ]
+  },
+  "regionPreservation": {
+    "method": "live DOM (path[id^=region-]) compared path-by-path with getWorldB().regions imported from the dev module; plus FNV-1a over sorted (id + '|' + d) on both sides (same as the Phase 10 dom-compare tool)",
+    "domCount": 4000,
+    "genCount": 4000,
+    "uniqueIds": 4000,
+    "contiguousIds0to3999": true,
+    "dMismatch": 0,
+    "colorMismatch": 0,
+    "domFnv": 3081937002,
+    "genFnv": 3081937002,
+    "fnvMatchesPhase10": true,
+    "totalDChars": 561738,
+    "totalDCharsMatchesPhase10": true,
+    "verdict": "the 4,000 regions are byte-identical to the Phase 10 state (same geometry, same colours, none removed/merged/added)"
+  },
+  "islandPreservation": {
+    "tracedIsland": { "idx": 0, "bbox": [1920, 1938, 2128, 2284] },
+    "bboxMatchesPhase10": true,
+    "sourceOfTruth": "map/worldBTraced.ts - byte-identical to the Phase 11 checkpoint (SHA256 E744A9AF4FD14FAA...), so the island outline itself cannot have changed",
+    "regionsTouchingTheIsland": 44,
+    "islandRegionIdsSample": ["region-41", "region-193", "region-269", "region-335", "region-504", "region-544", "region-570", "region-587", "region-669", "region-960", "region-1171", "region-1199", "region-1273", "region-1502", "region-1535", "region-1546", "region-1767", "region-1820", "region-1832", "region-2006", "region-2227", "region-2258", "region-2388", "region-2423", "region-2484", "region-2661", "region-2742", "region-2808", "region-2953", "region-3074", "region-3186", "region-3203", "region-3283", "region-3324", "region-3421", "region-3438", "region-3580", "region-3697", "region-3711", "region-3744"],
+    "coverageGrid": {
+      "step": 3,
+      "landSamples": 4126,
+      "coveredOffline": 4125,
+      "offlineMisses": [[1991, 2006]],
+      "missDiagnosis": "artifact of the simplified offline evenodd test: live elementFromPoint at (1991,2006) returns region-3438 and a real click there SELECTS region-3438 (verified) - no real gap; the full island is partitioned",
+      "realUncoveredPoints": 0
+    }
+  },
+  "decorationAudit": {
+    "decoGroupChildrenAfter": 1,
+    "decoGroupChildren": ["circle fill #c7bfe6 (lavender city marker - kept)"],
+    "documentWideScan": {
+      "searchedFills": ["#3e3125", "#7ba6b4", "#25af48", "#a39990", "#ccc2e5"],
+      "elementsFound": 0
+    },
+    "note": "Phase 10 removed only the brown branches/ridge renderers; the bullseye is now removed too. All other decorations (lavender city dot, Void masonry, coastlines) are intact."
+  },
+  "removedGraphicFootprint": {
+    "method": "identical-framing rasterised before/after of the same cloned map SVG; 'before' = the exact removed graphic reconstructed from the app's own portalRing() + the checkpointed ISLET_COLORS/ISLET_DOT values and injected as the last children of the deco group (then removed again); diff threshold = channel-sum delta > 30/765",
+    "fit": { "canvas": "1272x1000", "viewBox": "-110 -425.48295454545473 4098 3220.9659090909095", "changedPixels": 3376, "totalPixels": 1272000, "bbox": [631, 774, 697, 842] },
+    "closeup": { "canvas": "1040x1040", "viewBox": "1764 1924 520 520", "changedPixels": 135614, "totalPixels": 1081600, "bbox": [312, 294, 746, 726] },
+    "context": { "canvas": "1350x900", "viewBox": "1600 1750 900 600", "changedPixels": 76698, "totalPixels": 1215000, "bbox": [480, 482, 805, 806] },
+    "consistency": "closeup footprint (135,614 px at 2 px/unit) matches the analytic bullseye area pi*108^2*4 = ~146.6k px (minus AA + overlapping bands) - the diff is exactly the disc, nothing else"
+  },
+  "selectionTests": {
+    "method": "12 spread interior points of the traced island ring -> screen-projected -> real pointerdown/pointerup dispatched on the element from elementFromPoint; window.__mapB.selected and the highlight path compared after each click",
+    "isletClicks": { "tested": 12, "ok": 12, "hitIdEqualsSelected": 12, "distinctRegionsSelected": 12 },
+    "selectedIds": ["region-2258", "region-3438", "region-1199", "region-41", "region-3324", "region-1546", "region-544", "region-2006", "region-2423", "region-3744", "region-1171", "region-1820"],
+    "highlightAfterClick": { "present": true, "lastChildOfMapSvg": true, "dMatchesSelectedRegion": true },
+    "highlightVisible": { "method": "closeup raster diff, no-selection vs selected (region-1820)", "changedPixels": 3676, "totalPixels": 1081600, "bbox": [640, 631, 722, 706], "verdict": "the gold highlight is now clearly visible on the island (previously 0 visible pixels under the bullseye)" },
+    "nearbyInteractions": {
+      "mainlandLandWorld_1994_1788": { "hit": "region-2963", "selected": "region-2963" },
+      "seaWorld_60_60": { "hit": "svg", "selected": null },
+      "seaWorld_3800_2300": { "hit": "svg", "selected": null },
+      "voidCentreWorld_1928_1146": { "hit": "path (data-void base)", "selectionUnchanged": true, "keptSelection": "region-544" }
+    }
+  },
+  "phase9Preservation": {
+    "mapLayerSvgs": 3,
+    "layerChildren": [4, 4006, 2],
+    "syncViewBox": "-110 -425.48295454545473 4098 3220.9659090909095",
+    "animations": [
+      { "class": "p9-drift-a", "name": "p9-drift-a", "duration": "90s" },
+      { "class": "p9-drift-b", "name": "p9-drift-b", "duration": "130s" },
+      { "class": "p9-void-spin-rev", "name": "p9-spin", "duration": "150s" },
+      { "class": "p9-void-spin", "name": "p9-spin", "duration": "80s" },
+      { "class": "p9-void-breathe", "name": "p9-breathe", "duration": "7s" }
+    ],
+    "animationPlayStateObserved": "paused (correct: document.hidden is true in this session)",
+    "prefersReducedMotionRulePresent": true,
+    "p9AnimPausedRulePresent": true,
+    "seaColor": "#0f3d47 present",
+    "minimapPresent": true
+  },
+  "toolchain": {
+    "tsc": "exit 0",
+    "eslintChangedFile": "exit 0 (apps/web/src/pages/MapPageB.tsx)",
+    "productionBuild": "exit 0 (only the pre-existing 592.47 kB chunk > 500 kB warning)",
+    "webVitest": "not re-run in Phase 11 (apps/web has no test files - pre-existing; unchanged code path)"
+  },
+  "browserConsole": {
+    "errors": 0,
+    "warnings": 3,
+    "warningSource": "all three emitted by the QA rasteriser itself (Canvas2D willReadFrequently hint on the QA canvas) - not the app",
+    "sessionPage": "http://localhost:5173/map (Version B, logged in)"
+  },
+  "environment": {
+    "note": "the web dev server was found dead at the start of the live pass; its API server was restarted (npm run dev:server) and /api/health returned 200 before any test ran",
+    "world": { "WORLD_W": 3878, "WORLD_H": 2370, "fitZoom": 1.203986664079451, "viewport": "1056x830" }
+  },
+  "evidenceFiles": [
+    "p11-after-fit.png (map after - no bullseye)",
+    "p11-before-fit-bullseye-reconstructed.png (same frame with the reconstruction)",
+    "p11-after-islet-closeup.png (island after - region subdivisions visible)",
+    "p11-before-islet-closeup-bullseye-reconstructed.png (same frame with the reconstruction)",
+    "p11-diff-closeup-bullseye-removed.png (magenta = exactly the removed graphic's footprint)",
+    "p11-after-context-south.png / p11-before-context-south.png (south coast + strait + island)",
+    "p11-after-islet-closeup-selected.png (gold highlight on region-1820)",
+    "p11-diff-closeup-selection-visible.png (magenta = the visible highlight)",
+    "ref-phase10-closeup-with-bullseye.png / ref-phase10-fit-with-bullseye.png (Phase 10 captures of the pre-removal state)",
+    "tools/phase11-inpage-scripts.mjs (the in-page scripts used)"
+  ],
+  "limitations": [
+    "The desktop window is hidden in this QA session: requestAnimationFrame never fires and browser screenshots are blocked, so all images are in-page canvas rasterisations of the main map SVG clone drawn over a flat sea fill (#0f3d47). The separate animated sea/vignette overlay SVGs are not part of these captures.",
+    "The 'before' images are exact reconstructions (the app's own portalRing generator + the checkpointed colour/dot constants), not a render of the old build - the live source is already Phase 11.",
+    "No FPS measurement was made (document.hidden); the Phase 9 animation architecture is unchanged.",
+    "The resize round-trip was not re-tested in Phase 11 (no code in that path changed; verified in Phase 10).",
+    "The bullseye previously overhung real land seaward around the island; that former overhang area is plain sea and correctly clears selection (verified in Phase 10, unchanged by this removal)."
+  ]
+}
